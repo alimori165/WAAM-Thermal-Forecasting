@@ -1,0 +1,6 @@
+{
+  "status": "missing",
+  "path": "/mnt/data/stage4_work/WAAM_Thermal_Final/data/fem/FEM_Nodal_Temperature.csv",
+  "message": "Run the supplied ANSYS export macro and place the CSV at this path.",
+  "relative_path": "data/fem/FEM_Nodal_Temperature.csv"
+}

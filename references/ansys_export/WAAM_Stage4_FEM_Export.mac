@@ -1,0 +1,36 @@
+! WAAM Stage 4.0 — transient nodal temperature export template
+! Run only after a completed thermal solution with result sets in the RTH file.
+! This exports RAW ANSYS coordinates. Python later maps the legacy axes to
+! canonical x-longitudinal, y-transverse, z-vertical coordinates.
+!
+! IMPORTANT: verify jobname/result file before running. This template has not
+! been executed inside your local ANSYS installation by the Python audit.
+
+/POST1
+ALLSEL,ALL
+*GET,NSET_TOTAL,ACTIVE,0,SET,NSET
+*GET,NODE_TOTAL,NODE,0,COUNT
+
+*CFOPEN,FEM_Nodal_Temperature,csv
+*VWRITE,'result_set,time_s,node_id,x_raw_m,y_raw_m,z_raw_m,temperature_C'
+(A)
+
+SET,FIRST
+*DO,IRSET,1,NSET_TOTAL
+  *GET,CURRENT_TIME,ACTIVE,0,SET,TIME
+  *GET,NID,NODE,0,NUM,MIN
+  *DO,INODE,1,NODE_TOTAL
+    *GET,XN,NODE,NID,LOC,X
+    *GET,YN,NODE,NID,LOC,Y
+    *GET,ZN,NODE,NID,LOC,Z
+    *GET,TN,NODE,NID,TEMP
+    *VWRITE,IRSET,CURRENT_TIME,NID,XN,YN,ZN,TN
+    (I10,',',E20.12,',',I12,',',E20.12,',',E20.12,',',E20.12,',',E20.12)
+    NID=NDNEXT(NID)
+  *ENDDO
+  *IF,IRSET,LT,NSET_TOTAL,THEN
+    SET,NEXT
+  *ENDIF
+*ENDDO
+*CFCLOS
+FINISH

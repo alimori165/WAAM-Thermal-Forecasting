@@ -1,0 +1,21 @@
+sample,physical_sample,recording_segment_id,sequence_id,recording_gap_before_unknown,sequence_break_before,estimated_gap_before_s,build_id,channel,side_label,declared_role,lateral_offset_mm,absolute_offset_mm,depth_mm,mapping_status,mapping_basis
+W1_140A_S0,W1_140A,S0,W1_140A::S0,0,0,0.0,W1,D1,D,near,-20.0,20.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W1_140A_S0,W1_140A,S0,W1_140A::S0,0,0,0.0,W1,D2,D,far,-40.0,40.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W1_140A_S0,W1_140A,S0,W1_140A::S0,0,0,0.0,W1,U1,U,near,20.0,20.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W1_140A_S0,W1_140A,S0,W1_140A::S0,0,0,0.0,W1,U2,U,far,40.0,40.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W1_140A_S1,W1_140A,S1,W1_140A::S1,0,1,18.8,W1,D1,D,near,-20.0,20.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W1_140A_S1,W1_140A,S1,W1_140A::S1,0,1,18.8,W1,D2,D,far,-40.0,40.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W1_140A_S1,W1_140A,S1,W1_140A::S1,0,1,18.8,W1,U1,U,near,20.0,20.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W1_140A_S1,W1_140A,S1,W1_140A::S1,0,1,18.8,W1,U2,U,far,40.0,40.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W2_180A_S0,W2_180A,S0,W2_180A::S0,0,0,0.0,W2,D1,D,near,-20.0,20.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W2_180A_S0,W2_180A,S0,W2_180A::S0,0,0,0.0,W2,D2,D,far,-40.0,40.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W2_180A_S0,W2_180A,S0,W2_180A::S0,0,0,0.0,W2,U1,U,near,20.0,20.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W2_180A_S0,W2_180A,S0,W2_180A::S0,0,0,0.0,W2,U2,U,far,40.0,40.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W3_220A_S0,W3_220A,S0,W3_220A::S0,0,0,0.0,W3,D1,D,near,-20.0,20.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W3_220A_S0,W3_220A,S0,W3_220A::S0,0,0,0.0,W3,D2,D,far,-40.0,40.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W3_220A_S0,W3_220A,S0,W3_220A::S0,0,0,0.0,W3,U1,U,near,20.0,20.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W3_220A_S0,W3_220A,S0,W3_220A::S0,0,0,0.0,W3,U2,U,far,40.0,40.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W3_220A_S1,W3_220A,S1,W3_220A::S1,0,1,129.5,W3,D1,D,near,-20.0,20.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W3_220A_S1,W3_220A,S1,W3_220A::S1,0,1,129.5,W3,D2,D,far,-40.0,40.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W3_220A_S1,W3_220A,S1,W3_220A::S1,0,1,129.5,W3,U1,U,near,20.0,20.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response
+W3_220A_S1,W3_220A,S1,W3_220A::S1,0,1,129.5,W3,U2,U,far,40.0,40.0,10.0,justified_working_assumption,experimenter recollection plus relative thermal response

@@ -1,0 +1,21 @@
+sample,physical_sample,recording_segment_id,sequence_id,recording_gap_before_unknown,sequence_break_before,estimated_gap_before_s,build_id,channel,side_label,inferred_role,mapping_confidence,mapping_confidence_score,mapping_basis
+W1_140A_S0,W1_140A,S0,W1_140A::S0,0,0,0.0,W1,D1,D,D_near,high,0.44252673475549253,larger robust thermal response within side pair
+W1_140A_S0,W1_140A,S0,W1_140A::S0,0,0,0.0,W1,D2,D,D_far,high,0.44252673475549253,smaller robust thermal response within side pair
+W1_140A_S0,W1_140A,S0,W1_140A::S0,0,0,0.0,W1,U2,U,U_near,high,0.44327630639119914,larger robust thermal response within side pair
+W1_140A_S0,W1_140A,S0,W1_140A::S0,0,0,0.0,W1,U1,U,U_far,high,0.44327630639119914,smaller robust thermal response within side pair
+W1_140A_S1,W1_140A,S1,W1_140A::S1,0,1,18.8,W1,D1,D,D_near,high,0.6252450450492352,larger robust thermal response within side pair
+W1_140A_S1,W1_140A,S1,W1_140A::S1,0,1,18.8,W1,D2,D,D_far,high,0.6252450450492352,smaller robust thermal response within side pair
+W1_140A_S1,W1_140A,S1,W1_140A::S1,0,1,18.8,W1,U1,U,U_near,low,0.0563212402947107,larger robust thermal response within side pair
+W1_140A_S1,W1_140A,S1,W1_140A::S1,0,1,18.8,W1,U2,U,U_far,low,0.0563212402947107,smaller robust thermal response within side pair
+W2_180A_S0,W2_180A,S0,W2_180A::S0,0,0,0.0,W2,D1,D,D_near,medium,0.1791685766017952,larger robust thermal response within side pair
+W2_180A_S0,W2_180A,S0,W2_180A::S0,0,0,0.0,W2,D2,D,D_far,medium,0.1791685766017952,smaller robust thermal response within side pair
+W2_180A_S0,W2_180A,S0,W2_180A::S0,0,0,0.0,W2,U1,U,U_near,high,0.41789818198864276,larger robust thermal response within side pair
+W2_180A_S0,W2_180A,S0,W2_180A::S0,0,0,0.0,W2,U2,U,U_far,high,0.41789818198864276,smaller robust thermal response within side pair
+W3_220A_S0,W3_220A,S0,W3_220A::S0,0,0,0.0,W3,D2,D,D_near,low,0.05970835835814999,larger robust thermal response within side pair
+W3_220A_S0,W3_220A,S0,W3_220A::S0,0,0,0.0,W3,D1,D,D_far,low,0.05970835835814999,smaller robust thermal response within side pair
+W3_220A_S0,W3_220A,S0,W3_220A::S0,0,0,0.0,W3,U1,U,U_near,medium,0.1569913450548137,larger robust thermal response within side pair
+W3_220A_S0,W3_220A,S0,W3_220A::S0,0,0,0.0,W3,U2,U,U_far,medium,0.1569913450548137,smaller robust thermal response within side pair
+W3_220A_S1,W3_220A,S1,W3_220A::S1,0,1,129.5,W3,D1,D,D_near,medium,0.1352251415056524,larger robust thermal response within side pair
+W3_220A_S1,W3_220A,S1,W3_220A::S1,0,1,129.5,W3,D2,D,D_far,medium,0.1352251415056524,smaller robust thermal response within side pair
+W3_220A_S1,W3_220A,S1,W3_220A::S1,0,1,129.5,W3,U2,U,U_near,high,0.39927888702206865,larger robust thermal response within side pair
+W3_220A_S1,W3_220A,S1,W3_220A::S1,0,1,129.5,W3,U1,U,U_far,high,0.39927888702206865,smaller robust thermal response within side pair

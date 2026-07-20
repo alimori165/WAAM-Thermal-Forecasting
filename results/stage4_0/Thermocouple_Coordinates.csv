@@ -1,0 +1,5 @@
+sensor,x_long_mm,y_trans_mm,z_vertical_mm,side,radial_role,distance_from_weld_centerline_mm,mapping_status
+D1,75.0,-20.0,-5.0,D,near,20.0,working assumption supported by recollection and thermal response
+D2,75.0,-40.0,-5.0,D,far,40.0,working assumption supported by recollection and thermal response
+U1,75.0,20.0,-5.0,U,near,20.0,working assumption supported by recollection and thermal response
+U2,75.0,40.0,-5.0,U,far,40.0,working assumption supported by recollection and thermal response

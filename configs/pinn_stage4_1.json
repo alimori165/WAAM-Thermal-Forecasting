@@ -1,0 +1,28 @@
+{
+  "stage": "4.1-readiness",
+  "pathway": "no_ansys_sensor_constrained_inverse_pinn",
+  "numeric_fem_supervision": false,
+  "legacy_apdl_role": [
+    "geometry prior",
+    "temperature-dependent material-property prior",
+    "element-birth and layer-schedule prior",
+    "qualitative thermal-mechanical provenance"
+  ],
+  "legacy_apdl_not_allowed_as": [
+    "measured temperature field",
+    "validated FEM supervision dataset",
+    "direct substitute for nodal x-y-z-time-temperature output"
+  ],
+  "primary_training_data": "audited experimental thermocouple time histories",
+  "validation_design": [
+    "leave-one-sensor-out",
+    "leave-one-build-out",
+    "held-out event/time blocks"
+  ],
+  "recommended_first_model": {
+    "name": "APDL-prior sensor-constrained inverse PINN",
+    "domain": "2D transverse-depth mid-length section",
+    "output": "T(y,z,t | build/process/event state)",
+    "spatial_validation_limit": "only four thermocouple locations are experimentally observed"
+  }
+}

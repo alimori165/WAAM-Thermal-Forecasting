@@ -1,0 +1,44 @@
+name: Bug report
+about: Report a reproducible software or data-processing problem
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not attach restricted experimental data."
+  - type: input
+    id: stage
+    attributes:
+      label: Affected stage
+      placeholder: "Stage 1, Stage 3, Stage 4.5, repository validation, ..."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "Windows 11, Python 3.11.9, CPU"
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and full error
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
+  - type: dropdown
+    id: modified
+    attributes:
+      label: Were data or configuration files modified?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true

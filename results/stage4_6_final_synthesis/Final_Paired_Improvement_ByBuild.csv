@@ -1,0 +1,4 @@
+heldout_build,n_future_events,mean_event_MAE_improvement_C,median_event_MAE_improvement_C,fraction_events_improved,fraction_events_worsened,fraction_events_tied
+W1,23,1.0118792961908785,-0.03640384768882399,0.4782608695652174,0.5217391304347826,0.0
+W2,19,0.0,0.0,0.0,0.0,1.0
+W3,19,1.9950636643280335,1.6369243373909725,0.8947368421052632,0.10526315789473684,0.0

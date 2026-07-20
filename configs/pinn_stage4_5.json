@@ -1,0 +1,39 @@
+{
+  "stage": "4.5",
+  "name": "uncertainty_gated_causal_residual_PINN_hybrid",
+  "source_stage": "4.4",
+  "validation": {
+    "heldout_builds": ["W1", "W2", "W3"],
+    "calibration_event_budgets": [3, 5, 8],
+    "primary_calibration_event_budget": 5,
+    "split_policy": "pretrain the conditional PINN on the other two builds; use only the first K chronological events of the held-out build to calibrate a bounded residual blend and uncertainty gate; evaluate only on later events",
+    "future_test_rows_used_for_training_or_selection": false
+  },
+  "residual_blend": {
+    "alpha_grid_min": 0.0,
+    "alpha_grid_max": 1.0,
+    "alpha_grid_step": 0.05,
+    "minimum_calibration_events_to_open_gate": 5,
+    "minimum_oof_relative_improvement": 0.05,
+    "maximum_oof_alpha_iqr": 0.15,
+    "disagreement_clip_quantile": 0.95
+  },
+  "uncertainty": {
+    "conformal_coverage": 0.90,
+    "minimum_interval_half_width_C": 5.0
+  },
+  "runtime": {
+    "device": "cpu",
+    "seed": 151,
+    "cpu_threads": 2
+  },
+  "scientific_scope": {
+    "claimed": "a leakage-free, early-build-calibrated convex residual hybrid that preserves the causal thermocouple baseline unless out-of-fold calibration evidence supports a bounded PINN correction",
+    "not_claimed": [
+      "full-field FEM validation",
+      "sensor-free prediction",
+      "industrial generalization beyond three independent builds",
+      "a guarantee that the PINN correction improves every individual future event"
+    ]
+  }
+}

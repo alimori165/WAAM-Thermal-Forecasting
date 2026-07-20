@@ -1,0 +1,10 @@
+held_out_build,model,best_alpha,n_train,n_test
+W1,RidgeProcess,1000.0,45,26
+W1,RidgeCausal,100.0,45,26
+W1,RidgeDeltaCausal,1000.0,45,26
+W2,RidgeProcess,1000.0,48,23
+W2,RidgeCausal,100.0,48,23
+W2,RidgeDeltaCausal,1000.0,48,23
+W3,RidgeProcess,10.0,49,22
+W3,RidgeCausal,10.0,49,22
+W3,RidgeDeltaCausal,10.0,49,22

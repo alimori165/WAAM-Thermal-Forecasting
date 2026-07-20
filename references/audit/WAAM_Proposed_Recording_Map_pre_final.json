@@ -1,0 +1,91 @@
+{
+  "status": "proposed_audit_mapping",
+  "critical_note": "Use physical_group IDs for modeling until W2/W3 label is externally confirmed.",
+  "physical_groups": {
+    "Group A": {
+      "ordered_files": [
+        "waam.csv",
+        "waam1.csv"
+      ],
+      "proposed_build_label": "W3",
+      "label_confidence": "moderate",
+      "gap_policy": {
+        "waam1.csv": "known short logger restart; preserve as same sequence with explicit gap"
+      }
+    },
+    "Group B": {
+      "ordered_files": [
+        "waam2.csv",
+        "waam3.csv",
+        "waam33.csv"
+      ],
+      "proposed_build_label": "W1",
+      "label_confidence": "high",
+      "gap_policy": {
+        "waam3.csv": "unknown long gap; start new sequence",
+        "waam33.csv": "short logger restart after waam3; same sequence"
+      }
+    },
+    "Group C": {
+      "ordered_files": [
+        "waam4.csv",
+        "waam44.csv",
+        "waam5.csv",
+        "waam5_new.csv"
+      ],
+      "proposed_build_label": "W2",
+      "label_confidence": "moderate",
+      "gap_policy": {
+        "waam44.csv": "short logger restart after waam4; same sequence",
+        "waam5.csv": "unknown long gap; start new sequence",
+        "waam5_new.csv": "short restart after waam5, but exclude from quantitative model"
+      }
+    }
+  },
+  "file_quality": {
+    "waam.csv": {
+      "recommended_use": "Include",
+      "note": "First main recording of Group A; four sensors usable."
+    },
+    "waam1.csv": {
+      "recommended_use": "Include with file-specific event threshold",
+      "note": "Direct same-day continuation. Sampling changes to 1 s; later thermal rises are weaker."
+    },
+    "waam2.csv": {
+      "recommended_use": "Include",
+      "note": "Full high-quality recording with 24 conservative events."
+    },
+    "waam3.csv": {
+      "recommended_use": "Include as separate sequence",
+      "note": "Short 69 s recording containing one heating event; do not forecast across the long gap."
+    },
+    "waam33.csv": {
+      "recommended_use": "Include; down-weight D1",
+      "note": "Direct continuation of waam3 (~19 s inferred logger gap). D1 baseline is inconsistent."
+    },
+    "waam4.csv": {
+      "recommended_use": "Include; down-weight U2",
+      "note": "First main recording of Group C. U2 starts at ~12.5 °C and is not trustworthy."
+    },
+    "waam44.csv": {
+      "recommended_use": "Include with time-varying channel mask",
+      "note": "Direct continuation. U1 fails catastrophically around 4.7–5.0 ks; late narrow spikes require artifact rejection."
+    },
+    "waam5.csv": {
+      "recommended_use": "Exclude from model; retain as session marker",
+      "note": "34 s baseline-only file; no thermal event and no useful dynamic signal."
+    },
+    "waam5_new.csv": {
+      "recommended_use": "Exclude from quantitative model",
+      "note": "Same-session restart, but channels saturate/fail and no robust cross-sensor event is accepted."
+    }
+  },
+  "current_project_correction": {
+    "invalid_pairing": [
+      "waam4.csv",
+      "waam33.csv"
+    ],
+    "reason": "waam33.csv starts approximately 19 seconds after waam3.csv and is its direct continuation.",
+    "action": "rebuild Stage 1–3 from the corrected physical-group manifest"
+  }
+}

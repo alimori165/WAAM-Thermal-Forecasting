@@ -1,0 +1,23 @@
+{
+  "title": "WAAM Thermal Forecasting: Leakage-Aware Causal Modelling, Sensor-Constrained PINNs, and Safety-Gated Adaptation",
+  "description": "Audited WAAM thermal forecasting pipeline using real thermocouple data, physics-guided models, inverse PINNs, few-shot adaptation, and uncertainty-gated causal fallback.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Mori, Ali"
+    }
+  ],
+  "keywords": [
+    "WAAM",
+    "wire arc additive manufacturing",
+    "welding",
+    "thermal forecasting",
+    "thermocouple",
+    "scientific machine learning",
+    "PINN",
+    "process monitoring"
+  ],
+  "version": "1.5.0",
+  "publication_date": "2026-07-20"
+}

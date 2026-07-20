@@ -1,0 +1,74 @@
+{
+  "stage": "4.5",
+  "status": "completed_safe_hybrid_gate",
+  "independent_builds": 3,
+  "calibration_event_budgets": [
+    3,
+    5,
+    8
+  ],
+  "primary_calibration_event_budget": 5,
+  "validation_policy": "pretrain the conditional PINN on the other two builds; use only the first K chronological events of the held-out build to calibrate a bounded residual blend and uncertainty gate; evaluate only on later events",
+  "future_test_rows_used_for_training_or_selection": false,
+  "primary_pooled_event_balanced_MAE_C": {
+    "CausalBaseline": 26.624496954057932,
+    "ZeroShotPINN": 55.8108443621391,
+    "UngatedResidualBlend": 25.621555422342805,
+    "UncertaintyGatedHybrid": 25.621555422342805
+  },
+  "primary_hybrid_change_vs_causal_baseline_percent": 3.7669877235455713,
+  "primary_hybrid_change_vs_zero_shot_PINN_percent": 54.0921558969928,
+  "primary_gate_open_builds": [
+    "W1",
+    "W3"
+  ],
+  "fold_primary_results": {
+    "W1": {
+      "event_balanced_MAE_C": {
+        "CausalBaseline": 28.430787064159844,
+        "ZeroShotPINN": 54.40676026982523,
+        "UngatedResidualBlend": 27.418907767968964,
+        "UncertaintyGatedHybrid": 27.418907767968964
+      },
+      "gate_open": true,
+      "applied_alpha": 0.45,
+      "gate_reason": "calibration_evidence_supports_correction",
+      "best_model": "UngatedResidualBlend"
+    },
+    "W2": {
+      "event_balanced_MAE_C": {
+        "CausalBaseline": 33.42212712821609,
+        "ZeroShotPINN": 69.01785552270103,
+        "UngatedResidualBlend": 33.42212712821609,
+        "UncertaintyGatedHybrid": 33.42212712821609
+      },
+      "gate_open": false,
+      "applied_alpha": 0.0,
+      "gate_reason": "insufficient_oof_improvement;nonpositive_median_alpha",
+      "best_model": "CausalBaseline"
+    },
+    "W3": {
+      "event_balanced_MAE_C": {
+        "CausalBaseline": 17.640305067671147,
+        "ZeroShotPINN": 44.30351394490454,
+        "UngatedResidualBlend": 15.645241403343116,
+        "UncertaintyGatedHybrid": 15.645241403343116
+      },
+      "gate_open": true,
+      "applied_alpha": 0.15000000000000002,
+      "gate_reason": "calibration_evidence_supports_correction",
+      "best_model": "UngatedResidualBlend"
+    }
+  },
+  "scientific_scope": {
+    "claimed": "a leakage-free, early-build-calibrated convex residual hybrid that preserves the causal thermocouple baseline unless out-of-fold calibration evidence supports a bounded PINN correction",
+    "not_claimed": [
+      "full-field FEM validation",
+      "sensor-free prediction",
+      "industrial generalization beyond three independent builds",
+      "a guarantee that the PINN correction improves every individual future event"
+    ]
+  },
+  "conclusion": "The gate retained the causal fallback where early-build evidence rejected the PINN correction and applied only a bounded convex residual correction where leave-one-event-out calibration supported it.",
+  "next_stage": "Stage 4.6 manuscript-ready uncertainty analysis and optional incorporation of numerical FEM nodal fields if they become available"
+}

@@ -1,0 +1,63 @@
+{
+  "stage": "4.4",
+  "status": "completed_few_shot_adaptation_improved_zero_shot_but_not_causal_baseline",
+  "independent_builds": 3,
+  "calibration_event_budgets": [
+    3,
+    5,
+    8
+  ],
+  "primary_calibration_event_budget": 5,
+  "validation_policy": "pretrain on the other two physical builds; adapt only on the first K chronological thermal events of the held-out build; evaluate only on all later events",
+  "future_test_rows_used_for_training_or_selection": false,
+  "primary_pooled_event_balanced_MAE_C": {
+    "CausalBaseline": 26.624496954057932,
+    "ZeroShotPINN": 55.81084436096472,
+    "FewShotDataAdapter": 34.21137419374621,
+    "FewShotPINNAdapter": 44.2419969827612
+  },
+  "primary_best_model": "CausalBaseline",
+  "primary_best_MAE_C": 26.624496954057932,
+  "fewshot_PINN_change_vs_zero_shot_percent": 20.72867291413892,
+  "fewshot_PINN_change_vs_causal_baseline_percent": -66.17026439636871,
+  "fold_primary_results": {
+    "W1": {
+      "event_balanced_MAE_C": {
+        "CausalBaseline": 28.430787064159844,
+        "ZeroShotPINN": 54.40676026982523,
+        "FewShotDataAdapter": 37.72048117880047,
+        "FewShotPINNAdapter": 45.32990642819265
+      },
+      "best_model": "CausalBaseline"
+    },
+    "W2": {
+      "event_balanced_MAE_C": {
+        "CausalBaseline": 33.42212712821609,
+        "ZeroShotPINN": 69.01785552270103,
+        "FewShotDataAdapter": 41.753115916477185,
+        "FewShotPINNAdapter": 55.6216550410468
+      },
+      "best_model": "CausalBaseline"
+    },
+    "W3": {
+      "event_balanced_MAE_C": {
+        "CausalBaseline": 17.640305067671147,
+        "ZeroShotPINN": 44.30351394113414,
+        "FewShotDataAdapter": 22.42176612068636,
+        "FewShotPINNAdapter": 31.545395911584905
+      },
+      "best_model": "CausalBaseline"
+    }
+  },
+  "scientific_scope": {
+    "claimed": "few-shot chronological adaptation of a sensor-constrained PINN using only early thermal events from a new WAAM build",
+    "not_claimed": [
+      "zero-shot industrial generalization",
+      "sensor-free prediction",
+      "FEM-validated full spatial field accuracy",
+      "validation on more than three independent physical builds"
+    ]
+  },
+  "next_stage": "Stage 4.5 causal-residual hybrid with uncertainty calibration and optional numerical FEM-field supervision",
+  "conclusion": "Early-build adaptation substantially reduced zero-shot PINN error, but the causal thermocouple baseline remained superior for every build and calibration budget."
+}

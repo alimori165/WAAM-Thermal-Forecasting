@@ -1,0 +1,80 @@
+{
+  "stage": "4.6",
+  "status": "completed_final_project_lock",
+  "project_version": "1.5.0",
+  "independent_successful_builds": 3,
+  "final_model_decisions": {
+    "primary_next_event_peak_model": {
+      "model": "PhysicsResidualRidgeCausal",
+      "LOBO_MAE_C": 19.234884796230375,
+      "reason": "best strictly causal next-event model and lower MAE than persistence on every held-out build"
+    },
+    "secondary_schedule_known_peak_model": {
+      "model": "PhysicsMemoryScheduleAware",
+      "LOBO_MAE_C": 18.141287628878814,
+      "reason": "lowest peak-forecast MAE but requires the future schedule interval"
+    },
+    "within_build_PINN": {
+      "model": "W2 Sensor-Constrained PINN",
+      "heldout_event_MAE_C": 16.12420485104355,
+      "status": "exploratory reconstruction; no validated spatial-field claim"
+    },
+    "new_build_after_five_events": {
+      "model": "Uncertainty-Gated Hybrid with causal fallback",
+      "event_balanced_MAE_C": 25.621555422342805,
+      "baseline_MAE_C": 26.624496954057932,
+      "relative_improvement_percent": 3.7669877235455713,
+      "status": "best safety-oriented proof-of-concept; not statistically conclusive or deployment-ready"
+    }
+  },
+  "paired_hybrid_evidence": {
+    "n_future_events": 61,
+    "independent_builds": 3,
+    "mean_event_MAE_improvement_C": 1.0029415317151287,
+    "median_event_MAE_improvement_C": 0.0,
+    "fraction_events_improved": 0.45901639344262296,
+    "fraction_events_worsened": 0.22950819672131148,
+    "fraction_events_tied": 0.3114754098360656,
+    "hierarchical_bootstrap_replicates": 20000,
+    "hierarchical_bootstrap_mean_improvement_C": 0.9953621661851998,
+    "hierarchical_bootstrap_CI_C": [
+      -0.6179671641523198,
+      2.6521145689425136
+    ],
+    "hierarchical_bootstrap_probability_improvement_positive": 0.8651,
+    "paired_wilcoxon_one_sided_statistic_excluding_ties": 588.0,
+    "paired_wilcoxon_one_sided_pvalue_excluding_ties": 0.04458425301140778,
+    "primary_inference": "not_conclusive_at_build_cluster_level"
+  },
+  "uncertainty_audit": {
+    "nominal_coverage": 0.9,
+    "pointwise_coverage": 0.9737845990063875,
+    "event_balanced_coverage": 0.97153943771669,
+    "coverage_gap_vs_nominal": 0.07153943771669002,
+    "mean_interval_width_C": 211.51049441649764,
+    "event_balanced_MAE_C": 25.621555422342805,
+    "width_to_twice_MAE_ratio": 4.127588878387411,
+    "independent_builds": 3,
+    "future_events": 61,
+    "deployment_ready": false,
+    "reason": "coverage is conservative but intervals are too wide and only three independent builds are available"
+  },
+  "claim_boundary": {
+    "claim": "audited proof-of-concept combining causal next-event peak forecasting, within-build sensor-constrained PINN reconstruction, and a safety-gated early-build residual hybrid",
+    "not_claimed": [
+      "industrial deployment readiness",
+      "validated full three-dimensional temperature fields",
+      "sensor-free operation",
+      "generalization beyond the three independent successful builds",
+      "statistically conclusive superiority of the Stage 4.5 hybrid over the causal fallback"
+    ]
+  },
+  "locked_conclusion": "The causal physics-guided next-event model is the final primary forecasting model. The PINN is supported for within-build sensor-constrained reconstruction, while cross-build use must remain behind a causal fallback gate. The Stage 4.5 hybrid provides a small pooled improvement, but its build-cluster bootstrap interval includes zero and its intervals are too wide for deployment.",
+  "project_complete": true,
+  "optional_future_work": [
+    "validate on at least ten independent builds",
+    "add independent spatial thermal fields from calibrated FEM or thermography",
+    "recalibrate uncertainty intervals on an external build set",
+    "evaluate real-time latency and control safety outside the present research scope"
+  ]
+}

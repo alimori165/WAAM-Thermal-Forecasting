@@ -1,0 +1,26 @@
+{
+  "version": "1.0.1",
+  "forecasting_records": 71,
+  "independent_builds": 3,
+  "primary_causal_model": "PhysicsResidualRidgeCausal",
+  "primary_causal_mae_C": 19.234884796230375,
+  "primary_causal_rmse_C": 26.24013704807252,
+  "primary_causal_r2": 0.7360469551143052,
+  "mae_improvement_vs_persistence_percent": 20.25512655906963,
+  "buildwise_mae_improvement_percent": {
+    "W1": 7.553402732895524,
+    "W2": 18.968965656528045,
+    "W3": 29.45558470714694
+  },
+  "best_ablation_model": "PhysicsResidualRidgeCausal",
+  "best_ablation_mae_C": 19.234884796230375,
+  "single_sensor_audited_event_count": 1,
+  "strict_transition_exclusion_primary_mae_C": 19.605257927216947,
+  "strict_transition_exclusion_mae_change_percent": 1.9255281999877474,
+  "maximum_primary_absolute_error_C": 74.65902323631809,
+  "w3_primary_r2": -0.10192426564771595,
+  "w3_interpretation": "MAE improves, but negative R2 means event-to-event variation is not reproduced reliably",
+  "project_status": "completed audited proof-of-concept",
+  "final_reporting_status": "locked with sensitivity and build-wise diagnostics",
+  "full_pinn_status": "not scientifically justified without spatial/FEM temperature-field data"
+}

@@ -1,0 +1,11 @@
+{
+  "forecasting_records": 71,
+  "independent_builds": 3,
+  "best_overall_model_by_mae": "PhysicsMemoryScheduleAware",
+  "best_overall_mae_C": 18.141287628878814,
+  "best_causal_model_by_mae": "PhysicsResidualRidgeCausal",
+  "best_causal_mae_C": 19.234884796230375,
+  "validation": "leave-one-build-out",
+  "schedule_aware_results_must_be_reported_separately": true,
+  "full_pinn_status": "not yet justified by available spatial data"
+}

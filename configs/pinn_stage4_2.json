@@ -1,0 +1,82 @@
+{
+  "stage": "4.2",
+  "name": "first_real_sensor_constrained_inverse_PINN_baseline",
+  "baseline_build": {
+    "sample_key": "W2_180A_S0",
+    "reason": "clean uninterrupted single-pass build with four usable thermocouples"
+  },
+  "dataset": {
+    "coarse_step_s": 5.0,
+    "dense_step_s": 1.0,
+    "dense_pre_trigger_s": 20.0,
+    "dense_post_trigger_s": 100.0,
+    "baseline_window_s": 30.0
+  },
+  "validation": {
+    "heldout_event_ids": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "split_policy": "withhold complete thermal events from all four sensor histories"
+  },
+  "model": {
+    "hidden_width": 64,
+    "hidden_layers": 4,
+    "ambient_C": 30.0,
+    "temperature_scale_C": 500.0,
+    "time_scale_s": 500.0
+  },
+  "training": {
+    "seed": 42,
+    "device": "cpu",
+    "cpu_threads": 2,
+    "epochs": 600,
+    "learning_rate": 0.001,
+    "data_batch_size": 512,
+    "physics_ramp_epochs": 200,
+    "gradient_clip_norm": 10.0,
+    "history_interval_epochs": 25,
+    "physics_finetune_epochs": 100,
+    "physics_finetune_learning_rate": 0.0003
+  },
+  "physics": {
+    "interior_batch_size": 256,
+    "top_boundary_batch_size": 128,
+    "bottom_boundary_batch_size": 64,
+    "interior_time_cap_s": 400.0,
+    "top_time_cap_s": 250.0,
+    "bottom_time_cap_s": 400.0,
+    "source_sigma_y_mm": 8.0,
+    "emissivity": 0.75,
+    "convection_prior_W_m2K": 15.0,
+    "efficiency_prior": 0.7,
+    "pde_residual_scale_K_s": 3.0,
+    "top_flux_scale_W_m2": 10000000.0,
+    "bottom_flux_scale_W_m2": 100000.0
+  },
+  "loss_weights": {
+    "pde": 0.001,
+    "top_boundary": 0.001,
+    "bottom_boundary": 0.0002,
+    "inverse_parameter_prior": 0.001
+  },
+  "field_snapshots": {
+    "event_id": 10,
+    "relative_times_s": [
+      -10.0,
+      20.0,
+      60.0,
+      150.0
+    ]
+  },
+  "scientific_scope": {
+    "claimed": "sensor-constrained physics-consistent reconstruction of the W2 transverse-depth substrate temperature field",
+    "not_claimed": [
+      "validated full 3D temperature field",
+      "FEM-supervised spatial accuracy",
+      "industrial generalization beyond the three audited builds"
+    ]
+  }
+}

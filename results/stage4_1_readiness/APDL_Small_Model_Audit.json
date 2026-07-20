@@ -1,0 +1,14 @@
+{
+  "source_file": "/mnt/data/WAAM_PINN_Stage4_1_Readiness/references/fem_legacy/final.lgw",
+  "model_classification": "small legacy element-activation demonstration / reduced build",
+  "parsed": {
+    "nstx": 3.0,
+    "nsty": 3.0,
+    "nstz": 3.0,
+    "declared_nst": 5.0,
+    "fixed_activation_temperature_C": 1650.0
+  },
+  "scientific_status": "usable_only_for_code_provenance_and_small-model_smoke_tests",
+  "numeric_temperature_field_available": false,
+  "warning": "The declared nst=5 is not the active deposition loop; the active loop dimensions are nstx/nsty/nstz and do not represent the audited 25-layer build."
+}

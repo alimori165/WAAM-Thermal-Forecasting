@@ -1,0 +1,105 @@
+{
+  "W1_140A_S0": {
+    "build_id": "W1",
+    "physical_sample": "W1_140A",
+    "recording_segment_id": "S0",
+    "sequence_id": "W1_140A::S0",
+    "common_dt_s": 1.0,
+    "duration_s": 69.0,
+    "valid_time_window_s": [
+      0.0,
+      70.0
+    ],
+    "detected_events": 1,
+    "expected_layer_count_approx": 27,
+    "included_channels": [
+      "D1",
+      "D2",
+      "U1",
+      "U2"
+    ],
+    "source_file": "W1_140A_S0.csv"
+  },
+  "W1_140A_S1": {
+    "build_id": "W1",
+    "physical_sample": "W1_140A",
+    "recording_segment_id": "S1",
+    "sequence_id": "W1_140A::S1",
+    "common_dt_s": 0.1999999999998181,
+    "duration_s": 9861.199999991031,
+    "valid_time_window_s": [
+      0.0,
+      9861.2
+    ],
+    "detected_events": 27,
+    "expected_layer_count_approx": 27,
+    "included_channels": [
+      "D1",
+      "D2",
+      "U1",
+      "U2"
+    ],
+    "source_file": "W1_140A_S1.csv"
+  },
+  "W2_180A_S0": {
+    "build_id": "W2",
+    "physical_sample": "W2_180A",
+    "recording_segment_id": "S0",
+    "sequence_id": "W2_180A::S0",
+    "common_dt_s": 0.1999999999998181,
+    "duration_s": 10764.399999990208,
+    "valid_time_window_s": [
+      0.0,
+      10764.5
+    ],
+    "detected_events": 24,
+    "expected_layer_count_approx": 26,
+    "included_channels": [
+      "D1",
+      "D2",
+      "U1",
+      "U2"
+    ],
+    "source_file": "W2_180A_S0.csv"
+  },
+  "W3_220A_S0": {
+    "build_id": "W3",
+    "physical_sample": "W3_220A",
+    "recording_segment_id": "S0",
+    "sequence_id": "W3_220A::S0",
+    "common_dt_s": 0.20000000000001705,
+    "duration_s": 1179.8000000001005,
+    "valid_time_window_s": [
+      0.0,
+      1180.0
+    ],
+    "detected_events": 7,
+    "expected_layer_count_approx": 24,
+    "included_channels": [
+      "D1",
+      "D2",
+      "U1"
+    ],
+    "source_file": "W3_220A_S0.csv"
+  },
+  "W3_220A_S1": {
+    "build_id": "W3",
+    "physical_sample": "W3_220A",
+    "recording_segment_id": "S1",
+    "sequence_id": "W3_220A::S1",
+    "common_dt_s": 0.1999999999998181,
+    "duration_s": 4668.799999995754,
+    "valid_time_window_s": [
+      1.0,
+      4670.0
+    ],
+    "detected_events": 17,
+    "expected_layer_count_approx": 24,
+    "included_channels": [
+      "D2",
+      "U1",
+      "U2"
+    ],
+    "source_file": "W3_220A_S1.csv"
+  }
+}

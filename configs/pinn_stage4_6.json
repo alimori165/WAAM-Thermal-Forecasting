@@ -1,0 +1,27 @@
+{
+  "stage": "4.6",
+  "name": "final_evidence_synthesis_uncertainty_audit_and_project_lock",
+  "primary_calibration_event_budget": 5,
+  "nominal_interval_coverage": 0.90,
+  "bootstrap": {
+    "replicates": 20000,
+    "seed": 151,
+    "confidence_level": 0.95
+  },
+  "decision_rules": {
+    "minimum_gate_events": 5,
+    "interval_mean_width_warning_C": 100.0,
+    "minimum_independent_builds_for_deployment_claim": 10,
+    "spatial_field_validation_required": true
+  },
+  "scientific_scope": {
+    "claim": "audited proof-of-concept combining causal next-event peak forecasting, within-build sensor-constrained PINN reconstruction, and a safety-gated early-build residual hybrid",
+    "not_claimed": [
+      "industrial deployment readiness",
+      "validated full three-dimensional temperature fields",
+      "sensor-free operation",
+      "generalization beyond the three independent successful builds",
+      "statistically conclusive superiority of the Stage 4.5 hybrid over the causal fallback"
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "source_file": "/mnt/data/stage4_work/WAAM_Thermal_Final/references/WAAM_simulation.lgw",
+  "parsed_set_values": {
+    "bpl": "0.15",
+    "th": "0.01",
+    "w_1": "0.1",
+    "w": "w_1/2",
+    "v": "1.2e-3",
+    "pt": "7E-3",
+    "ph": "5E-2",
+    "nld1": "81",
+    "nld2": "NLD1/3",
+    "nld3": "NLD2/3",
+    "nld4": "NLD3/3",
+    "x": "(bpl*1000)/NLD1",
+    "w1": "7/1000",
+    "w2": "5/1000",
+    "w3": "5/1000",
+    "w4": "10/1000",
+    "w5": "10/1000",
+    "w6": "6/1000",
+    "w7": "7/1000",
+    "l": "bpl",
+    "n_": "",
+    "nstx": "7",
+    "nsty": "3",
+    "nstz": "81",
+    "tr": "bpl/v",
+    "t": "tr/nld1",
+    "nauxf1": "node(0.001*i,0.002*j,0.001*x*k)",
+    "x_coord": "0.001*i",
+    "t_temp": "T0 * exp(-((x_coord - mu)**2)/(2*sigma**2))",
+    "tw": "(k*t)+((j-1)*nstz*t*2)",
+    "e": "enearn(nauxF1)",
+    "tcooling": "2*j*nstz*t",
+    "tdis": "150"
+  },
+  "canonical_mapping": {
+    "canonical_x_long_mm": "1000 * raw_ansys_z_m",
+    "canonical_y_trans_mm": "1000 * raw_ansys_x_m for the modeled half; mirror sign for the opposite half",
+    "canonical_z_vertical_mm": "1000 * raw_ansys_y_m",
+    "note": "The supplied APDL appears to use a transverse half-model with symmetry at raw X=0."
+  },
+  "findings": [
+    {
+      "severity": "high",
+      "code": "GENERIC_SPEED",
+      "message": "Legacy APDL uses 1.2 mm/s, which does not match 140 A, 180 A, or 220 A successful-build travel speeds."
+    },
+    {
+      "severity": "medium",
+      "code": "WALL_HALF_WIDTH",
+      "message": "Legacy APDL sets a 7 mm half print width (14 mm full), while the experimental wall width is approximately 20 mm."
+    },
+    {
+      "severity": "high",
+      "code": "LAYER_COUNT",
+      "message": "Legacy APDL demonstration loop uses nsty=3 and is not a 24\u201327 layer build schedule."
+    },
+    {
+      "severity": "critical",
+      "code": "UNDEFINED_GAUSSIAN_PARAMETERS",
+      "message": "Gaussian expressions reference parameters not defined in the supplied file: T0, mu, sigma."
+    },
+    {
+      "severity": "medium",
+      "code": "NO_RADIATION",
+      "message": "No explicit radiation/emissivity boundary command was found in the supplied APDL file."
+    },
+    {
+      "severity": "info",
+      "code": "BASE_EFFECTIVE_HTC",
+      "message": "A 600 W/m\u00b2K effective bottom convection/contact coefficient is present."
+    },
+    {
+      "severity": "medium",
+      "code": "AMBIENT_MISMATCH",
+      "message": "Legacy APDL applies 25 \u00b0C ambient in convection commands; audited experiment configuration uses 30 \u00b0C."
+    },
+    {
+      "severity": "info",
+      "code": "HALF_MODEL",
+      "message": "The wall is created from raw X=0 to 7 mm on a transverse half-domain; full D/U symmetry requires mirroring or a full-width model."
+    },
+    {
+      "severity": "high",
+      "code": "NO_SPATIAL_EXPORT",
+      "message": "The supplied APDL does not export a tidy nodal x-y-z-time-temperature table required for PINN supervision."
+    }
+  ],
+  "status": "requires_revision_before_pinn_fem_generation"
+}

@@ -1,0 +1,470 @@
+{
+  "project": {
+    "name": "WAAM Thermal Forecasting",
+    "description": "Leakage-aware WAAM thermal forecasting with real thermocouple data, physics-guided models, inverse PINNs, and safety-gated adaptation.",
+    "version": "1.5.0"
+  },
+  "experiment": {
+    "ambient_temperature_C": 30.0,
+    "interpass_temperature_target_C": 200.0,
+    "interpass_temperature_observed_min_C": 185.0,
+    "deposition_duration_range_s": [
+      40.0,
+      90.0
+    ],
+    "dwell_time_guidance_s": {
+      "lower_layers": 60.0,
+      "middle_layers": 300.0,
+      "upper_layers": 900.0
+    },
+    "substrate": {
+      "material": "St37 steel",
+      "length_mm": 150.0,
+      "width_mm": 100.0,
+      "thickness_mm": 10.0
+    },
+    "wall": {
+      "deposition_length_mm": 150.0,
+      "nominal_height_mm": 50.0,
+      "nominal_width_mm": 20.0,
+      "nominal_layer_height_mm": 2.0,
+      "weld_centerline_y_mm": 0.0,
+      "photo_30mm_annotation_policy": "ignored; user-confirmed geometry controls the model"
+    },
+    "sensor_depth_mm": 5.0,
+    "sensor_mapping": {
+      "D1": {
+        "side": "D",
+        "role": "near",
+        "lateral_offset_mm": -20.0,
+        "depth_mm": 5.0,
+        "x_mm": 75.0,
+        "z_mm": -5.0
+      },
+      "D2": {
+        "side": "D",
+        "role": "far",
+        "lateral_offset_mm": -40.0,
+        "depth_mm": 5.0,
+        "x_mm": 75.0,
+        "z_mm": -5.0
+      },
+      "U1": {
+        "side": "U",
+        "role": "near",
+        "lateral_offset_mm": 20.0,
+        "depth_mm": 5.0,
+        "x_mm": 75.0,
+        "z_mm": -5.0
+      },
+      "U2": {
+        "side": "U",
+        "role": "far",
+        "lateral_offset_mm": 40.0,
+        "depth_mm": 5.0,
+        "x_mm": 75.0,
+        "z_mm": -5.0
+      }
+    },
+    "sensor_mapping_status": "justified working assumption supported by experimenter recollection and relative thermal response; D/U left-right naming is arbitrary",
+    "logger_operation": "connected shortly before deposition and retained through wall completion; short logger stops occurred during sensor reconnection",
+    "sample_mapping_status": "audited working mapping supported by chronology, event counts, build photos, and experimenter recollection",
+    "final_validation_note": "v1.0.1 adds build-wise improvement, extreme-temperature diagnostics, explicit W3 measurement-composition caveats, and sensitivity analysis for one manually audited single-vote event.",
+    "coordinate_system": {
+      "origin": "substrate top surface at the longitudinal start and weld centerline",
+      "x_axis": "longitudinal deposition direction",
+      "y_axis": "transverse direction; D side negative and U side positive by modeling convention",
+      "z_axis": "vertical direction; substrate is -10 to 0 mm and wall is 0 to +50 mm",
+      "units": "mm"
+    },
+    "sensor_longitudinal_location_mm": 75.0,
+    "sensor_depth_interpretation": "5 mm below the top surface, approximately substrate mid-thickness",
+    "deposition_direction": "along the 150 mm substrate length"
+  },
+  "samples": {
+    "W1_140A_S0": {
+      "source_file": "W1_140A_S0.csv",
+      "build_id": "W1",
+      "physical_sample": "W1_140A",
+      "recording_segment_id": "S0",
+      "sequence_id": "W1_140A::S0",
+      "sequence_break_before": false,
+      "recording_gap_before_unknown": false,
+      "estimated_gap_before_s": 0.0,
+      "event_index_offset": 0,
+      "include_in_main_training": true,
+      "valid_time_window_s": [
+        0.0,
+        70.0
+      ],
+      "channel_weight_overrides": {
+        "D1": 1.0,
+        "D2": 1.0,
+        "U1": 1.0,
+        "U2": 1.0
+      },
+      "current_A": 140.0,
+      "voltage_V": 24.0,
+      "wire_feed_rate_mm_s": 40.0,
+      "travel_speed_cm_min": 20.4,
+      "travel_speed_mm_s": 3.4,
+      "heat_input_kJ_mm": 0.6,
+      "gas_flow_rate_L_min": 18.0,
+      "weld_pass_type": "double-pass",
+      "passes_per_layer": 2,
+      "torch_path": "alternating forward-return deposition; second pass returns in the opposite direction",
+      "overlap_percent": 30.0,
+      "expected_layer_count_approx": 27,
+      "event_unit": "thermal_layer_cycle",
+      "source_file_note": "Short first logger segment containing the initial observed layer cycle."
+    },
+    "W1_140A_S1": {
+      "source_file": "W1_140A_S1.csv",
+      "build_id": "W1",
+      "physical_sample": "W1_140A",
+      "recording_segment_id": "S1",
+      "sequence_id": "W1_140A::S1",
+      "sequence_break_before": true,
+      "recording_gap_before_unknown": false,
+      "estimated_gap_before_s": 18.8,
+      "event_index_offset": 1,
+      "include_in_main_training": true,
+      "valid_time_window_s": [
+        0.0,
+        9861.2
+      ],
+      "channel_weight_overrides": {
+        "D1": 1.0,
+        "D2": 1.0,
+        "U1": 1.0,
+        "U2": 1.0
+      },
+      "current_A": 140.0,
+      "voltage_V": 24.0,
+      "wire_feed_rate_mm_s": 40.0,
+      "travel_speed_cm_min": 20.4,
+      "travel_speed_mm_s": 3.4,
+      "heat_input_kJ_mm": 0.6,
+      "gas_flow_rate_L_min": 18.0,
+      "weld_pass_type": "double-pass",
+      "passes_per_layer": 2,
+      "torch_path": "alternating forward-return deposition; second pass returns in the opposite direction",
+      "overlap_percent": 30.0,
+      "expected_layer_count_approx": 27,
+      "event_unit": "thermal_layer_cycle",
+      "source_file_note": "Direct logger restart after the short W1 segment; treated as a separate forecasting sequence to avoid crossing the reconnection boundary."
+    },
+    "W2_180A_S0": {
+      "source_file": "W2_180A_S0.csv",
+      "build_id": "W2",
+      "physical_sample": "W2_180A",
+      "recording_segment_id": "S0",
+      "sequence_id": "W2_180A::S0",
+      "sequence_break_before": false,
+      "recording_gap_before_unknown": false,
+      "estimated_gap_before_s": 0.0,
+      "event_index_offset": 0,
+      "include_in_main_training": true,
+      "valid_time_window_s": [
+        0.0,
+        10764.5
+      ],
+      "channel_weight_overrides": {
+        "D1": 1.0,
+        "D2": 1.0,
+        "U1": 1.0,
+        "U2": 1.0
+      },
+      "current_A": 180.0,
+      "voltage_V": 23.5,
+      "wire_feed_rate_mm_s": 48.3,
+      "travel_speed_cm_min": 12.6,
+      "travel_speed_mm_s": 2.1,
+      "heat_input_kJ_mm": 1.2,
+      "gas_flow_rate_L_min": 18.0,
+      "weld_pass_type": "single-pass",
+      "passes_per_layer": 1,
+      "torch_path": "one deposition pass; arc off during manual return to the starting end",
+      "overlap_percent": 0.0,
+      "expected_layer_count_approx": 26,
+      "event_unit": "single_pass_layer",
+      "source_file_note": "Successful 180 A wall."
+    },
+    "W3_220A_S0": {
+      "source_file": "W3_220A_S0.csv",
+      "build_id": "W3",
+      "physical_sample": "W3_220A",
+      "recording_segment_id": "S0",
+      "sequence_id": "W3_220A::S0",
+      "sequence_break_before": false,
+      "recording_gap_before_unknown": false,
+      "estimated_gap_before_s": 0.0,
+      "event_index_offset": 0,
+      "include_in_main_training": true,
+      "valid_time_window_s": [
+        0.0,
+        1180.0
+      ],
+      "channel_weight_overrides": {
+        "D1": 1.0,
+        "D2": 1.0,
+        "U1": 1.0,
+        "U2": 0.0
+      },
+      "channel_override_notes": {
+        "U2": "invalid initial baseline and unstable reconnection response"
+      },
+      "current_A": 220.0,
+      "voltage_V": 24.0,
+      "wire_feed_rate_mm_s": 75.0,
+      "travel_speed_cm_min": 10.3,
+      "travel_speed_mm_s": 1.7166666667,
+      "heat_input_kJ_mm": 1.8,
+      "gas_flow_rate_L_min": 18.0,
+      "weld_pass_type": "single-pass",
+      "passes_per_layer": 1,
+      "torch_path": "one deposition pass; arc off during manual return to the starting end",
+      "overlap_percent": 0.0,
+      "expected_layer_count_approx": 24,
+      "event_unit": "single_pass_layer",
+      "source_file_note": "First segment of the successful repeated 220 A wall; U2 excluded."
+    },
+    "W3_220A_S1": {
+      "source_file": "W3_220A_S1.csv",
+      "build_id": "W3",
+      "physical_sample": "W3_220A",
+      "recording_segment_id": "S1",
+      "sequence_id": "W3_220A::S1",
+      "sequence_break_before": true,
+      "recording_gap_before_unknown": false,
+      "estimated_gap_before_s": 129.5,
+      "event_index_offset": 7,
+      "include_in_main_training": true,
+      "valid_time_window_s": [
+        1.0,
+        4670.0
+      ],
+      "channel_weight_overrides": {
+        "D1": 0.1,
+        "D2": 1.0,
+        "U1": 1.0,
+        "U2": 1.0
+      },
+      "recording_window_note": "Truncated before U1 electrical failure at approximately 4674.6 s; later spikes are not used.",
+      "current_A": 220.0,
+      "voltage_V": 24.0,
+      "wire_feed_rate_mm_s": 75.0,
+      "travel_speed_cm_min": 10.3,
+      "travel_speed_mm_s": 1.7166666667,
+      "heat_input_kJ_mm": 1.8,
+      "gas_flow_rate_L_min": 18.0,
+      "weld_pass_type": "single-pass",
+      "passes_per_layer": 1,
+      "torch_path": "one deposition pass; arc off during manual return to the starting end",
+      "overlap_percent": 0.0,
+      "expected_layer_count_approx": 24,
+      "event_unit": "single_pass_layer",
+      "source_file_note": "Continuation of successful repeated 220 A wall; conservative cutoff excludes sensor failure.",
+      "channel_override_notes": {
+        "D1": "hot-restart baseline shift after sensor reconnection; retained for plots but excluded from event consensus and model target"
+      },
+      "audited_trigger_times_s": [
+        42.0,
+        213.4,
+        355.6,
+        512.0,
+        653.0,
+        1058.0,
+        1229.2,
+        1416.2,
+        1912.2,
+        2083.4,
+        2392.6,
+        2533.6,
+        2860.8,
+        3154.2,
+        3844.6,
+        4176.6,
+        4507.8
+      ],
+      "audited_trigger_note": "Cross-sensor and visual review of the clean pre-failure interval; used because reconnection-induced channel shifts destabilize a single global automatic detector."
+    }
+  },
+  "auxiliary_data": {
+    "failed_build": {
+      "build_id": "W3_failed",
+      "current_A": 220.0,
+      "files": [
+        "W3_220A_failed_S0.csv",
+        "W3_220A_failed_S1.csv"
+      ],
+      "status": "failed or collapsed first 220 A attempt",
+      "use": "out-of-distribution/failure research only; excluded from all main-model fitting and validation"
+    },
+    "rejected": {
+      "files": [
+        "waam5_baseline_only.csv",
+        "waam5_new_sensor_failure.csv"
+      ],
+      "use": "provenance only; excluded from quantitative analysis"
+    }
+  },
+  "preprocessing": {
+    "valid_temperature_range_C": [
+      -20.0,
+      1800.0
+    ],
+    "baseline_window_s": 30.0,
+    "spike_window_s": 1.0,
+    "spike_threshold_C": 60.0,
+    "smoothing_window_s": 5.0,
+    "frozen_tail_min_s": 10.0
+  },
+  "event_detection": {
+    "aggregate_smoothing_s": 5.0,
+    "minimum_channel_weight": 0.5,
+    "derivative_smoothing_s": 3.0,
+    "derivative_aggregate_smoothing_s": 1.0,
+    "derivative_scale_percentile": 99.5,
+    "derivative_normalized_clip": 3.0,
+    "minimum_event_separation_s": 55.0,
+    "minimum_derivative_height_normalized": 0.1,
+    "minimum_derivative_prominence_normalized": 0.05,
+    "sensor_vote_window_s": 15.0,
+    "channel_vote_threshold_normalized": 0.14,
+    "minimum_channel_votes": 2,
+    "require_both_sensor_sides": true,
+    "temperature_rise_window_before_s": 20.0,
+    "temperature_rise_window_after_s": 60.0,
+    "minimum_median_channel_rise_C": 20.0,
+    "temperature_peak_search_after_trigger_s": 60.0,
+    "recording_end_guard_s": 20.0,
+    "minimum_partial_vote_median_rise_C": 30.0,
+    "interpretation_note": "Accepted events are thermal layer cycles. In W1 each layer cycle contains two opposite-direction overlapping deposition passes."
+  },
+  "material": {
+    "source": "WAAM_simulation.lgw",
+    "temperature_C": [
+      25.0,
+      690.0,
+      723.0,
+      853.0,
+      1000.0,
+      1450.0,
+      1512.0,
+      1537.0,
+      2230.0
+    ],
+    "thermal_conductivity_W_mK": [
+      74.0,
+      35.7,
+      34.1,
+      29.6,
+      29.0,
+      32.0,
+      33.6,
+      35.0,
+      35.0
+    ],
+    "density_kg_m3": [
+      7863.0,
+      7658.0,
+      7648.0,
+      7619.0,
+      7587.0,
+      7323.0,
+      7287.0,
+      7257.0,
+      6449.0
+    ],
+    "specific_heat_J_kgK": [
+      446.0,
+      841.0,
+      887.0,
+      793.0,
+      623.0,
+      729.0,
+      741.0,
+      748.0,
+      795.0
+    ],
+    "interpolation_note": "Values not explicitly tabulated in the APDL file are linearly interpolated placeholders for a common temperature grid."
+  },
+  "boundary_condition_initial_guesses": {
+    "air_convection_W_m2K": 15.0,
+    "base_contact_effective_W_m2K": 600.0,
+    "emissivity": 0.75,
+    "emissivity_status": "initial guess; not uniquely identified from the available thermocouple records"
+  },
+  "stage2": {
+    "ridge_alphas": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0
+    ],
+    "mlp_seeds": 20,
+    "mlp_hidden_units": 8,
+    "mlp_alpha": 10.0,
+    "mlp_max_iter": 2000,
+    "target": "target_next_consensus_peak_C",
+    "validation": "leave-one-build-out"
+  },
+  "stage3": {
+    "ridge_alphas": [
+      1.0,
+      3.0,
+      10.0,
+      30.0,
+      100.0,
+      300.0,
+      1000.0
+    ],
+    "mlp_seeds": 20,
+    "mlp_hidden_units": 8,
+    "mlp_alpha": 10.0,
+    "mlp_max_iter": 2500,
+    "ambient_temperature_C": 30.0,
+    "validation": "leave-one-build-out",
+    "causal_interval_proxy": "previous_trigger_interval_s",
+    "schedule_aware_interval": "forecast_horizon_s",
+    "full_pinn_status": "not justified by four thermocouple traces alone; spatial/FEM field data are still required"
+  },
+  "final_validation": {
+    "primary_model": "PhysicsResidualRidgeCausal",
+    "schedule_aware_models_reported_separately": true,
+    "independent_build_count": 3,
+    "claim_scope": "proof-of-concept next-layer thermal peak forecasting",
+    "version": "1.5.0",
+    "single_vote_event_policy": "retain only when manually audited; always report strict current-row and transition-touch sensitivity analyses",
+    "w3_reporting_rule": "report MAE improvement but do not claim trend reconstruction when held-out R2 is negative",
+    "extreme_temperature_reporting": "report bias and maximum absolute error by target-temperature band",
+    "stage4_6_lock": "Primary next-event model: PhysicsResidualRidgeCausal; cross-build PINN use remains behind the Stage 4.5 causal fallback gate; full-field validation is not claimed."
+  },
+  "stage4": {
+    "stage": "4.0",
+    "purpose": "PINN/FEM data-readiness, canonical geometry, provisional moving-source schedule, and ANSYS export scaffold",
+    "status_before_run": "geometry ready; spatial FEM temperature field pending",
+    "canonical_coordinate_system": "x longitudinal, y transverse, z vertical; millimetres and seconds",
+    "initial_pinn_scope": "3D transient substrate-plus-wall envelope; training deferred until FEM field export is available",
+    "thermocouple_supervision": "four points at x=75 mm, z=-5 mm, y=\u00b120 and \u00b140 mm",
+    "fem_export_required_columns": [
+      "result_set",
+      "time_s",
+      "node_id",
+      "x_raw_m",
+      "y_raw_m",
+      "z_raw_m",
+      "temperature_C"
+    ],
+    "legacy_apdl_coordinate_mapping": {
+      "canonical_x_long_mm": "1000 * raw_ansys_z_m",
+      "canonical_y_trans_mm": "1000 * raw_ansys_x_m for the modeled half; mirror sign for the opposite half",
+      "canonical_z_vertical_mm": "1000 * raw_ansys_y_m",
+      "note": "The supplied APDL appears to use a transverse half-model with symmetry at raw X=0."
+    },
+    "readiness_rule": "do not train or report a full PINN until spatial FEM temperatures pass schema, unit, time, geometry, and thermocouple-probe checks"
+  }
+}

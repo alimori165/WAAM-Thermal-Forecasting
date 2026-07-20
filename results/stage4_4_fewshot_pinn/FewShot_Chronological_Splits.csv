@@ -1,0 +1,10 @@
+heldout_build,calibration_event_count,calibration_events,future_test_event_count,first_future_test_event,last_future_test_event,calibration_rows,future_test_rows
+W1,3,1;2;3,25,4,28,912,10072
+W1,5,1;2;3;4;5,23,6,28,1724,9260
+W1,8,1;2;3;4;5;6;7;8,20,9,28,2968,8016
+W2,3,1;2;3,21,4,24,1316,9064
+W2,5,1;2;3;4;5,19,6,24,2196,8184
+W2,8,1;2;3;4;5;6;7;8,16,9,24,3736,6644
+W3,3,1;2;3,21,4,24,477,5517
+W3,5,1;2;3;4;5,19,6,24,894,5100
+W3,8,1;2;3;4;5;6;7;8,16,9,24,1632,4362

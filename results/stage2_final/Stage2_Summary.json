@@ -1,0 +1,20 @@
+{
+  "forecasting_records": 71,
+  "independent_builds": 3,
+  "records_by_build": {
+    "W1": 26,
+    "W2": 23,
+    "W3": 22
+  },
+  "records_by_sequence": {
+    "W1_140A::S1": 26,
+    "W2_180A::S0": 23,
+    "W3_220A::S0": 6,
+    "W3_220A::S1": 16
+  },
+  "unknown_gap_transitions_created": 0,
+  "best_pooled_model_by_mae": "MLPDeltaEnsemble",
+  "best_pooled_mae_C": 24.09778920562337,
+  "validation": "leave-one-build-out",
+  "target": "target_next_consensus_peak_C"
+}

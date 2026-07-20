@@ -1,0 +1,11 @@
+{
+  "stage": "4.1-readiness",
+  "25layer_apdl_status": "usable_as_APDL_prior_with_corrections",
+  "25layer_count": 25,
+  "numeric_fem_temperature_field_available": false,
+  "uploaded_image_count": 17,
+  "uploaded_thermal_field_image_count": 0,
+  "recommended_pathway": "sensor_constrained_inverse_pinn_with_APDL_priors",
+  "pinn_training_gate": "ready_for_stage4_2_sensor_constrained_baseline",
+  "claim_limit": "field reconstruction is physics-constrained but spatially validated only at four thermocouple coordinates"
+}

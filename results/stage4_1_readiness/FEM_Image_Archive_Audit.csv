@@ -1,0 +1,18 @@
+file,category,usable_for_thermal_pinn_supervision,role,reason
+DIC.SUM.MAIN.png,displacement,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+DIC.X.MAIN.png,displacement,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+DIC.Y.A,displacement,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+DIC.Y.B.png,displacement,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+DIC.Y.C,displacement,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+DIC.Y.MAIN.png,displacement,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+DIC.Z.MAIN.png,displacement,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+Stress.PHON.MAIN.png,stress,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+Stress.X.MAIN.png,stress,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+Stress.Y.MAIN.png,stress,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+Stress.Z.MAIN.png,stress,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+Untitled.png,mesh,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+stressX.A,stress,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+stressX.B.png,stress,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+stressX.C,stress,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+stressY.A,stress,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table
+stressZ.A,stress,False,qualitative structural/mesh provenance,image-only output has no recoverable nodal x-y-z-time-temperature table

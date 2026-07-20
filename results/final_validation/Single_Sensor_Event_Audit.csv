@@ -1,0 +1,2 @@
+sample,physical_sample,recording_segment_id,sequence_id,build_id,event_id,global_event_id,trigger_time_s,peak_time_s,sensor_vote_count,sensor_votes,sensor_side_count,sensor_sides,median_channel_rise_C,event_confidence,event_detection_source
+W3_220A_S1,W3_220A,S1,W3_220A::S1,W3,2,9,213.3999999998059,269.1999999997552,1,D2,1,D,38.95624472460449,audited,reviewed_trigger_list

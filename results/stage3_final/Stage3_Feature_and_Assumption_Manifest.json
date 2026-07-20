@@ -1,0 +1,33 @@
+{
+  "target": "target_next_consensus_peak_C",
+  "validation": "leave-one-build-out",
+  "ambient_temperature_C": 30.0,
+  "causal_models": [
+    "Persistence",
+    "PhysicsMemoryCausal",
+    "PhysicsResidualRidgeCausal"
+  ],
+  "schedule_aware_models": [
+    "PhysicsMemoryScheduleAware",
+    "PhysicsResidualRidgeScheduleAware",
+    "PhysicsResidualMLPScheduleAware"
+  ],
+  "causal_residual_features": [
+    "consensus_peak_C",
+    "consensus_baseline_C",
+    "consensus_rise_C",
+    "lag1_peak_delta_C",
+    "previous_trigger_interval_s",
+    "global_event_id"
+  ],
+  "schedule_aware_residual_features": [
+    "consensus_peak_C",
+    "consensus_baseline_C",
+    "consensus_rise_C",
+    "lag1_peak_delta_C",
+    "forecast_horizon_s",
+    "global_event_id"
+  ],
+  "schedule_aware_assumption": "forecast_horizon_s is allowed only if the next deposition interval is known from the planned process schedule.",
+  "not_a_full_pinn": true
+}

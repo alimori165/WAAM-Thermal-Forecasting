@@ -1,0 +1,93 @@
+{
+  "stage": "4.3",
+  "status": "completed_strict_LOBO_but_cross_build_transfer_failed",
+  "independent_builds": 3,
+  "dataset_rows": 27358,
+  "events_by_build": {
+    "W1": 28,
+    "W2": 24,
+    "W3": 24
+  },
+  "validation": {
+    "heldout_builds": [
+      "W1",
+      "W2",
+      "W3"
+    ],
+    "split_policy": "leave one complete physical build out; no rows from the held-out build are used for parameter fitting",
+    "baseline_policy": "the held-out build still supplies the causal pre-trigger sensor baseline for each tested event"
+  },
+  "pooled_event_balanced_MAE_C": {
+    "causal_baseline": 32.53109871666815,
+    "conditional_data_only": 64.68483438908481,
+    "conditional_PINN": 62.57924521002487,
+    "nested_selected_model": 62.57924521002487
+  },
+  "PINN_change_percent": {
+    "vs_data_only": 3.2551512250841386,
+    "vs_causal_baseline": -92.3674504665924
+  },
+  "nested_selected_change_vs_causal_baseline_percent": -92.3674504665924,
+  "fold_changes_percent": {
+    "W1": {
+      "PINN_vs_data_only_percent": 9.424413725192963,
+      "PINN_vs_causal_baseline_percent": -62.83488274268083,
+      "nested_selected_vs_causal_baseline_percent": -62.83488274268083
+    },
+    "W2": {
+      "PINN_vs_data_only_percent": 0.0,
+      "PINN_vs_causal_baseline_percent": -78.19843267298258,
+      "nested_selected_vs_causal_baseline_percent": -78.19843267298258
+    },
+    "W3": {
+      "PINN_vs_data_only_percent": 0.0,
+      "PINN_vs_causal_baseline_percent": -178.64930531254754,
+      "nested_selected_vs_causal_baseline_percent": -178.64930531254754
+    }
+  },
+  "nested_selection": [
+    {
+      "heldout_build": "W1",
+      "selected_component": "ConditionalPINN",
+      "baseline_inner_validation_event_balanced_mae_C": 28.43300570777164,
+      "data_only_inner_validation_event_balanced_mae_C": 12.71701211252627,
+      "PINN_inner_validation_event_balanced_mae_C": 12.671557351231536,
+      "data_only_selected_epoch": 550,
+      "PINN_selected_epoch": 25
+    },
+    {
+      "heldout_build": "W2",
+      "selected_component": "ConditionalDataOnly",
+      "baseline_inner_validation_event_balanced_mae_C": 24.742141455025592,
+      "data_only_inner_validation_event_balanced_mae_C": 11.917164489440843,
+      "PINN_inner_validation_event_balanced_mae_C": 11.917164489440843,
+      "data_only_selected_epoch": 575,
+      "PINN_selected_epoch": 0
+    },
+    {
+      "heldout_build": "W3",
+      "selected_component": "ConditionalDataOnly",
+      "baseline_inner_validation_event_balanced_mae_C": 33.14038085792209,
+      "data_only_inner_validation_event_balanced_mae_C": 13.841940827905159,
+      "PINN_inner_validation_event_balanced_mae_C": 13.841940827905159,
+      "data_only_selected_epoch": 550,
+      "PINN_selected_epoch": 0
+    }
+  ],
+  "process_range_status": {
+    "W1": "process extrapolation; unseen pass-count regime",
+    "W2": "interpolation",
+    "W3": "process extrapolation"
+  },
+  "scientific_scope": {
+    "claimed": "conditional sensor-constrained transverse-depth PINN evaluated by leave-one-complete-build-out validation",
+    "not_claimed": [
+      "FEM-validated spatial accuracy away from thermocouples",
+      "fully blind prediction without pre-trigger sensor state",
+      "industrial generalization from only three independent builds",
+      "validated full three-dimensional temperature field"
+    ]
+  },
+  "cross_build_conclusion": "The causal pre-trigger baseline outperformed both learned conditional models on every outer held-out build. Physics fine-tuning improved the matched data-only model slightly, but did not overcome build-level distribution shift.",
+  "next_stage": "Stage 4.4 few-shot build adaptation using early layers, followed by optional FEM numerical-field supervision"
+}

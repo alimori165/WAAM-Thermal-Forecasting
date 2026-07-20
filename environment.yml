@@ -1,0 +1,15 @@
+name: waam-thermal-forecasting
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.26
+  - pandas>=2.1
+  - scipy>=1.11
+  - matplotlib>=3.8
+  - scikit-learn>=1.4
+  - pytorch>=2.2
+  - pytest>=8.0
+  - pip
+  - pip:
+      - -e .

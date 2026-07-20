@@ -1,0 +1,77 @@
+{
+  "stage": "4.4",
+  "name": "few_shot_build_adaptation_for_sensor_constrained_PINN",
+  "source_stage": "4.3",
+  "validation": {
+    "heldout_builds": [
+      "W1",
+      "W2",
+      "W3"
+    ],
+    "calibration_event_budgets": [
+      3,
+      5,
+      8
+    ],
+    "primary_calibration_event_budget": 5,
+    "split_policy": "pretrain on the other two physical builds; adapt only on the first K chronological thermal events of the held-out build; evaluate only on all later events",
+    "future_test_rows_used_for_training_or_selection": false
+  },
+  "adapter": {
+    "learnable_parameters": [
+      "event_delta_gain",
+      "temperature_bias_C",
+      "side_asymmetry_C",
+      "layer_progress_slope_C",
+      "trigger_time_shift_s"
+    ],
+    "maximum_temperature_bias_C": 35.0,
+    "maximum_side_asymmetry_C": 25.0,
+    "maximum_layer_slope_C": 50.0,
+    "maximum_trigger_shift_s": 20.0,
+    "maximum_log_gain": 0.45
+  },
+  "training": {
+    "seed": 131,
+    "device": "cpu",
+    "cpu_threads": 2,
+    "data_only_epochs": 80,
+    "physics_epochs": 40,
+    "learning_rate": 0.015,
+    "physics_learning_rate": 0.008,
+    "gradient_clip_norm": 5.0,
+    "history_interval_epochs": 5,
+    "calibration_batch_size": 512
+  },
+  "physics": {
+    "interior_batch_size": 32,
+    "top_boundary_batch_size": 16,
+    "bottom_boundary_batch_size": 8,
+    "interior_time_cap_s": 450.0,
+    "top_time_cap_s": 250.0,
+    "bottom_time_cap_s": 450.0,
+    "source_sigma_y_mm": 8.0,
+    "emissivity": 0.75,
+    "convection_prior_W_m2K": 15.0,
+    "efficiency_prior": 0.7,
+    "pde_residual_scale_K_s": 3.0,
+    "top_flux_scale_W_m2": 10000000.0,
+    "bottom_flux_scale_W_m2": 100000.0
+  },
+  "loss_weights": {
+    "pde": 0.003,
+    "top_boundary": 0.003,
+    "bottom_boundary": 0.0005,
+    "inverse_parameter_prior": 0.0,
+    "adapter_regularization": 0.002
+  },
+  "scientific_scope": {
+    "claimed": "few-shot chronological adaptation of a sensor-constrained PINN using only early thermal events from a new WAAM build",
+    "not_claimed": [
+      "zero-shot industrial generalization",
+      "sensor-free prediction",
+      "FEM-validated full spatial field accuracy",
+      "validation on more than three independent physical builds"
+    ]
+  }
+}

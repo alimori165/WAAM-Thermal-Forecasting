@@ -1,0 +1,39 @@
+{
+  "target": "target_next_consensus_peak_C",
+  "process_features": [
+    "global_event_id",
+    "previous_trigger_interval_s",
+    "arc_power_W",
+    "heat_input_kJ_mm",
+    "travel_speed_mm_s",
+    "wire_feed_rate_mm_s",
+    "is_double_pass"
+  ],
+  "causal_features": [
+    "global_event_id",
+    "previous_trigger_interval_s",
+    "arc_power_W",
+    "heat_input_kJ_mm",
+    "travel_speed_mm_s",
+    "wire_feed_rate_mm_s",
+    "is_double_pass",
+    "trigger_to_peak_s",
+    "consensus_baseline_C",
+    "consensus_peak_C",
+    "consensus_rise_C",
+    "sensor_peak_std_C",
+    "sensor_rise_std_C",
+    "median_max_heating_rate_C_s",
+    "mean_prepeak_exposure_C_s",
+    "lag2_consensus_peak_C",
+    "rolling2_peak_mean_C",
+    "rolling3_peak_mean_C",
+    "lag1_peak_delta_C"
+  ],
+  "explicitly_excluded_future_information": [
+    "event end time and post-peak cooling features",
+    "valley-defined event duration",
+    "actual forecast_horizon_s",
+    "all target_next_* columns"
+  ]
+}

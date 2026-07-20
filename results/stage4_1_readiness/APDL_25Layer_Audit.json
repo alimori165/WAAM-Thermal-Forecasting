@@ -1,0 +1,88 @@
+{
+  "source_file": "/mnt/data/WAAM_PINN_Stage4_1_Readiness/references/fem_legacy/25layers.lgw",
+  "model_classification": "25-layer 3D transient thermal model followed by sequential structural analysis",
+  "parsed": {
+    "layer_count": 25,
+    "deposition_length_mm": 150.0,
+    "wall_height_mm": 50.0,
+    "full_wall_width_mm": 14.0,
+    "travel_speed_mm_s": 1.2,
+    "pass_duration_s": 125.0,
+    "row_time_step_s": 0.7716049382716049,
+    "approximate_layer_period_s": 253.0864197530864,
+    "activation_temperature_C": 1500.0,
+    "surface_convection_W_m2K": 15.0,
+    "base_effective_coefficient_W_m2K": 600.0,
+    "half_symmetry_model": true
+  },
+  "findings": [
+    {
+      "severity": "positive",
+      "code": "TRUE_25_LAYER_LOOP",
+      "message": "The thermal activation loop explicitly uses nsty=25."
+    },
+    {
+      "severity": "positive",
+      "code": "3D_ELEMENT_BIRTH",
+      "message": "The model uses SOLID278 with element death/birth for deposition."
+    },
+    {
+      "severity": "high",
+      "code": "IMPOSED_ACTIVATION_TEMPERATURE",
+      "message": "Deposited elements are activated using a prescribed 1500 \u00b0C nodal temperature, not a calibrated moving heat flux."
+    },
+    {
+      "severity": "high",
+      "code": "SPEED_MISMATCH",
+      "message": "The model speed is 1.200 mm/s; successful experiments used about 1.717, 2.100, and 3.400 mm/s."
+    },
+    {
+      "severity": "medium",
+      "code": "WALL_WIDTH_MISMATCH",
+      "message": "The half-wall width is 7.0 mm (14.0 mm full), versus approximately 20 mm experimentally."
+    },
+    {
+      "severity": "medium",
+      "code": "AMBIENT_25C",
+      "message": "Free-surface convection uses 25 \u00b0C ambient; the audited experiment used approximately 30 \u00b0C."
+    },
+    {
+      "severity": "info",
+      "code": "BASE_EFFECTIVE_COEFFICIENT",
+      "message": "The bottom boundary uses an effective 600 W/m\u00b2K coefficient."
+    },
+    {
+      "severity": "medium",
+      "code": "NO_EXPLICIT_RADIATION",
+      "message": "No explicit radiation/emissivity boundary command was found."
+    },
+    {
+      "severity": "high",
+      "code": "CONSTANT_SHORT_INTERPASS",
+      "message": "The scripted layer period is approximately 253.1 s, implying about 128.1 s cooling after a pass; the experiment used roughly 60\u2013900 s variable cooling."
+    },
+    {
+      "severity": "high",
+      "code": "NO_NUMERIC_FIELD_EXPORT",
+      "message": "No tidy nodal x-y-z-time-temperature export is written by this log file."
+    },
+    {
+      "severity": "info",
+      "code": "THERMAL_TO_STRUCTURAL_COUPLING",
+      "message": "The second analysis reads transient temperatures into a structural model using LDREAD."
+    }
+  ],
+  "usable_as": [
+    "3D geometry and mesh-layout prior",
+    "temperature-dependent thermal-property prior",
+    "25-layer activation-order prior",
+    "initialization/pretraining prior after parameter correction"
+  ],
+  "not_usable_as": [
+    "validated experimental FEM field",
+    "direct temperature supervision without an RTH/RST/CSV field file",
+    "exact digital twin of W1/W2/W3 without correcting speed, wall width, ambient, source model, and interpass schedule"
+  ],
+  "numeric_temperature_field_available": false,
+  "scientific_status": "usable_as_APDL_prior_with_corrections"
+}

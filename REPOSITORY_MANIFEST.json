@@ -1,0 +1,1819 @@
+{
+  "repository": "WAAM-Thermal-Forecasting",
+  "version": "1.5.0",
+  "prepared_date": "2026-07-20",
+  "file_count_excluding_manifest": 360,
+  "total_size_bytes_excluding_manifest": 127900026,
+  "largest_file": {
+    "path": "results/stage4_3_multibuild_pinn/LOBO_Heldout_Predictions_Compact.csv",
+    "size_bytes": 15761396,
+    "sha256": "9fe2fa9806d84af1ed32718145f341083c8e76278424eeeb2f8a29f3e1cd08e5"
+  },
+  "validation": {
+    "repository_validator": "passed",
+    "pytest": "51 passed",
+    "github_individual_file_limit_check": "passed"
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size_bytes": 293,
+      "sha256": "9e88b8ec8744fdce23218a63745edaf8ec6a052f6f04a0d9485aeda35d062bbb"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "size_bytes": 1036,
+      "sha256": "d09a19080163ab245b17223efb10cc3155112728cd5acf8ae96da9b0b8b7534f"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "size_bytes": 206,
+      "sha256": "7c3b81bb708ff36d40559ed52d58e79073028365c736e8f745053ed3cb121180"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+      "size_bytes": 698,
+      "sha256": "4a3cfcc30b34500ca1b97ae3e1fdb3b870cd985566906ca0d7bc3b4e0707a32e"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/research_question.yml",
+      "size_bytes": 732,
+      "sha256": "8509b8caca28fd9f9ff98445fe69eaf6f6f028c3179993e7deec6edda3b59fdc"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "size_bytes": 264,
+      "sha256": "fef39c74340e2dbed651069da991b605dd0e2670f3d979b44e73450e55fca975"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "size_bytes": 512,
+      "sha256": "cd0791ac84704c5aaa551e89a56e161072dbf6826051fb0ce67bd0b4c2f79372"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "size_bytes": 660,
+      "sha256": "44881ef7277ceeabca82288b63f5c5ece4bc68b39954ddab1ae4c21cee7f24ab"
+    },
+    {
+      "path": ".gitignore",
+      "size_bytes": 837,
+      "sha256": "1eee10639ca4b1b823924ac557be362dd496a3d22a9d3078a8b4390b22051988"
+    },
+    {
+      "path": ".zenodo.json",
+      "size_bytes": 691,
+      "sha256": "96bf2d2e5b62406e17b4c6a436238d44b20429944c09e21fbd628a951545167f"
+    },
+    {
+      "path": "AUTHORS.md",
+      "size_bytes": 754,
+      "sha256": "a5680853ba45ba1ee33dd8c83e264bc39777cd2f273a44c2bec1ac6e0271b0e8"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 6286,
+      "sha256": "87c3def7303ff93af87ad18540a1875f1a27cfc3e4a1f8f1e1c4bc5b638e5908"
+    },
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 924,
+      "sha256": "eba294982002fd455ac98bb6943e4a0779759b423a066a09995150c1774356a3"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "size_bytes": 1437,
+      "sha256": "4026d5a6d198f6917c264b2484923b46bd1716ce2fdab0143268e495aa9ca462"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size_bytes": 1749,
+      "sha256": "3b2b2e2f217b74bad16e565b97985a2fa697af4fefd237e22a80c5227acaa8b8"
+    },
+    {
+      "path": "DATA_LICENSE.md",
+      "size_bytes": 1078,
+      "sha256": "edf9ecca7699fbac71998847fd19f3d63d2b11ea5c49517b650338a3fd5bab3d"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 1065,
+      "sha256": "3364eb23ef07e02df1b4c8da116a27afb92c4be304d066f60c99e8fd04c8033c"
+    },
+    {
+      "path": "Makefile",
+      "size_bytes": 490,
+      "sha256": "aed4be1cde29422d15823c160c06410b149b94dd7c6e5f0d7b702ac9e57e377e"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 11811,
+      "sha256": "bff5472cfb5a59ccf635495136a08a331d29353a9f5955045a8451e934f2890f"
+    },
+    {
+      "path": "RELEASE_NOTES_v1.5.0.md",
+      "size_bytes": 1980,
+      "sha256": "7d17f72273b16351939c57c58e828067531cb2bbb6e3d1d45cd019e921979aad"
+    },
+    {
+      "path": "ROADMAP.md",
+      "size_bytes": 1370,
+      "sha256": "71c8262eb55dfd6029f3bb57b5470b8d78adbc721c92be2a039c90510295dc91"
+    },
+    {
+      "path": "SECURITY.md",
+      "size_bytes": 689,
+      "sha256": "c24a6abdf8b8c1681522e04a08a410a15bb9277c127d36631f4788c119462ad0"
+    },
+    {
+      "path": "SUPPORT.md",
+      "size_bytes": 536,
+      "sha256": "1ebc03ff137521d0356d1b3b237c3b0d273a4da0a89d899eee11070ff5f4e264"
+    },
+    {
+      "path": "assets/builds-montage.png",
+      "size_bytes": 1049783,
+      "sha256": "895747b2aa709313edf3b8875684cfc23b20fbddb8d480f41b6650ca32a50ecb"
+    },
+    {
+      "path": "assets/final-five-event-comparison.png",
+      "size_bytes": 135039,
+      "sha256": "5547a9631b33e76c9c5fc48475845417356aef992271f1f210a266adde8065d1"
+    },
+    {
+      "path": "assets/final-next-event-comparison.png",
+      "size_bytes": 135646,
+      "sha256": "c924f59c883c776cbf9a0043ba9b022c9ecb7ab0747874c23989700e3a995ef9"
+    },
+    {
+      "path": "assets/final-uncertainty-audit.png",
+      "size_bytes": 105201,
+      "sha256": "c18a3fdcd244f3913b1cd028e7c160f180d3aa9cf55f52a5c900b053ee0a09f2"
+    },
+    {
+      "path": "assets/social-preview.png",
+      "size_bytes": 614144,
+      "sha256": "1c46fadef63f19d46192c5282bf0a7f6f303ccec0a8735de093619d1eeae6db2"
+    },
+    {
+      "path": "assets/waam-banner.png",
+      "size_bytes": 725550,
+      "sha256": "2ae557e327bd5a4d6249c50e9546e216d58717bdc7620bf2084a1e42f9bc5f80"
+    },
+    {
+      "path": "assets/waam-geometry.svg",
+      "size_bytes": 3306,
+      "sha256": "c7af0b98a0e9a40b212471e1fb8031bbdfff8d03dd9437d8ba75fdf3c2348472"
+    },
+    {
+      "path": "assets/waam-pipeline.svg",
+      "size_bytes": 4018,
+      "sha256": "7614937080be4c83bc42dd70f5a98dd4b8e497145bd3ce1370fba893430b9018"
+    },
+    {
+      "path": "configs/experiment.json",
+      "size_bytes": 15686,
+      "sha256": "a2ae754e2968b5cf0aecbb4052e1c331358ade0c91414e2461baeb7a93c00a44"
+    },
+    {
+      "path": "configs/pinn_stage4.json",
+      "size_bytes": 1928,
+      "sha256": "dfc7226b73512552ca18c25b6f43c1f162ad8e7ef844e58c335cda47316d43ca"
+    },
+    {
+      "path": "configs/pinn_stage4_1.json",
+      "size_bytes": 996,
+      "sha256": "a096dd9f68315ee31f175f247704eedb84a46f1a195994b27df21f779cbc82c7"
+    },
+    {
+      "path": "configs/pinn_stage4_2.json",
+      "size_bytes": 2117,
+      "sha256": "d4b8ad46ddb67c1145a6b431e72b92fd786a5bab8486d12ce5ef9f8dea9e632c"
+    },
+    {
+      "path": "configs/pinn_stage4_3.json",
+      "size_bytes": 2177,
+      "sha256": "30a63dc070ced34e096b04538285d805c526076e8a223f67406b1300b4fa9097"
+    },
+    {
+      "path": "configs/pinn_stage4_4.json",
+      "size_bytes": 2234,
+      "sha256": "ff8587bb9485e28482a671f951a8ab3f49eabd2b29c89c0eabedf51b874b7fd3"
+    },
+    {
+      "path": "configs/pinn_stage4_5.json",
+      "size_bytes": 1483,
+      "sha256": "63bf5c290c64141a9837e23e8d110f5ce764009ebac50d73bff893db54a2476c"
+    },
+    {
+      "path": "configs/pinn_stage4_6.json",
+      "size_bytes": 1012,
+      "sha256": "08f6e0a2e4bb1975f988bb69f0b0dc8f0c20e95d621c7ffb850ec7b20b5a590a"
+    },
+    {
+      "path": "data/README.md",
+      "size_bytes": 543,
+      "sha256": "6df36dcbfc2a2fc6de8f3998789d173fe9d7b00667c8b4e4a4fe8c6b2606b2d4"
+    },
+    {
+      "path": "data/auxiliary/failed_build/W3_220A_failed_S0.csv",
+      "size_bytes": 1365553,
+      "sha256": "aa1f839abfcb8d656213d364ed8b4718e2fe9914fdc18b253db51b937deb88cb"
+    },
+    {
+      "path": "data/auxiliary/failed_build/W3_220A_failed_S1.csv",
+      "size_bytes": 657497,
+      "sha256": "5b67f8b710884e42fabaf187e2149cfb490c3f914f5e425fafd660a7ea4b6ba6"
+    },
+    {
+      "path": "data/auxiliary/rejected/waam5_baseline_only.csv",
+      "size_bytes": 12173,
+      "sha256": "7ed0a46034181500c7132d23fe6b0312c619889b9e6e9dc7cbff13c6aef95259"
+    },
+    {
+      "path": "data/auxiliary/rejected/waam5_new_sensor_failure.csv",
+      "size_bytes": 297134,
+      "sha256": "6dc45493ab90e72447f4458ca36b09e1ac8cfdbe252d4f3f81b4c2fdb01ead22"
+    },
+    {
+      "path": "data/fem/FEM_Export_Schema.csv",
+      "size_bytes": 64,
+      "sha256": "36d0ba281d6f47a789083605d533a9c2b227a72fc2746987395539c7542543d0"
+    },
+    {
+      "path": "data/fem/README.md",
+      "size_bytes": 138,
+      "sha256": "62597b772b06a8cc2ffa4d2456cd03e952e90a23406e53ce3dbfb51a99fa775b"
+    },
+    {
+      "path": "data/raw/W1_140A_S0.csv",
+      "size_bytes": 5261,
+      "sha256": "11a8612b411e28ea96ed703b13f551ac4db74ef5615d89de64e155f0ec03e09c"
+    },
+    {
+      "path": "data/raw/W1_140A_S1.csv",
+      "size_bytes": 4102434,
+      "sha256": "6f70fcd6649011f85b4febb365b15b472fa412f9995acf9d216037385cab24ce"
+    },
+    {
+      "path": "data/raw/W2_180A_S0.csv",
+      "size_bytes": 4312761,
+      "sha256": "b5991bab63d49d46ae9bf9362ebb25d1f267003f87bbd3d25956a3986769a461"
+    },
+    {
+      "path": "data/raw/W3_220A_S0.csv",
+      "size_bytes": 512848,
+      "sha256": "1bca97dc99d147e8cec73abb7e335a91a4534298d7e3204bc1c5334b91cf2700"
+    },
+    {
+      "path": "data/raw/W3_220A_S1.csv",
+      "size_bytes": 4249598,
+      "sha256": "1f27481701b4b79c6f5a5a384414506fd6dfb73c39b56a2b5722f50e3382d6bc"
+    },
+    {
+      "path": "docs/DATA_AVAILABILITY.md",
+      "size_bytes": 800,
+      "sha256": "44bb4e0f30be40bbd954d9490467e55bf00a3d059e79e342a19fd9e0c751b04b"
+    },
+    {
+      "path": "docs/DATA_DICTIONARY.md",
+      "size_bytes": 3144,
+      "sha256": "47e724765728660ad0b7bbf635da834e9b1b6eebd52d8d60ad4ba338d5f1dd36"
+    },
+    {
+      "path": "docs/Data_Provenance.md",
+      "size_bytes": 983,
+      "sha256": "946bf002b042232d3c82611f1d8af6865f3006792e9642a0e6f791b31f2ff801"
+    },
+    {
+      "path": "docs/EXPERIMENTAL_SETUP.md",
+      "size_bytes": 3239,
+      "sha256": "aa443e20681ed5391096385c836217eb3b3c43f832ea7206299b3f7e990d44f5"
+    },
+    {
+      "path": "docs/Experimental_Assumptions.md",
+      "size_bytes": 1151,
+      "sha256": "961b321d4d08edb19c1c7005b5b1c89a3a9b79043abd5d530b77020faf2071dc"
+    },
+    {
+      "path": "docs/FINAL_PROJECT_REPORT.md",
+      "size_bytes": 8437,
+      "sha256": "7dc9b9e3d3162c7d8369b7edcc8e66cb739270a067ce11bcd04b43ed734cadae"
+    },
+    {
+      "path": "docs/GITHUB_PUBLISHING_GUIDE_FA.md",
+      "size_bytes": 3562,
+      "sha256": "7beee328284564dd79fff0edb7ba750636fa10843f3a7326c5bf747c47eb9f08"
+    },
+    {
+      "path": "docs/GITHUB_READINESS_REPORT.md",
+      "size_bytes": 1756,
+      "sha256": "35228e9ee8fb9fb68cf81920ccca312c380084b1a934c7a191cdd9e4bb7c9a8c"
+    },
+    {
+      "path": "docs/INDEX.md",
+      "size_bytes": 1028,
+      "sha256": "a9a72103e308b0a62b011c76801a75d6f539ff049011249873612a195b9d31ae"
+    },
+    {
+      "path": "docs/LIMITATIONS.md",
+      "size_bytes": 2404,
+      "sha256": "87be68f02fe749f318f9ef5c97dac7862bf415367f4da375c550dc595ceeeaea"
+    },
+    {
+      "path": "docs/METHODOLOGY.md",
+      "size_bytes": 4409,
+      "sha256": "b9389281bb9eb3ae5a80548938b0085505c247a0343042dc88c58c77907d9257"
+    },
+    {
+      "path": "docs/MODEL_CARD.md",
+      "size_bytes": 2719,
+      "sha256": "1147695ed71303e1a77cc8a67c98981bae574e52a200da5c33851fe77c4f3dda"
+    },
+    {
+      "path": "docs/REPOSITORY_METADATA.md",
+      "size_bytes": 1298,
+      "sha256": "4ea0cbe4a9845b847c7e2669ace580540bce98970b534e1c7406877511336e61"
+    },
+    {
+      "path": "docs/REPRODUCIBILITY.md",
+      "size_bytes": 2609,
+      "sha256": "e1ff9b759b420406185007a9ea99ccdb543a89d9d8bf06239151d083ba7ce63e"
+    },
+    {
+      "path": "docs/RESULTS.md",
+      "size_bytes": 4058,
+      "sha256": "27a9c2857adf4b119e6069c6f4c52538bc1fa3afdb1943a508800d66cd734542"
+    },
+    {
+      "path": "docs/Stage4_1_No_ANSYS_Plan.md",
+      "size_bytes": 587,
+      "sha256": "a87dd8f7d535dc0034a83402a5afef1ba49d9c9fc30f3a5fdfac7c7d6d9c7d63"
+    },
+    {
+      "path": "docs/Stage4_2_PINN_Method.md",
+      "size_bytes": 1286,
+      "sha256": "353cd366806adeb3dfe527c2c63101a9a3178cbc4bd50eca1e615831925f57a6"
+    },
+    {
+      "path": "docs/Stage4_3_MultiBuild_PINN_Method.md",
+      "size_bytes": 1438,
+      "sha256": "c55372f245cd511a8da3191ce703df5787b5d2b23fbc0da08d6bc8230d1ad31f"
+    },
+    {
+      "path": "docs/Stage4_4_FewShot_PINN_Method.md",
+      "size_bytes": 1015,
+      "sha256": "c4161afbee93554ec202e7e2f342a0f9b6796028c7ea86dc1b3a0e5c3dd12ea6"
+    },
+    {
+      "path": "docs/Stage4_5_Hybrid_Gate_Method.md",
+      "size_bytes": 1539,
+      "sha256": "2f6f9f2bf8db1b8723bf4820730e43e65fae8016725093aafdcc8d718b6b05e6"
+    },
+    {
+      "path": "docs/Stage4_6_Final_Synthesis_Method.md",
+      "size_bytes": 1427,
+      "sha256": "23f109d507213c1b7791d5ca27672e23639d37583dda9b0cf5acbcf30df62cef"
+    },
+    {
+      "path": "docs/Stage4_ANSYS_Export_Instructions.md",
+      "size_bytes": 1551,
+      "sha256": "97718e1ffba2169302c70ab01521f29767968d8bd4c960ff514c9b73f57c08ba"
+    },
+    {
+      "path": "docs/TROUBLESHOOTING.md",
+      "size_bytes": 1465,
+      "sha256": "fd23e74e83ee81c8791fab72222e72df058b23d872ffe437fe40f52585414c30"
+    },
+    {
+      "path": "docs/history/MIGRATION_NOTE.md",
+      "size_bytes": 578,
+      "sha256": "e0d1957498d89b815fbb1f1195244a87dd663921b7a148273a5bc30983121f43"
+    },
+    {
+      "path": "docs/history/MIGRATION_Stage4_2.md",
+      "size_bytes": 571,
+      "sha256": "c47265b85d03b679a1d73962116ebe4d8ded010efe13052cb4c52050aa8e8db5"
+    },
+    {
+      "path": "docs/history/MIGRATION_Stage4_3.md",
+      "size_bytes": 339,
+      "sha256": "5c723c0d39645d350c71888788ec2f29acc48a3788fa1deafe338f633b566498"
+    },
+    {
+      "path": "docs/history/MIGRATION_Stage4_4.md",
+      "size_bytes": 337,
+      "sha256": "31ce1044f8f0b0c97322ec5f3cad1d2d7bebc272adeba14a1e073b1e88d2b5f8"
+    },
+    {
+      "path": "docs/history/MIGRATION_Stage4_5.md",
+      "size_bytes": 348,
+      "sha256": "b13fd489f279ef0c374353b25d5e139816b14e80a141bb0c35ec9de117f1908c"
+    },
+    {
+      "path": "docs/history/MIGRATION_Stage4_6.md",
+      "size_bytes": 368,
+      "sha256": "7f6d6ae8df7d3d67d93432f32eb63a228d8248cc1af896270f597a875f44c32e"
+    },
+    {
+      "path": "docs/history/MIGRATION_v1.0.1.md",
+      "size_bytes": 959,
+      "sha256": "2854409463b068f7e3a02d149e173bb5469eb06be9492f6cfe6b34e117d6e208"
+    },
+    {
+      "path": "environment.yml",
+      "size_bytes": 240,
+      "sha256": "cc67623387901436114ac4616b8785dae908df8e44df170507f58d494ba17cf1"
+    },
+    {
+      "path": "legacy/README.md",
+      "size_bytes": 244,
+      "sha256": "a816935e2a1dc1b6f3f468bee621745c5d1416798f347715e10e624b51eaaab8"
+    },
+    {
+      "path": "legacy/cross_validate.py",
+      "size_bytes": 12231,
+      "sha256": "0c42bfa9bb587c01234d4fccf704d1dfb4b0548d9de730af5abc3e43c0b0a804"
+    },
+    {
+      "path": "legacy/cycle_detection.py",
+      "size_bytes": 880,
+      "sha256": "9c11ab15fff0dc11a639afb3726c0bd098ca8cfbce45a27cf027001095f3d761"
+    },
+    {
+      "path": "legacy/dataset_builder.py",
+      "size_bytes": 13397,
+      "sha256": "a9887384c929b4f332522a73bb9d0d3bd20ad4f62470da92f01bd9bc026ab6fd"
+    },
+    {
+      "path": "legacy/feature_extraction.py",
+      "size_bytes": 9087,
+      "sha256": "0d03bd14ea725a62f2d106d3776977d9a87e8366ecaedc851d329c71f1521a94"
+    },
+    {
+      "path": "legacy/main.py",
+      "size_bytes": 311,
+      "sha256": "5e864d22f9cb8b03e6509960929848b7d09d5cf1bd7e2a4db312f9b156c34a49"
+    },
+    {
+      "path": "legacy/preprocessing.py",
+      "size_bytes": 2866,
+      "sha256": "397936a9606e346bef3b65677ce94f16bdef3aaa55e2f1cd7f57d7e1557c002d"
+    },
+    {
+      "path": "legacy/requirements.txt",
+      "size_bytes": 81,
+      "sha256": "a1ed7788b1abb2faaf36acb8f17e86340b569b59991b0712d24aa6ffd4d275ee"
+    },
+    {
+      "path": "pyproject.toml",
+      "size_bytes": 1314,
+      "sha256": "3491660a2158d10f331855ef74af5c27f4a612b87dc359ee75988df1802738ab"
+    },
+    {
+      "path": "references/README.md",
+      "size_bytes": 858,
+      "sha256": "f4dc8af54d6fd766997f90067d663ff4599401ea7840a700edd256c6b7aad4e2"
+    },
+    {
+      "path": "references/WAAM_simulation.lgw",
+      "size_bytes": 16128,
+      "sha256": "e4873ac2bee056b5274420e3c85a6e58058b97b5204082ca721001750b308310"
+    },
+    {
+      "path": "references/ansys_export/WAAM_Stage4_FEM_Export.mac",
+      "size_bytes": 1089,
+      "sha256": "08fc580330a7c23d569e47c4736acb80bd01dcf8e92febb18772328dc8ec0c9c"
+    },
+    {
+      "path": "references/audit/WAAM_9_File_Audit_pre_final.xlsx",
+      "size_bytes": 27169,
+      "sha256": "1201ab790f2c5eb619323d89796582efb4c9476fa479bb2cec764b47c68ab3f5"
+    },
+    {
+      "path": "references/audit/WAAM_Proposed_Recording_Map_pre_final.json",
+      "size_bytes": 3235,
+      "sha256": "2a42316d0b80f16e7b6b8369c1fbad1c053b6fd556a95e07c1f1a88a418fcfef"
+    },
+    {
+      "path": "references/build_photos/W1_140A.png",
+      "size_bytes": 2377364,
+      "sha256": "0f25f7d1525e3a8b3f9c87ad5e08edcf1eeae2115919f0c7974429098fa08234"
+    },
+    {
+      "path": "references/build_photos/W2_180A.png",
+      "size_bytes": 2612768,
+      "sha256": "07ccc9407a56a4cf61cf19008eff8a13b507b832f07b936944855e57aabc2938"
+    },
+    {
+      "path": "references/build_photos/W3_220A.png",
+      "size_bytes": 3935060,
+      "sha256": "218f6a663f8980553167ee4e5d28b7052efbf7425dfcc3f864f80f1ecff67b1c"
+    },
+    {
+      "path": "references/fem_legacy/25layers.lgw",
+      "size_bytes": 17708,
+      "sha256": "0109b0567a1f1be907a2048cb57ea482c91c877c52ab0b9f7de8b93a9adc5528"
+    },
+    {
+      "path": "references/fem_legacy/final.lgw",
+      "size_bytes": 6005,
+      "sha256": "2557baa6bad38d7a0cb41119f5cc6a1be4847a5c8b3a7201d45f606440777f10"
+    },
+    {
+      "path": "references/fem_legacy/images/DIC.SUM.MAIN.png",
+      "size_bytes": 132816,
+      "sha256": "c6cb8a98460b66bf12e1d7a482d37fdb2f640ef1eba622ab8bd589058404708e"
+    },
+    {
+      "path": "references/fem_legacy/images/DIC.X.MAIN.png",
+      "size_bytes": 154386,
+      "sha256": "eacc15541b94ddc2d8970086cee4bbb3bf5e2b30f75775e4d20f6ed00db93603"
+    },
+    {
+      "path": "references/fem_legacy/images/DIC.Y.A",
+      "size_bytes": 166725,
+      "sha256": "9e26061b501a7b13c990fe669777f379dee37f3cf4519af85747587f9b06d05a"
+    },
+    {
+      "path": "references/fem_legacy/images/DIC.Y.B.png",
+      "size_bytes": 165389,
+      "sha256": "a6854a01cc440b1696ce899bb0196c24365109b64721a60a96aa44329ab24ad9"
+    },
+    {
+      "path": "references/fem_legacy/images/DIC.Y.C",
+      "size_bytes": 150667,
+      "sha256": "c0409046779813f9a7a2cb5179d66d989771b7e9ca890079272138b3fa5e5d46"
+    },
+    {
+      "path": "references/fem_legacy/images/DIC.Y.MAIN.png",
+      "size_bytes": 133452,
+      "sha256": "3a1fb1680eab87ecf5eee52a9934b93d20b80f1d7c223e98f00500c3eab9ac57"
+    },
+    {
+      "path": "references/fem_legacy/images/DIC.Z.MAIN.png",
+      "size_bytes": 131853,
+      "sha256": "3940a1e873850d3186dfa6d23be2fa725994e00228312e166ca9d71570667a06"
+    },
+    {
+      "path": "references/fem_legacy/images/Stress.PHON.MAIN.png",
+      "size_bytes": 124310,
+      "sha256": "da50f5e53efe5e0e770e48d5812458825e9b3953ef4fca9508c96978ff8998a5"
+    },
+    {
+      "path": "references/fem_legacy/images/Stress.X.MAIN.png",
+      "size_bytes": 120779,
+      "sha256": "d81a3af4dd4b8e3457cf492bb599e808e15d726db54275807b8fe311c36b3b1c"
+    },
+    {
+      "path": "references/fem_legacy/images/Stress.Y.MAIN.png",
+      "size_bytes": 122550,
+      "sha256": "d4afb3c1792655314d7f6d35f4d7d813c2c3080a784e988088da1adc7d9be283"
+    },
+    {
+      "path": "references/fem_legacy/images/Stress.Z.MAIN.png",
+      "size_bytes": 118294,
+      "sha256": "df00e2acb90c0c7cfeffae616fa4302fc29963beb07f883df2e3657de8707903"
+    },
+    {
+      "path": "references/fem_legacy/images/Untitled.png",
+      "size_bytes": 312542,
+      "sha256": "a95c7ab19395f5f2bea9c96194498bfbd94285015df6facb856c2a10e8b34ba7"
+    },
+    {
+      "path": "references/fem_legacy/images/stressX.A",
+      "size_bytes": 178300,
+      "sha256": "ad6a005e793a562663dfb32e2a1281a14014198c256594c95529575f4c6a346a"
+    },
+    {
+      "path": "references/fem_legacy/images/stressX.B.png",
+      "size_bytes": 158824,
+      "sha256": "3246cefc00309ca91ef1bbb639356e983591aae75cd27c3069367b7e5884fc88"
+    },
+    {
+      "path": "references/fem_legacy/images/stressX.C",
+      "size_bytes": 149619,
+      "sha256": "1f2a721e3fc8a6900ea39f6889e23313112a6129199cef4fd25041d479ced40c"
+    },
+    {
+      "path": "references/fem_legacy/images/stressY.A",
+      "size_bytes": 184750,
+      "sha256": "f45ab5e03d0ca1c25d4c321f962fb98077fb7a75cdb52795502ba3699c3ed424"
+    },
+    {
+      "path": "references/fem_legacy/images/stressZ.A",
+      "size_bytes": 183055,
+      "sha256": "9e0396be6adebbf50396c6cd56cbabd6cab789b864f89a10daf40a2cc7eb84ae"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "size_bytes": 12,
+      "sha256": "7976e5b8f70089d046ac7aeb74c405be06913d4eb236f4e1bd4df4d2d160f36f"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 93,
+      "sha256": "f14a25bcd8898c8b68f129cd090eba76421dafa89b89c357c2b7d9f945c6adbd"
+    },
+    {
+      "path": "results/README.md",
+      "size_bytes": 1202,
+      "sha256": "1e5b3d2a65261e21bf8bf3a0577958602a1b2c3580f29d28cf29d2b760184ae4"
+    },
+    {
+      "path": "results/final_validation/Causal_Ablation_Fitted_Parameters.csv",
+      "size_bytes": 772,
+      "sha256": "eb160b9140abd00f03bf4845bce2fbbcafd2922f55fd212806bea349422d6c95"
+    },
+    {
+      "path": "results/final_validation/Causal_Ablation_Fold_Metrics.csv",
+      "size_bytes": 1534,
+      "sha256": "639ae72b648db5e1fc0b9c67e1b07e9cf8974286e5e418655316c03aae305713"
+    },
+    {
+      "path": "results/final_validation/Causal_Ablation_MAE.png",
+      "size_bytes": 117137,
+      "sha256": "fdbb3bc1b494b6c550a78b314f9fb554db2465785a8c917f860aadb6fb86be59"
+    },
+    {
+      "path": "results/final_validation/Causal_Ablation_Pooled_Metrics.csv",
+      "size_bytes": 512,
+      "sha256": "ea09a97cc5967d379dae9d08d16138d335afe809b2280e7705cba74fabbafe8b"
+    },
+    {
+      "path": "results/final_validation/Causal_Ablation_Predictions.csv",
+      "size_bytes": 37008,
+      "sha256": "414c25970a0e1859af9347d8faf4372605251ca778261dfd1b6e0efa184dd7b7"
+    },
+    {
+      "path": "results/final_validation/Final_Project_Summary.json",
+      "size_bytes": 1197,
+      "sha256": "df7b5380014f240bdf387deeaa4300af4a6f3bc0ae77145ee221aedab9863433"
+    },
+    {
+      "path": "results/final_validation/Final_Validation_Report.md",
+      "size_bytes": 4610,
+      "sha256": "570efcdd37abd71b14a41722ad9428891b41a06682cb54e43dcf22e785e9a036"
+    },
+    {
+      "path": "results/final_validation/Primary_Causal_Predictions.png",
+      "size_bytes": 169335,
+      "sha256": "5ee67e4685a924ab8303a8542b996303f1b52c6ceaaa5cc8da0edf41013bd195"
+    },
+    {
+      "path": "results/final_validation/Primary_Model_Build_Comparison.csv",
+      "size_bytes": 693,
+      "sha256": "44aeef8181b15094eda16318bc09e64e65daf042642c8f316500a9ffca1d2574"
+    },
+    {
+      "path": "results/final_validation/Primary_Model_MAE_By_Build.png",
+      "size_bytes": 59284,
+      "sha256": "9f3527b2670c89b69b414025e41c3f5044912f8f11a3ce4a54f96a089c103f21"
+    },
+    {
+      "path": "results/final_validation/Primary_Model_Residual_Diagnostics.csv",
+      "size_bytes": 749,
+      "sha256": "6e3096d3154c172eb053356639902f76b3b0c4b9697a6fd1ca89e4d570f7ec4f"
+    },
+    {
+      "path": "results/final_validation/Primary_Model_Sequence_Metrics.csv",
+      "size_bytes": 429,
+      "sha256": "b4cdde994827a139b4836ad81c6847d1b36b6a55e4abebd8243290cd026a675e"
+    },
+    {
+      "path": "results/final_validation/Primary_Model_Temperature_Band_Diagnostics.csv",
+      "size_bytes": 314,
+      "sha256": "533ccce5127d84a33cd46d4668f2b4818ca70659385d9415326ef3bac3ec0066"
+    },
+    {
+      "path": "results/final_validation/Single_Sensor_Event_Audit.csv",
+      "size_bytes": 375,
+      "sha256": "377579ca9427b561876ed69ef2a1b504abc89fac78a45141090555a81c1f6e8b"
+    },
+    {
+      "path": "results/final_validation/Single_Sensor_Event_Sensitivity.csv",
+      "size_bytes": 840,
+      "sha256": "4bb25cdd7fed130c522cb63c094e6a48c21564cb67fb6274c615009add174943"
+    },
+    {
+      "path": "results/final_validation/Single_Sensor_Event_Sensitivity.png",
+      "size_bytes": 115622,
+      "sha256": "27d828a68ad016b01593a56c6c806bd3fb79abe680136f8d186f77f26397afc4"
+    },
+    {
+      "path": "results/final_validation/Top_Absolute_Error_Cases.csv",
+      "size_bytes": 1657,
+      "sha256": "265bd358496cbad484119659279fb9bc4e9858f749a347f2b7170f061e7b847d"
+    },
+    {
+      "path": "results/stage1_final/Accepted_Thermal_Layer_Events.csv",
+      "size_bytes": 35522,
+      "sha256": "4ff9c3b5b0c54bc24e78ba3cc104aff5a568fddb40cf897361f875657ba56a0a"
+    },
+    {
+      "path": "results/stage1_final/Candidate_Deposition_Events.csv",
+      "size_bytes": 35522,
+      "sha256": "4ff9c3b5b0c54bc24e78ba3cc104aff5a568fddb40cf897361f875657ba56a0a"
+    },
+    {
+      "path": "results/stage1_final/Event_Features.csv",
+      "size_bytes": 69622,
+      "sha256": "8d10c73b73f764c58c70c2fa83cca48bbed9a0f921e6be28b3a5a6b48cb043a2"
+    },
+    {
+      "path": "results/stage1_final/Next_Event_Forecasting_Dataset.csv",
+      "size_bytes": 73229,
+      "sha256": "ec05b137e3f746ef92d092e173bb96a666fabc67f494fb5c430f5b20d6168e98"
+    },
+    {
+      "path": "results/stage1_final/Sensor_Mapping_Data_Only_Check.csv",
+      "size_bytes": 2840,
+      "sha256": "0c0944135a239f3f4cac8dfdd8686e0e9dab935d6f9b07ec8701f7969c365b69"
+    },
+    {
+      "path": "results/stage1_final/Sensor_Mapping_Declared.csv",
+      "size_bytes": 3379,
+      "sha256": "4eebad27441a2c6c5d939fda91181b48fa88a45d407da7cbebd7a6e256ceb700"
+    },
+    {
+      "path": "results/stage1_final/Sensor_QC.csv",
+      "size_bytes": 6639,
+      "sha256": "52b39511c37bcefe5df73eefb87e6c3b4795304e0391caf9fb9e1153a3376cc4"
+    },
+    {
+      "path": "results/stage1_final/Stage1_Final_Data_Audit_Report.md",
+      "size_bytes": 1732,
+      "sha256": "5792ad3a4a8b3aa8f883f3ea07b94c0e216698931e45946df7044f1c79beb6d5"
+    },
+    {
+      "path": "results/stage1_final/Stage1_Final_Summary.json",
+      "size_bytes": 2280,
+      "sha256": "4e31763e52e5d31bbe14f43d3e4229f322fa400d9e6d8a7d6b5b8c149aad6740"
+    },
+    {
+      "path": "results/stage1_final/W1_140A_S0_cleaned_channels.csv",
+      "size_bytes": 5505,
+      "sha256": "10a7b62db84ea6f07a329266e2715c4745bd83f1af5887bded57ad5da3893e97"
+    },
+    {
+      "path": "results/stage1_final/W1_140A_S0_derivative_consensus.csv",
+      "size_bytes": 5345,
+      "sha256": "f9024957527c59eb3a0b3d9d3737231160ae73bc411e6af74629365fac09c4dd"
+    },
+    {
+      "path": "results/stage1_final/W1_140A_S0_qc.png",
+      "size_bytes": 329947,
+      "sha256": "d46cae309e82f74761e71caa1cab861e02c94fe7ff3554ee32974f1d159217fe"
+    },
+    {
+      "path": "results/stage1_final/W1_140A_S0_temperature_aggregate.csv",
+      "size_bytes": 1735,
+      "sha256": "b4d3db100a1c47c89213d5edeecd33a55caab4c265f6e5c92ab37af5d02d516b"
+    },
+    {
+      "path": "results/stage1_final/W1_140A_S1_cleaned_channels.csv",
+      "size_bytes": 4581909,
+      "sha256": "227c4d1a3607df5d8a3769e774ae00b547388ae4ddf61dff5b8146eab7f42106"
+    },
+    {
+      "path": "results/stage1_final/W1_140A_S1_derivative_consensus.csv",
+      "size_bytes": 3755301,
+      "sha256": "d0b9c9633f33ec8604b43b7a1db5a35ae71b25b08c811487ec1e796fa2f5115c"
+    },
+    {
+      "path": "results/stage1_final/W1_140A_S1_qc.png",
+      "size_bytes": 694854,
+      "sha256": "43c809816387e06b4d20313ff9e365b03d028e4a8ee13601826610207998d075"
+    },
+    {
+      "path": "results/stage1_final/W1_140A_S1_temperature_aggregate.csv",
+      "size_bytes": 1898422,
+      "sha256": "60c486875f6ed1598c8ab9b396a751c8614e239c33cce0a64e1955cb35884262"
+    },
+    {
+      "path": "results/stage1_final/W2_180A_S0_cleaned_channels.csv",
+      "size_bytes": 5002086,
+      "sha256": "4f67e89d05ddb8e49e422e7eedfd2f231d11246a43e7a1d008a893e9e5b93d84"
+    },
+    {
+      "path": "results/stage1_final/W2_180A_S0_derivative_consensus.csv",
+      "size_bytes": 3953653,
+      "sha256": "4e32f783b05e373fcc2a56bcfd280bd5eff95544783740cc6784a02f42dbad53"
+    },
+    {
+      "path": "results/stage1_final/W2_180A_S0_qc.png",
+      "size_bytes": 660125,
+      "sha256": "75e5c086f3ef260450bd0487a701d34614c22ddba744ed1e42ed530da2082529"
+    },
+    {
+      "path": "results/stage1_final/W2_180A_S0_temperature_aggregate.csv",
+      "size_bytes": 2015854,
+      "sha256": "9dc0e7c22e6a6da59853063b14d0de7d747176d42f1391131125e8e73ce35b36"
+    },
+    {
+      "path": "results/stage1_final/W3_220A_S0_cleaned_channels.csv",
+      "size_bytes": 547634,
+      "sha256": "52d5c2848cb0ec2580f4f128cce35f0e0c33371d5858fbb36ed7c790bd709359"
+    },
+    {
+      "path": "results/stage1_final/W3_220A_S0_derivative_consensus.csv",
+      "size_bytes": 436533,
+      "sha256": "d1ba17b8131e106c7f5c1ae55b8b307b5737e98920a31f9324af22e4094c914a"
+    },
+    {
+      "path": "results/stage1_final/W3_220A_S0_qc.png",
+      "size_bytes": 512999,
+      "sha256": "0558ddd569c7d6626bca8d45af82873f442dbda273e88eb5e92439e3da381002"
+    },
+    {
+      "path": "results/stage1_final/W3_220A_S0_temperature_aggregate.csv",
+      "size_bytes": 220755,
+      "sha256": "fd7ab8f7632fb80283b7cee517e92ece337b1a7981638011555ea52c7f6acf6e"
+    },
+    {
+      "path": "results/stage1_final/W3_220A_S1_cleaned_channels.csv",
+      "size_bytes": 2175167,
+      "sha256": "767238850a731b066ec39bbda024547922b2cad4469e3354cc15b5c3849d0090"
+    },
+    {
+      "path": "results/stage1_final/W3_220A_S1_derivative_consensus.csv",
+      "size_bytes": 1707580,
+      "sha256": "fdb7aafabdf356ff3baf79766f90441dd5d971195f351754610cc05d7b705071"
+    },
+    {
+      "path": "results/stage1_final/W3_220A_S1_qc.png",
+      "size_bytes": 699897,
+      "sha256": "69a962f32418b2fdf97eb221f3d1f280a7d7161bb4c0c1f84885881a466b50eb"
+    },
+    {
+      "path": "results/stage1_final/W3_220A_S1_temperature_aggregate.csv",
+      "size_bytes": 902974,
+      "sha256": "a25c5a28f0a0df844712421db4de5d436a5d99387dd3c6a86134543cff8dc74a"
+    },
+    {
+      "path": "results/stage2_final/Causal_Event_Features.csv",
+      "size_bytes": 51307,
+      "sha256": "baf0684647983c2de627aadf0c0aca36ec1efdec0539e0ef7674b40e65d95510"
+    },
+    {
+      "path": "results/stage2_final/Causal_Next_Event_Dataset.csv",
+      "size_bytes": 57235,
+      "sha256": "40bb5a9078a9df36209637d91df4bc7e0bfd0315191ad2bf4ce67f4c8858636a"
+    },
+    {
+      "path": "results/stage2_final/Feature_Manifest.json",
+      "size_bytes": 986,
+      "sha256": "dc0e182a9c186428ef6927345c1a62abf4b445108d9b19a9b2b35355213487e4"
+    },
+    {
+      "path": "results/stage2_final/LOBO_Fold_Metrics.csv",
+      "size_bytes": 1755,
+      "sha256": "b1bbe2aaf1973cbe594daf742c2e02570b38fa828f76b5e550c7726732892948"
+    },
+    {
+      "path": "results/stage2_final/LOBO_Pooled_Metrics.csv",
+      "size_bytes": 584,
+      "sha256": "ed1a6e7707b26a492a0a3f037050a9d35a65e27c1fa0627fdeffc8db75c64395"
+    },
+    {
+      "path": "results/stage2_final/LOBO_Predictions.csv",
+      "size_bytes": 64744,
+      "sha256": "b0284c11e4b7d2615c83a98a4d320ff16c10b985d4b428d3a986f08b53c0daf8"
+    },
+    {
+      "path": "results/stage2_final/MAE_by_Heldout_Build.png",
+      "size_bytes": 77742,
+      "sha256": "1e1637b1b22894d9eaa556933f3ab29f6ba28066e5393d11a876a226e230aab3"
+    },
+    {
+      "path": "results/stage2_final/MLP_Seed_Predictions.csv",
+      "size_bytes": 112558,
+      "sha256": "e4653923a36f6162d5db3cab83fc72ebc40a2a67d3b916e6cc977346932c26ab"
+    },
+    {
+      "path": "results/stage2_final/MLP_Uncertainty.png",
+      "size_bytes": 230958,
+      "sha256": "a3b204af373f95c11f474888dd65e1fa68bac93d09e5117fafcff5d47802e85d"
+    },
+    {
+      "path": "results/stage2_final/Predictions_vs_Truth.png",
+      "size_bytes": 361788,
+      "sha256": "7f64f66e763e77ff9f7afb910399d6de0bfb8ffa8d3b756d40808848b66b8cfc"
+    },
+    {
+      "path": "results/stage2_final/Ridge_Tuning.csv",
+      "size_bytes": 309,
+      "sha256": "7dfe780a811b36570326fd759b18fd1dfc725d460a7408dbdd7c4f901d9441ea"
+    },
+    {
+      "path": "results/stage2_final/Sequence_Predictions.png",
+      "size_bytes": 898529,
+      "sha256": "29fc5b027a781039a49084dd50276909c26bafadad936cdecdc9b15ff3ec601d"
+    },
+    {
+      "path": "results/stage2_final/Stage2_Report.md",
+      "size_bytes": 2803,
+      "sha256": "c9477cbbf91e3371ff81fcc330d73bb136d2a444cca99be2d754642f1f903215"
+    },
+    {
+      "path": "results/stage2_final/Stage2_Summary.json",
+      "size_bytes": 465,
+      "sha256": "fc162c323e056194d5b57b932de9a79a0a286ecf8e49a02f6099cbccfd843546"
+    },
+    {
+      "path": "results/stage3_final/Fitted_Thermal_Memory_Parameters.csv",
+      "size_bytes": 885,
+      "sha256": "565e5484c06a829c7689bd5721fa574299ab385de2b5ed47b01518ebb718557d"
+    },
+    {
+      "path": "results/stage3_final/LOBO_Physics_Guided_Fold_Metrics.csv",
+      "size_bytes": 1974,
+      "sha256": "49262eeb2ec7dc8a6f40f4af8bba1f44b9c1562128f3abfdebf3499d53464f70"
+    },
+    {
+      "path": "results/stage3_final/LOBO_Physics_Guided_Pooled_Metrics.csv",
+      "size_bytes": 656,
+      "sha256": "adeab6174a37d8f221eba0b00212de3d91a546b7e195bda4d382a810df1114ef"
+    },
+    {
+      "path": "results/stage3_final/LOBO_Physics_Guided_Predictions.csv",
+      "size_bytes": 69596,
+      "sha256": "50b6a9daf60a4f8fb0720e373e601212f6b88fd7b9a99200b5d71ff946512907"
+    },
+    {
+      "path": "results/stage3_final/Physics_Guided_MAE_by_Build.png",
+      "size_bytes": 87775,
+      "sha256": "6691470a4d9ed9a089c3907404c861c7e99911660ca4c2c7a0cbb2a3a2f95c7a"
+    },
+    {
+      "path": "results/stage3_final/Physics_Guided_Predictions_vs_Truth.png",
+      "size_bytes": 399696,
+      "sha256": "3974899db48f567ad7f6b71ce9ca1c89a23fd2ba548fd161b84f5d4e0c0353f0"
+    },
+    {
+      "path": "results/stage3_final/Physics_Guided_Sequence_Predictions.png",
+      "size_bytes": 1011913,
+      "sha256": "c7437c26c1c032547e55faa3233dd41a6dd9f2fdfd3c3ecc12f911659d7ef3c2"
+    },
+    {
+      "path": "results/stage3_final/Physics_Residual_MLP_Seeds.csv",
+      "size_bytes": 112206,
+      "sha256": "1ee0f8498434224110bd4fb4f02e5a0211e52393094ffca2f897b8ef87badbbc"
+    },
+    {
+      "path": "results/stage3_final/Physics_Residual_Ridge_Tuning.csv",
+      "size_bytes": 4563,
+      "sha256": "84b4112439d48dd90a43a40210fe29be05214a0d0f555dd79958cf7d506dc290"
+    },
+    {
+      "path": "results/stage3_final/Stage3_Feature_and_Assumption_Manifest.json",
+      "size_bytes": 931,
+      "sha256": "6f95bfb7eca6b92c7b3475326e65cfb0f075bf43cbef0227aa2f5329020a74cd"
+    },
+    {
+      "path": "results/stage3_final/Stage3_Input_Dataset.csv",
+      "size_bytes": 57010,
+      "sha256": "a6a5db64d6dacf6936d9993d20dfeb0a92f7828f1724424a9741821b56428ce6"
+    },
+    {
+      "path": "results/stage3_final/Stage3_Report.md",
+      "size_bytes": 4796,
+      "sha256": "926678d2f98774c84edb432170652079be8147fdb1ca15d666a52debe7ca4f9f"
+    },
+    {
+      "path": "results/stage3_final/Stage3_Summary.json",
+      "size_bytes": 436,
+      "sha256": "39f034e90d67697b2302fb9946e844903120a42da3c6d9ced3ff447689dcad11"
+    },
+    {
+      "path": "results/stage3_final/Thermal_Memory_Time_Constants.png",
+      "size_bytes": 79983,
+      "sha256": "44fc8d5643d0bfa321905a78f9cd4a196fbf4b73bc2cbf5d26ee9898042a5f9d"
+    },
+    {
+      "path": "results/stage4_0/FEM_Export_Validation.json",
+      "size_bytes": 255,
+      "sha256": "50ac7564c5b4bdfc38f0845d0aced185e91c859df322381e4de971056feefad9"
+    },
+    {
+      "path": "results/stage4_0/Legacy_APDL_Audit.json",
+      "size_bytes": 3040,
+      "sha256": "80c3ce95d6c6d325b912d6d5cdc25a71c39d93876ca2d715657d51a71fd5f1e9"
+    },
+    {
+      "path": "results/stage4_0/PINN_Collocation_Scaffold.csv",
+      "size_bytes": 2122659,
+      "sha256": "d1e58943dcfa92d69f9d178af6cf78e80d6f950f15f475e526942940a64b5634"
+    },
+    {
+      "path": "results/stage4_0/PINN_Geometry_Manifest.json",
+      "size_bytes": 1564,
+      "sha256": "eabfcad0ae18f8f743f7a8cd018acc3bb19838cdf3a0ad89e2620bbfb9c74b76"
+    },
+    {
+      "path": "results/stage4_0/Provisional_Heat_Source_Schedule.csv",
+      "size_bytes": 24357,
+      "sha256": "e7caef1bbdfdd92d247f1496745c592195f0489ba43eeeb73cd882589af41694"
+    },
+    {
+      "path": "results/stage4_0/Stage4_0_Readiness_Report.md",
+      "size_bytes": 2321,
+      "sha256": "cf37a32bdf1897e2963f13755688460732228f1d8c5b1225db31974c29f2cb29"
+    },
+    {
+      "path": "results/stage4_0/Stage4_0_Summary.json",
+      "size_bytes": 357,
+      "sha256": "896df1af736228d856cb24effbc0b1ddcd6897c7eb6aeccf7a8ffe0616cadade"
+    },
+    {
+      "path": "results/stage4_0/Thermocouple_Coordinates.csv",
+      "size_bytes": 491,
+      "sha256": "f0ba5f25aa514c2dcfabca2c4292ab27888d7412ee5b289ab67e496747f2764f"
+    },
+    {
+      "path": "results/stage4_1_readiness/APDL_25Layer_Audit.json",
+      "size_bytes": 3315,
+      "sha256": "406c0f52de960b5e4f364fe87ae201b8ca7aa3349e4d9354912ad167805c2c4d"
+    },
+    {
+      "path": "results/stage4_1_readiness/APDL_Small_Model_Audit.json",
+      "size_bytes": 623,
+      "sha256": "71efd75bfec6a1175738d11a72fb2d62f26021d6fccac1d57d196f139e787b3d"
+    },
+    {
+      "path": "results/stage4_1_readiness/FEM_Image_Archive_Audit.csv",
+      "size_bytes": 2442,
+      "sha256": "509bf1c265779297adfcfac14dfbdabcf036b32a4814e52626bf36e182d39f9b"
+    },
+    {
+      "path": "results/stage4_1_readiness/Stage4_1_Readiness_Summary.json",
+      "size_bytes": 521,
+      "sha256": "a4a3e80b566a2948fcf6e06d1ef12189cefa99ae8dee32c4ded435d8b9e24027"
+    },
+    {
+      "path": "results/stage4_1_readiness/Stage4_1_Uploaded_FEM_Audit_Report.md",
+      "size_bytes": 1489,
+      "sha256": "bc21400d9413211142461fa435b8e41c1af6777c000a0ae114f6244a7e9f8c2c"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/Data_Only_Predictions.csv",
+      "size_bytes": 6947905,
+      "sha256": "bba140be9b424cb6bd68b63857b8affa34efd7921cc6f1db0bb592adcf35e2ea"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/Data_Only_Training_History.csv",
+      "size_bytes": 2819,
+      "sha256": "9d54ac546f60ea1b2e607cc4ec97fd79a8484adfd85aaf6745e08bbd56b3db62"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/PINN_Field_Event10_t+020s.png",
+      "size_bytes": 109892,
+      "sha256": "ee12b80c7c3a65a0a4734ada0b542108eca694e3b7cc7ce212bd93986a031bd9"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/PINN_Field_Event10_t+060s.png",
+      "size_bytes": 98338,
+      "sha256": "7f4324a50bdb04d34d21e0ce2a5296cb3001bbd698d7339e9b1faca04a3abc17"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/PINN_Field_Event10_t+150s.png",
+      "size_bytes": 95565,
+      "sha256": "610ab564f51af48c16b41fa9ded9cd8ad976ff2066b4063b5061928c3ec7907e"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/PINN_Field_Event10_t-010s.png",
+      "size_bytes": 113920,
+      "sha256": "5f928e2135bc6206e35723e455e9bd28d27550319eb90c14b3dead73ed7d5223"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/PINN_Heldout_Event_Metrics.csv",
+      "size_bytes": 423,
+      "sha256": "2083001d621e5345c83b0ae66456ff76ef5f3cb46557093b425a2094399962d9"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/PINN_Heldout_Event_Reconstruction.png",
+      "size_bytes": 513473,
+      "sha256": "554b668d94d4d47717b729283ed91b32dc13deef82371a846e319739ea1e983d"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/PINN_Heldout_Sensor_Metrics.csv",
+      "size_bytes": 422,
+      "sha256": "b4f588fc634f9957c3e880e5d670b1f56b45624752c3bcb7282f6a2dd6ea96de"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/PINN_Reconstructed_Field_Snapshots.csv",
+      "size_bytes": 2973859,
+      "sha256": "2c6f8f6e0bc7031033e4de7d9b76031cf45b26ea168674513c31fea098bcb185"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/PINN_Training_History.csv",
+      "size_bytes": 1078,
+      "sha256": "bc6bc1b7e7cddc71a47c489c1f6063c07bd2836a19193e4cb4ba69821911e449"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/PINN_Training_History.png",
+      "size_bytes": 107001,
+      "sha256": "9dbe2db3bbb197dd5609006c5bad52b111939f34b0e23ece2dc4c0c4524c629f"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/Sensor_Constrained_PINN_Predictions.csv",
+      "size_bytes": 7061994,
+      "sha256": "21b3292083cf3a1c72918607ea8c765d2c5cdbb49922ea667326ff0b21d6b2f8"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/Stage4_2_Heldout_Parity.png",
+      "size_bytes": 326094,
+      "sha256": "41ea717f5e958bc000341a49ceaf24030ae84cea4fd65f9443b0c92edc0b75bd"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/Stage4_2_Model_Comparison.csv",
+      "size_bytes": 506,
+      "sha256": "36533fb2ac75e27e61f9fe0f847842ef4274a49111eb7365d18c109d2e632163"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/Stage4_2_Report.md",
+      "size_bytes": 1291,
+      "sha256": "3e31e339398ac923e5289167eadfc1c1c38da8dcc0d60f76c744546d058e513c"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/Stage4_2_Summary.json",
+      "size_bytes": 1444,
+      "sha256": "230aaf3bddfb7e8fd461eb0a7acf8af85a078bac590d5e3f5aa5101c28b665a1"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/W2_180A_Sensor_Constrained_Event_PINN.pt",
+      "size_bytes": 58998,
+      "sha256": "d9436aaefd1aa8b5615aebc90836f9159aa98db4ed9fa1a5578b4f379ab2e7cd"
+    },
+    {
+      "path": "results/stage4_2_sensor_pinn/W2_Event_Window_Dataset.csv",
+      "size_bytes": 5690089,
+      "sha256": "2b48a07ca2253ab3236511085c41777181832bf2bb93b467cdba666bd357672f"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/Conditional_PINN_Heldout_W1.pt",
+      "size_bytes": 73208,
+      "sha256": "14c2ae4ca6666665f4a357577c7d5d7ac9eaedf91f23264318736dad3c012583"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/Conditional_PINN_Heldout_W2.pt",
+      "size_bytes": 73208,
+      "sha256": "c09a36c1de692ffb84d94fb7d060e116f2ef756e979b763bf5f3442dd86f2f69"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/Conditional_PINN_Heldout_W3.pt",
+      "size_bytes": 73208,
+      "sha256": "e2d33fd3848b4a08a4826b1a20cc41839b3af3fb50494372209ac2ece7dea2d8"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/LOBO_Conditional_PINN_Fold_Metrics.csv",
+      "size_bytes": 2131,
+      "sha256": "425d64550fc3edf388024860932158a062639ffd9ce92b04e06cb309d0fbdb5e"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/LOBO_Conditional_PINN_Parity.png",
+      "size_bytes": 958361,
+      "sha256": "b4e17174bced04f5b6a2479be714b6d39893e19dad50ba1f45bd7f1a7743427c"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/LOBO_Conditional_PINN_Pooled_Metrics.csv",
+      "size_bytes": 632,
+      "sha256": "985b6a29215351f5d419eb46e50c467f0386c834b2d48c3bf958e27556a2769c"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/LOBO_Event_Balanced_MAE.png",
+      "size_bytes": 82253,
+      "sha256": "38753144dc2f865df3eda9f097fec1fa9f586310a0e600e081705e87b9229fbd"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/LOBO_Fitted_Inverse_Parameters.csv",
+      "size_bytes": 376,
+      "sha256": "58cfda6d151461c6c2acc9976b4d7870284da2462a629495b14238372ac34cab"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/LOBO_Heldout_Predictions_Compact.csv",
+      "size_bytes": 15761396,
+      "sha256": "9fe2fa9806d84af1ed32718145f341083c8e76278424eeeb2f8a29f3e1cd08e5"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/LOBO_Nested_Selected_Predictions.csv",
+      "size_bytes": 9747726,
+      "sha256": "0fb7bc3bde7416380d7d72eb73e66898aa34943a83f03562a6f630ef34515d72"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/LOBO_Physics_Residual_Diagnostics.csv",
+      "size_bytes": 292,
+      "sha256": "a4656fa6f7f10c6d0ae08b8a5800ec64a026e1e7472d882ab12ceb38c74550a6"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/LOBO_Sensor_Metrics.csv",
+      "size_bytes": 5041,
+      "sha256": "c611f30a675d71b39310ea331160456a3957220170ea1b59787f9704e24fae76"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/MultiBuild_Event_Window_Dataset.csv",
+      "size_bytes": 6139828,
+      "sha256": "04e02e7c0c35684dd0e98d96b583866e0c1bfb26c558d370465d0f502615d2be"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/Nested_Model_Selection.csv",
+      "size_bytes": 468,
+      "sha256": "347a69a5b1c8d86b7e6b9a016624a3d5caf40e1946f7e3f540a9c8f28f0586ba"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/Stage4_3_Report.md",
+      "size_bytes": 2157,
+      "sha256": "6548992c7c466a98fd1f50c6b9a70264c2c0bc9c4afa120cbbd798889bf4e72e"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/Stage4_3_Summary.json",
+      "size_bytes": 3741,
+      "sha256": "b119c0c2b5595cad66d09d2d3ac14318e2ca518eb147169d662b7dbd424ea76b"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/Training_History_W1_DataOnly.csv",
+      "size_bytes": 3697,
+      "sha256": "6a3e542d6258dadda904121be1e31a402243b68767ae2e0842e0f8cf5bf6940e"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/Training_History_W1_PINN.csv",
+      "size_bytes": 1018,
+      "sha256": "6d962412a004504baf1df1d208bc0e7882c43f81c7b493f593e348e15a59dbd4"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/Training_History_W2_DataOnly.csv",
+      "size_bytes": 3696,
+      "sha256": "e573ea0775b9c52f924aa1878a2f16f746614523dccf487d935dd489e6f7bb69"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/Training_History_W2_PINN.csv",
+      "size_bytes": 1021,
+      "sha256": "e05e2c05c7019b3979a1032c0a5b0efabfbfe610c0f986d66b00216870b9b27a"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/Training_History_W3_DataOnly.csv",
+      "size_bytes": 3680,
+      "sha256": "81325560a6a5a54649a59a04c315ee575a7dc0613389ed9caaf7cf4e681fc5f6"
+    },
+    {
+      "path": "results/stage4_3_multibuild_pinn/Training_History_W3_PINN.csv",
+      "size_bytes": 1022,
+      "sha256": "58ccb5d297baab2eba0befc0490f1cdcba2abf5e21e7dcfb62997087a48e12b4"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/FewShot_Chronological_Splits.csv",
+      "size_bytes": 463,
+      "sha256": "4bfa36db9c5c365b976613600d9563f15c6cca5a14289be06736b4f2d27b475c"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/FewShot_DataAdapter_W1_K5.pt",
+      "size_bytes": 74397,
+      "sha256": "8ec7f861ecb43834d29e4470127437b8530dcb8dcac95efb8d298bb251b1a118"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/FewShot_DataAdapter_W2_K5.pt",
+      "size_bytes": 74397,
+      "sha256": "e671240f4e76ee327e9d2f1163716534b22b9a3db8a88743326966772b74ab41"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/FewShot_DataAdapter_W3_K5.pt",
+      "size_bytes": 74397,
+      "sha256": "3d7f889d021abfba141d8feb9bf26940a6fe2c7cb2a4d0b5f77b7b2bcac37d3c"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/FewShot_Event_Level_Metrics.csv",
+      "size_bytes": 86710,
+      "sha256": "48a2d76327de007aa4b00347edf918be45d8e4b5d5704b10e8da00d2239cd265"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/FewShot_Fitted_Adapter_Parameters.csv",
+      "size_bytes": 2731,
+      "sha256": "e1caaee2a1ccc7a4bcda7fbccf6e0c310605c28984c5de9d2a67e50257b6fc65"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/FewShot_Fold_Budget_Metrics.csv",
+      "size_bytes": 5218,
+      "sha256": "cdc28d28d4afa24b5d322e496119fbba40fe7605f732c7672e930c7b48301714"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/FewShot_MAE_vs_Calibration_Budget.png",
+      "size_bytes": 155113,
+      "sha256": "f084811137ce0f1efd94ce646c8577aefdc56a2d3ecf328d82db1e32d57fed82"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/FewShot_PINNAdapter_W1_K5.pt",
+      "size_bytes": 74397,
+      "sha256": "f92e37e95e59d0dc1aef1834857f09944aa265310bd296123e089c71663cacb1"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/FewShot_PINNAdapter_W2_K5.pt",
+      "size_bytes": 74397,
+      "sha256": "649e2a7a6209a43512358a0f737bc74badeb4c0d98673206121813a21c3013b8"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/FewShot_PINNAdapter_W3_K5.pt",
+      "size_bytes": 74397,
+      "sha256": "95ba0ff336a1f5750c25e193530784ede1f3886160861dc904513e606b88b1a9"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/FewShot_Physics_Diagnostics.csv",
+      "size_bytes": 873,
+      "sha256": "e224927cbbdbf6a570af8b978bf3f3668d33b83b3de130cc767aa51e45171c5f"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/FewShot_Pooled_Budget_Metrics.csv",
+      "size_bytes": 1774,
+      "sha256": "84623453ed5937484386f3b4b3010dfd4ac4f35b0c367befe06c81e60084df7f"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/FewShot_Primary_Parity.png",
+      "size_bytes": 1083134,
+      "sha256": "66769aadd7c191fb53af6b3a1186908066c005d34f1816558fe157b4a4ae0a62"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/FewShot_Primary_Sensor_Metrics.csv",
+      "size_bytes": 4965,
+      "sha256": "1a17fce2c7ff71f3f7916a8099c2a941e3bf3b141ca8b3120454652cba2346a6"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Stage4_4_Report.md",
+      "size_bytes": 2104,
+      "sha256": "cebf2eda203235faffe7a4a36c6b92080fcc1dccc000f9238ecf1e9c80594023"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Stage4_4_Summary.json",
+      "size_bytes": 2488,
+      "sha256": "ee95352ea48a9e0337ebc77bc1ac2a65726ee7ae82232dcd802fbf8028f6154a"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W1_K3_DataAdapter.csv",
+      "size_bytes": 3361,
+      "sha256": "f58eb9563238debbfb1538fa4988399714362a5cb606e372f65b9d27ca0eefbe"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W1_K3_PINNAdapter.csv",
+      "size_bytes": 2166,
+      "sha256": "9e72ab381b4901ffa352feaa8f6d0c1a06c67bc14309d67f4e7d902a600094eb"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W1_K5_DataAdapter.csv",
+      "size_bytes": 3351,
+      "sha256": "ff79e0222e91846ec605acca7f1496ca2d3f7e925622862881a801bd1175ea04"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W1_K5_PINNAdapter.csv",
+      "size_bytes": 2165,
+      "sha256": "f3bff8301b5a7c527efe3bd6de70528afef4c741b54f03a2211fa5c1bf9de6a9"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W1_K8_DataAdapter.csv",
+      "size_bytes": 3357,
+      "sha256": "f5c7d4eecb60964630dab1a123e48ea356143cdb6a5161c541d748e45c9f66d3"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W1_K8_PINNAdapter.csv",
+      "size_bytes": 2152,
+      "sha256": "0c9f494958a35081efec932078ab77850489f1584d90833382232636ba790d28"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W2_K3_DataAdapter.csv",
+      "size_bytes": 3342,
+      "sha256": "a21e174d5f860513e57141f1de495d566cdbd25e184e700cab073c57617a627e"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W2_K3_PINNAdapter.csv",
+      "size_bytes": 2165,
+      "sha256": "8908dedd79e61a69c269601708a21972bc3d1f46b66ec5f4a9318fec7e5eb85e"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W2_K5_DataAdapter.csv",
+      "size_bytes": 3350,
+      "sha256": "8a73791fdac929af24985e1c9bf49fefa81f743faa92c7753bdbf003e4c55e79"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W2_K5_PINNAdapter.csv",
+      "size_bytes": 2159,
+      "sha256": "465014b2d76ed2cb55f275ab66d6d4802db3727c62282b5420c9778be41be924"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W2_K8_DataAdapter.csv",
+      "size_bytes": 3356,
+      "sha256": "a1867db23f424c7062a83d2b1d3e0126b1a3947927b2a0497d879e4790494b6e"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W2_K8_PINNAdapter.csv",
+      "size_bytes": 2166,
+      "sha256": "2d63cda2f60c48ae7b6ca6d340b217916209433ce1726715c8143e8bd29d5cb8"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W3_K3_DataAdapter.csv",
+      "size_bytes": 3346,
+      "sha256": "b2863b7370fcd40ebb8d4fcb07e2b82576e0757779da0bce8b4511770cf3ecd5"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W3_K3_PINNAdapter.csv",
+      "size_bytes": 2138,
+      "sha256": "8295844b7e1afa1993b3115b56361aa12f82dc241013c6dc31fa22fb2f94fe8b"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W3_K5_DataAdapter.csv",
+      "size_bytes": 3353,
+      "sha256": "be8536a4e59087af1f712a05bf094c981d842f555e1944037ee75ff6e60ce03f"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W3_K5_PINNAdapter.csv",
+      "size_bytes": 2150,
+      "sha256": "b465bf1c224e8e60b3894402a30644025b89a008181e5d6783f068e423974852"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W3_K8_DataAdapter.csv",
+      "size_bytes": 3341,
+      "sha256": "25bca3cac502c92f65eba684d8ca06375844f70a38476ea7d58c56a387c0087e"
+    },
+    {
+      "path": "results/stage4_4_fewshot_pinn/Training_History_W3_K8_PINNAdapter.csv",
+      "size_bytes": 2154,
+      "sha256": "a2d7a12bf4c11ccd79d55780988fdaac69524e0faf58d4a401a7be2592d88856"
+    },
+    {
+      "path": "results/stage4_5_hybrid_gate/Hybrid_Alpha_Tuning.csv",
+      "size_bytes": 6244,
+      "sha256": "a73331f039f629c4c342141737240ba883686fbe9843e8db8f23b49e5f74a70b"
+    },
+    {
+      "path": "results/stage4_5_hybrid_gate/Hybrid_Calibration_LOEO_Diagnostics.csv",
+      "size_bytes": 3268,
+      "sha256": "b4d678403bbc19b50bb075b27603282a0ffa663088e1ea5e99b535a5ce1633e0"
+    },
+    {
+      "path": "results/stage4_5_hybrid_gate/Hybrid_Event_Level_Metrics.csv",
+      "size_bytes": 88330,
+      "sha256": "9ab3730e0aa07d0285580e162ca204b36cd7660f6c1cd1a8842ac6966e9b315b"
+    },
+    {
+      "path": "results/stage4_5_hybrid_gate/Hybrid_Fold_Budget_Metrics.csv",
+      "size_bytes": 5966,
+      "sha256": "72e23e1469dab5712ba177933dc3bcf1d7c49516e02d973eac6d61e65503e6b8"
+    },
+    {
+      "path": "results/stage4_5_hybrid_gate/Hybrid_Gate_Decisions.csv",
+      "size_bytes": 2245,
+      "sha256": "0fe23517fa05f6e3aacc41a453ad3e7f81767aed7fc60a42a3a3bd9f1901ee56"
+    },
+    {
+      "path": "results/stage4_5_hybrid_gate/Hybrid_Gate_Decisions.png",
+      "size_bytes": 72888,
+      "sha256": "9862087c330f49d9b6cca4112cfb1e4ee7dacfee8fb822347397a20dc4c39053"
+    },
+    {
+      "path": "results/stage4_5_hybrid_gate/Hybrid_MAE_vs_Calibration_Budget.png",
+      "size_bytes": 144224,
+      "sha256": "ef5b46af9a72e0bfaea316c3e533f2d44b4cd03d4d3827724675531b118d5796"
+    },
+    {
+      "path": "results/stage4_5_hybrid_gate/Hybrid_Pooled_Budget_Metrics.csv",
+      "size_bytes": 2074,
+      "sha256": "3d9cb2944250c9b02116748aa725ef2a6cad7aae9f7b594b14582b6779a5f8fe"
+    },
+    {
+      "path": "results/stage4_5_hybrid_gate/Hybrid_Primary_Parity.png",
+      "size_bytes": 891765,
+      "sha256": "7a7d0348687c41f9daadf792a955e55d8bf01c51a258f58797707edc374fa2e6"
+    },
+    {
+      "path": "results/stage4_5_hybrid_gate/Stage4_5_Report.md",
+      "size_bytes": 2242,
+      "sha256": "b0cdceb565532492d37d7dd53f7e809dd3533cb2742337b0d3b161c0b40c8211"
+    },
+    {
+      "path": "results/stage4_5_hybrid_gate/Stage4_5_Summary.json",
+      "size_bytes": 3053,
+      "sha256": "6881ebabf2b1418b3095b076df13404f495b431a4693ef9a12fdfc6ecbcdc2b3"
+    },
+    {
+      "path": "results/stage4_6_final_synthesis/FINAL_MODEL_CARD.md",
+      "size_bytes": 889,
+      "sha256": "2a25b4dbfd3adb58a0af08f70fe870cd3eed36aae81c8ddb5d750d31a9ddace4"
+    },
+    {
+      "path": "results/stage4_6_final_synthesis/Final_CrossStage_Evidence_Table.csv",
+      "size_bytes": 4300,
+      "sha256": "6c82e9690df04bc74b823a223fdb41f62ce0998b108e9d49bc29b6c08fc356b9"
+    },
+    {
+      "path": "results/stage4_6_final_synthesis/Final_FiveEvent_Trace_Model_Comparison.png",
+      "size_bytes": 135130,
+      "sha256": "fc8291d6f31dc4ec7c7965e64d100399a8dda8e420ac993509c07d965f4b2ce5"
+    },
+    {
+      "path": "results/stage4_6_final_synthesis/Final_Model_Selection_Table.csv",
+      "size_bytes": 1429,
+      "sha256": "472d0f83b6658ac4a1bfdbf27de49592556f0f5b6261d8f814c3f2c288ea36d6"
+    },
+    {
+      "path": "results/stage4_6_final_synthesis/Final_NextEvent_Peak_Model_Comparison.png",
+      "size_bytes": 135737,
+      "sha256": "0ea6f712fa057b3f6bbbba837beea382bc1388725f116ec18df0b434409dc6be"
+    },
+    {
+      "path": "results/stage4_6_final_synthesis/Final_Paired_Event_Improvement.csv",
+      "size_bytes": 6266,
+      "sha256": "894bad23aa8579fbcf346b085491788648be85898c2017f3ead7684c084749ab"
+    },
+    {
+      "path": "results/stage4_6_final_synthesis/Final_Paired_Event_Improvement.png",
+      "size_bytes": 158458,
+      "sha256": "b86dc53a1d744edcc5a183203c6f0121ab15a5c7c915cb7254b19870335722fd"
+    },
+    {
+      "path": "results/stage4_6_final_synthesis/Final_Paired_Improvement_ByBuild.csv",
+      "size_bytes": 362,
+      "sha256": "ba36d1a1b51a29aeafac03adbd3b33974e2f63e383a2d9d201161138d624c082"
+    },
+    {
+      "path": "results/stage4_6_final_synthesis/Final_Uncertainty_Audit_ByBuild.csv",
+      "size_bytes": 706,
+      "sha256": "e5c0926c27021528d4ce02043ae1b7582994fe643a7c1721721b487948779b22"
+    },
+    {
+      "path": "results/stage4_6_final_synthesis/Final_Uncertainty_Audit_ByEvent.csv",
+      "size_bytes": 3836,
+      "sha256": "dd802fd10aab8e2e313a21fb1dc4088dea9a51ef25c82160873be8c5c708b756"
+    },
+    {
+      "path": "results/stage4_6_final_synthesis/Final_Uncertainty_Coverage_vs_Width.png",
+      "size_bytes": 105292,
+      "sha256": "31ee335c533fa6d5fa127384e20348df32cbcb793834a28355584bc1f64fa414"
+    },
+    {
+      "path": "results/stage4_6_final_synthesis/MANUSCRIPT_RESULTS.md",
+      "size_bytes": 921,
+      "sha256": "4c6595d47e7a320ad3bc131609b339bcbf114d7a04b7b4a923e98fd627da78a2"
+    },
+    {
+      "path": "results/stage4_6_final_synthesis/Stage4_6_Final_Report.md",
+      "size_bytes": 3998,
+      "sha256": "f1f6e48d68b530f350194ec8427bb261a8746799809c70abb730beb0a8fdbbfe"
+    },
+    {
+      "path": "results/stage4_6_final_synthesis/Stage4_6_Final_Summary.json",
+      "size_bytes": 3884,
+      "sha256": "b9cda24945e6fad3d9aa022f5a1ff2b7254fa07131c22c818761142ca4c12335"
+    },
+    {
+      "path": "scripts/clean_generated_outputs.py",
+      "size_bytes": 925,
+      "sha256": "619ff17bcc1cf53ac383b1519fd0e2eff91c79d4aed6f1c86e663cd4f0e659f5"
+    },
+    {
+      "path": "scripts/run_all.py",
+      "size_bytes": 421,
+      "sha256": "2af2778abc83b5772a0077fcfa6a04112cf1402090aba59bf94f465f9cd0762e"
+    },
+    {
+      "path": "scripts/run_final_validation.py",
+      "size_bytes": 24576,
+      "sha256": "eae3127107c4cd2cea8d4d8f12853b77388e13ea4f37d2dfbc8dff67f1622a88"
+    },
+    {
+      "path": "scripts/run_pipeline.py",
+      "size_bytes": 1548,
+      "sha256": "8960eacf58bf5298fe735a31f3269adeb2095ce349ac99444b014575bdcb4bdc"
+    },
+    {
+      "path": "scripts/run_stage1.py",
+      "size_bytes": 12292,
+      "sha256": "bfbe463131d4b165fb85d3abfaf3e87ab097a30b2a23a73109b373470a204fa1"
+    },
+    {
+      "path": "scripts/run_stage2.py",
+      "size_bytes": 13186,
+      "sha256": "4686a82fea45356522d961db2d29700b5c7d32ffbc448a4f0b95adde05b11930"
+    },
+    {
+      "path": "scripts/run_stage2_1.py",
+      "size_bytes": 626,
+      "sha256": "dd21ac794543d8355d4c10dc9f15bd754b3343741b4ff99ca6e41b0bf27cdccc"
+    },
+    {
+      "path": "scripts/run_stage3.py",
+      "size_bytes": 15044,
+      "sha256": "dfd48738105b77d90461687c713ab9b60c591291af727f7b313563c5fbced339"
+    },
+    {
+      "path": "scripts/run_stage4.py",
+      "size_bytes": 377,
+      "sha256": "62e9fefcc03e2b56dfa812d25ded75587d28fd0454fceb7fc01dbb9ce733557b"
+    },
+    {
+      "path": "scripts/run_stage4_1_readiness.py",
+      "size_bytes": 427,
+      "sha256": "e38c885b8be71065adcc5f9a51d631c1cc91b28f190453aca9f68465c5209315"
+    },
+    {
+      "path": "scripts/run_stage4_2.py",
+      "size_bytes": 689,
+      "sha256": "713a69690230cd741dc6b126cdc848650b13e7f60b9b4509ac4eefcf59fc8f96"
+    },
+    {
+      "path": "scripts/run_stage4_3.py",
+      "size_bytes": 736,
+      "sha256": "89b4ccc1dd189bf17fb18ec11a7ae6d730de13d04d65c406e50f96298ba08ceb"
+    },
+    {
+      "path": "scripts/run_stage4_4.py",
+      "size_bytes": 392,
+      "sha256": "9eb55b782e66acdc004f8506bd8f5257e50cc628b171bfd2425e2aef07da0984"
+    },
+    {
+      "path": "scripts/run_stage4_5.py",
+      "size_bytes": 390,
+      "sha256": "4513f513f887b3d5b214cb3102742e5dbea7d48d8b92213f75f4bec154b120e0"
+    },
+    {
+      "path": "scripts/run_stage4_6.py",
+      "size_bytes": 721,
+      "sha256": "2cba46d9fdd68f9bf565f7ca8bd17ab9bb06f42b58b6d457e92296e521c9f4d9"
+    },
+    {
+      "path": "scripts/validate_repository.py",
+      "size_bytes": 4241,
+      "sha256": "95e4c06c62d7ad99fa5387101eb5e24469f0e6957066f49ac33ec66d59e77783"
+    },
+    {
+      "path": "src/waam_thermal/__init__.py",
+      "size_bytes": 94,
+      "sha256": "a1b959268a6e2eb0c685aa3416be2b60a98c0c948f65617264c7aaf801640ff3"
+    },
+    {
+      "path": "src/waam_thermal/causal_features.py",
+      "size_bytes": 7984,
+      "sha256": "9b5712d250bbee389a4f1deb92a7fda6dda777f16a5f490924d9ed349a1534b9"
+    },
+    {
+      "path": "src/waam_thermal/config.py",
+      "size_bytes": 273,
+      "sha256": "677600b6745a37aa614f1f5536352ad3806d4709020b340bdce9786082219b78"
+    },
+    {
+      "path": "src/waam_thermal/events.py",
+      "size_bytes": 17596,
+      "sha256": "079448c11f458466d658ab9c2d4bfae5d874f168833804f3fdcc63d0e7f483a8"
+    },
+    {
+      "path": "src/waam_thermal/features.py",
+      "size_bytes": 5507,
+      "sha256": "b2a6ab805d3fda938243a7eea33816b97bc55a01344545b62331052020e36026"
+    },
+    {
+      "path": "src/waam_thermal/fem_legacy_audit.py",
+      "size_bytes": 11386,
+      "sha256": "7fe81b9eb91bf637076baea34c558d0c6dc26bd9282e8eb6897c5ccf9aa970b8"
+    },
+    {
+      "path": "src/waam_thermal/fewshot_pinn.py",
+      "size_bytes": 28989,
+      "sha256": "50672732c2c96a20c789a38da7c5d3c658d266deb11abd491eaf2d842dfa4de9"
+    },
+    {
+      "path": "src/waam_thermal/final_synthesis.py",
+      "size_bytes": 36905,
+      "sha256": "2f835462cc37969ca007b01918c708b88c352683ff0bf2c46dc2310b2d6975a1"
+    },
+    {
+      "path": "src/waam_thermal/forecasting.py",
+      "size_bytes": 10670,
+      "sha256": "24e5a183ec75f5ffad7a5fc4af7739ef4f2ef56929ee620d7116841d3b441a31"
+    },
+    {
+      "path": "src/waam_thermal/hybrid_gate.py",
+      "size_bytes": 26131,
+      "sha256": "2f24d1c3a9c622505f7729ffaf865cd572695b12fb73e0b463cea73d08851c16"
+    },
+    {
+      "path": "src/waam_thermal/io.py",
+      "size_bytes": 2567,
+      "sha256": "a20daf38001a0ccdbf9ef163a9bd701bf3aed873c62b777101fe6da7af2eb044"
+    },
+    {
+      "path": "src/waam_thermal/materials.py",
+      "size_bytes": 1125,
+      "sha256": "9e7d939dff482f04ded7c850970d9824b75856ee3d9ac5aede668a3d54e2bba7"
+    },
+    {
+      "path": "src/waam_thermal/multibuild_pinn.py",
+      "size_bytes": 45824,
+      "sha256": "b0dbec24878e44b98e39e86563800ca7d93948ce2de969192597e39e9b242576"
+    },
+    {
+      "path": "src/waam_thermal/physics_guided.py",
+      "size_bytes": 17437,
+      "sha256": "7d9c578e48a476a0e84f16db80a195331232e197e8312cac0ba70dfd664e7d83"
+    },
+    {
+      "path": "src/waam_thermal/pinn_readiness.py",
+      "size_bytes": 17603,
+      "sha256": "110bd01ecbdb17daad8b1b301c39550e0ce2f16d27ed9918ea849460e3a0184c"
+    },
+    {
+      "path": "src/waam_thermal/preprocessing.py",
+      "size_bytes": 3409,
+      "sha256": "1cceb6697960f5e2629b8392a8562699cb7036f0f69d469367309ef60dcd9855"
+    },
+    {
+      "path": "src/waam_thermal/sensor_pinn.py",
+      "size_bytes": 39091,
+      "sha256": "10a153d53864b000c75e5fca8daf117d9dbe3318a21e7cb6fd1db246ea51f07f"
+    },
+    {
+      "path": "src/waam_thermal/sensor_qc.py",
+      "size_bytes": 6770,
+      "sha256": "54ee8c13bd86dcaf2016752da78598bed8ac1edcacd082383d297610483c2383"
+    },
+    {
+      "path": "tests/test_causal_features.py",
+      "size_bytes": 873,
+      "sha256": "d5ac7c9edc8b07699ae4c4621f74d9835765ab30835e5e7ca667d8e5a53f8382"
+    },
+    {
+      "path": "tests/test_event_consensus.py",
+      "size_bytes": 2159,
+      "sha256": "5c3a9d7e78a89aa1b7e372afd915b1959421db87db3ea71d08d372cff2f72bf6"
+    },
+    {
+      "path": "tests/test_final_audit.py",
+      "size_bytes": 1601,
+      "sha256": "abc93285ee021408ec4decc12718364b69b8030c096fb8abc4ce22e6dd67872e"
+    },
+    {
+      "path": "tests/test_final_reporting_v101.py",
+      "size_bytes": 1774,
+      "sha256": "0b61b0e54eb4d225322326838b1afca1560b191af979673c0ce35fea393fbf16"
+    },
+    {
+      "path": "tests/test_forecast_dataset.py",
+      "size_bytes": 888,
+      "sha256": "0458bfdfc684bd5d3ae13d67a6dbef35d833e75a35ef6392d4511976d6ebe002"
+    },
+    {
+      "path": "tests/test_materials.py",
+      "size_bytes": 465,
+      "sha256": "f964daad0cbf7065b564f74677bb7e1595cedf62ef2f39609bcb9fc7d1e36bde"
+    },
+    {
+      "path": "tests/test_physics_guided.py",
+      "size_bytes": 1768,
+      "sha256": "8143165d4964eefad1213083cf5d2f8760add390975056a7bbb972ab572855cd"
+    },
+    {
+      "path": "tests/test_segmented_recordings.py",
+      "size_bytes": 1492,
+      "sha256": "dcc97b6aceac880daafc576c1e7716f23ef7c86b9178bfa696358c2d8372ca07"
+    },
+    {
+      "path": "tests/test_stage1_1_integration.py",
+      "size_bytes": 818,
+      "sha256": "dab65b4f663a223eca6904867717583ae9cf1d9314b276fd104c7ca9894d3f0e"
+    },
+    {
+      "path": "tests/test_stage2_outputs.py",
+      "size_bytes": 765,
+      "sha256": "7f6ca3a836d14ce82afc88a94a2c258989e2a19e2050b73aa70b5cf34aee5d47"
+    },
+    {
+      "path": "tests/test_stage4_1_readiness.py",
+      "size_bytes": 1404,
+      "sha256": "0ed1d8be658737a78fab5cde2634e1efa0c4364eae5d77722d8e8777c4c00684"
+    },
+    {
+      "path": "tests/test_stage4_2_sensor_pinn.py",
+      "size_bytes": 3002,
+      "sha256": "ea03335552ca8879c6bac7d32b477bb457111dac31a86bbbc8793cbe77a75675"
+    },
+    {
+      "path": "tests/test_stage4_3_multibuild_pinn.py",
+      "size_bytes": 2397,
+      "sha256": "374fd74002865a144d1f7c15785895ebd997c59da54c70952dd2c0f8c1649cd3"
+    },
+    {
+      "path": "tests/test_stage4_4_fewshot_pinn.py",
+      "size_bytes": 2680,
+      "sha256": "f9730f2e70b7ac611760a43299628b13d403d673030b881f580bd052e2761592"
+    },
+    {
+      "path": "tests/test_stage4_5_hybrid_gate.py",
+      "size_bytes": 2660,
+      "sha256": "05fb1aa44be1f9adc297ec6b03996972e778a6926279c969373ad268028e02b7"
+    },
+    {
+      "path": "tests/test_stage4_6_final_synthesis.py",
+      "size_bytes": 4097,
+      "sha256": "0b584b30e0574d285a4c9c0a33fe4d61fc42295aef5f81304e47c7a1532c2186"
+    },
+    {
+      "path": "tests/test_stage4_readiness.py",
+      "size_bytes": 2721,
+      "sha256": "387027f9461b2dd9c7877d4a9663ece2b8e54f6f196570dd21151529bc01c788"
+    }
+  ]
+}

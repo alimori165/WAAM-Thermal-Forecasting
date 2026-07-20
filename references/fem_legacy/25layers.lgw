@@ -1,0 +1,763 @@
+/BATCH  
+! /COM,ANSYS RELEASE 2020 R2           BUILD 20.2      UP20200601       14:24:35  
+/input,menust,tmp,''
+! /GRA,POWER  
+! /GST,ON 
+! /PLO,INFO,3 
+! /GRO,CURL,ON
+! /CPLANE,1   
+! /REPLOT,RESIZE  
+WPSTYLE,,,,,,,,0
+/PREP7  
+WPSTYLE,,,,,,,,0
+ET,1,PLANE55
+ET,2,SOLID278   
+*SET,bpl,0.15    ! base palte length
+*SET,th,0.01    ! base plate thickness  
+*SET,w_1,0.1     ! base plate width 
+*SET,w,w_1/2     ! half of base plate width 
+*SET,NLD1,162   
+*SET,NLD2,NLD1/3
+*SET,NLD3,NLD2/3
+*SET,NLD4,NLD3/3
+TOFFST,273  
+!*  
+MPTEMP,,,,,,,,  
+MPTEMP,1,25 
+MPTEMP,2,690
+MPTEMP,3,723
+MPTEMP,4,853
+MPTEMP,5,1512   
+MPTEMP,6,1537   
+MPTEMP,7,2230   
+MPDATA,KXX,1,,74
+MPDATA,KXX,1,,35.7  
+MPDATA,KXX,1,,34.1  
+MPDATA,KXX,1,,29.6  
+MPDATA,KXX,1,,33.6  
+MPDATA,KXX,1,,35
+MPDATA,KXX,1,,35
+MPTEMP,,,,,,,,  
+MPTEMP,1,0  
+MPTEMP,2,25 
+MPTEMP,3,723
+MPTEMP,4,1000   
+MPTEMP,5,1512   
+MPTEMP,6,2230   
+MPDATA,DENS,1,, 
+MPDATA,DENS,1,,7863 
+MPDATA,DENS,1,,7648 
+MPDATA,DENS,1,,7587 
+MPDATA,DENS,1,,7287 
+MPDATA,DENS,1,,6449 
+MPTEMP,,,,,,,,  
+MPTEMP,1,0  
+MPTEMP,2,25 
+MPTEMP,3,723
+MPTEMP,4,1000   
+MPTEMP,5,1450   
+MPTEMP,6,2230   
+MPDATA,C,1,,
+MPDATA,C,1,,446 
+MPDATA,C,1,,887 
+MPDATA,C,1,,623 
+MPDATA,C,1,,729 
+MPDATA,C,1,,795 
+MPTEMP,,,,,,,,  
+MPTEMP,1,25 
+MPTEMP,2,100
+MPTEMP,3,427
+MPTEMP,4,600
+MPTEMP,5,1650   
+MPDATA,EX,1,,29.5E9 
+MPDATA,EX,1,,28.8E9 
+MPDATA,EX,1,,24.2E9 
+MPDATA,EX,1,,18E9   
+MPDATA,EX,1,,10E9   
+MPDATA,PRXY,1,,0.26 
+MPDATA,PRXY,1,,0.27 
+MPDATA,PRXY,1,,0.286
+MPDATA,PRXY,1,,0.30 
+MPDATA,PRXY,1,,0.33 
+MPTEMP,,,,,,,,  
+MPTEMP,1,27 
+MPTEMP,2,200
+MPTEMP,3,315
+MPTEMP,4,540
+MPTEMP,5,800
+MPTEMP,6,2800   
+UIMP,2,REFT,,, 27   
+MPDATA,ALPX,1,,6.1e-6   
+MPDATA,ALPX,1,,7.4e-6   
+MPDATA,ALPX,1,,8.45e-6  
+MPDATA,ALPX,1,,8.9e-6   
+MPDATA,ALPX,1,,9.2e-6   
+MPDATA,ALPX,1,,9.4e-6   
+!*  
+TB,BISO,1,6,2,  
+TBTEMP,27   
+TBDATA,,450E6,,,,,  
+TBTEMP,200  
+TBDATA,,400E6,,,,,  
+TBTEMP,315  
+TBDATA,,390E6,,,,,  
+TBTEMP,540  
+TBDATA,,260E6,,,,,  
+TBTEMP,800  
+TBDATA,,75E6,,,,,   
+TBTEMP,1650 
+TBDATA,,10E6,,,,,   
+MPCOPY, ,1,2
+TBCOPY,ALL,1,2  
+!*  
+*SET,x,th/9 
+*SET,w1,7/1000  
+*SET,w2,5/1000! transition zone 
+*SET,w3,5/1000  
+*SET,w4,10/1000 ! transition zone   
+*SET,w5,10/1000 
+*SET,w6,5/1000 ! transition zone
+*SET,w7,8/1000  
+RECTNG,0,w1,0,-th,  
+RECTNG,w1,w1+w2,0,-th,  
+RECTNG,w1+w2,w1+w2+w3,0,-th,
+RECTNG,w1+w2+w3,w1+w2+w3+w4,0,-th,  
+RECTNG,w1+w2+w3+w4,w1+w2+w3+w4+w5,0,-th,
+RECTNG,w1+w2+w3+w4+w5,w1+w2+w3+w4+w5+w6,0,-th,  
+RECTNG,w1+w2+w3+w4+w5+w6,w1+w2+w3+w4+w5+w6+w7,0,-th 
+aglue,all   
+FLST,5,2,4,ORDE,2   
+FITEM,5,2   
+FITEM,5,4   
+CM,_Y,LINE  
+LSEL, , , ,P51X 
+CM,_Y1,LINE 
+CMSEL,,_Y   
+LESIZE,_Y1, , ,9, , , , ,0  
+FLST,5,2,4,ORDE,2   
+FITEM,5,6   
+FITEM,5,10  
+CM,_Y,LINE  
+LSEL, , , ,P51X 
+CM,_Y1,LINE 
+CMSEL,,_Y   
+LESIZE,_Y1, , ,3, , , , ,0  
+FLST,5,2,4,ORDE,2   
+FITEM,5,14  
+FITEM,5,18  
+CM,_Y,LINE  
+LSEL, , , ,P51X 
+CM,_Y1,LINE 
+CMSEL,,_Y   
+LESIZE,_Y1, , ,1, , , , ,0  
+FLST,5,2,4,ORDE,2   
+FITEM,5,22  
+FITEM,5,26  
+CM,_Y,LINE  
+LSEL, , , ,P51X 
+CM,_Y1,LINE 
+CMSEL,,_Y   
+LESIZE,_Y1, , ,1, , , , ,0  
+FLST,5,2,4,ORDE,2   
+FITEM,5,1   
+FITEM,5,3   
+CM,_Y,LINE  
+LSEL, , , ,P51X 
+CM,_Y1,LINE 
+CMSEL,,_Y   
+LESIZE,_Y1, , ,7, , , , ,0  
+FLST,5,2,4,ORDE,2   
+FITEM,5,31  
+FITEM,5,-32 
+CM,_Y,LINE  
+LSEL, , , ,P51X 
+CM,_Y1,LINE 
+CMSEL,,_Y   
+LESIZE,_Y1, , ,6, , , , ,0  
+FLST,5,2,4,ORDE,2   
+FITEM,5,35  
+FITEM,5,-36 
+CM,_Y,LINE  
+LSEL, , , ,P51X 
+CM,_Y1,LINE 
+CMSEL,,_Y   
+LESIZE,_Y1, , ,3, , , , ,0  
+FLST,5,2,4,ORDE,2   
+FITEM,5,39  
+FITEM,5,-40 
+CM,_Y,LINE  
+LSEL, , , ,P51X 
+CM,_Y1,LINE 
+CMSEL,,_Y   
+LESIZE,_Y1, , ,1, , , , ,0  
+MSHAPE,0,2D 
+MSHKEY,1
+FLST,5,4,5,ORDE,4   
+FITEM,5,1   
+FITEM,5,9   
+FITEM,5,11  
+FITEM,5,13  
+CM,_Y,AREA  
+ASEL, , , ,P51X 
+CM,_Y1,AREA 
+CHKMSH,'AREA'   
+CMSEL,S,_Y  
+AMESH,_Y1   
+CMDELE,_Y   
+CMDELE,_Y1  
+CMDELE,_Y2  
+TYPE,   2   
+EXTOPT,ESIZE,NLD1,0,
+EXTOPT,ACLEAR,1 
+EXTOPT,ATTR,0,0,0   
+MAT,1   
+REAL,_Z4
+ESYS,0  
+FLST,2,1,5,ORDE,1   
+FITEM,2,1   
+VEXT,P51X, , ,0,0,bpl,,,,   
+TYPE,   2   
+EXTOPT,ESIZE,NLD2,0,
+EXTOPT,ACLEAR,1 
+EXTOPT,ATTR,0,0,0   
+MAT,1   
+REAL,_Z4
+ESYS,0  
+FLST,2,1,5,ORDE,1   
+FITEM,2,9   
+VEXT,P51X, , ,0,0,bpl,,,,   
+TYPE,   2   
+EXTOPT,ESIZE,NLD3,0,
+EXTOPT,ACLEAR,1 
+EXTOPT,ATTR,0,0,0   
+MAT,1   
+REAL,_Z4
+ESYS,0  
+FLST,2,1,5,ORDE,1   
+FITEM,2,11  
+VEXT,P51X, , ,0,0,bpl,,,,   
+TYPE,   2   
+EXTOPT,ESIZE,NLD4,0,
+EXTOPT,ACLEAR,1 
+EXTOPT,ATTR,0,0,0   
+MAT,1   
+REAL,_Z4
+ESYS,0  
+FLST,2,1,5,ORDE,1   
+FITEM,2,13  
+VEXT,P51X, , ,0,0,bpl,,,,   
+FLST,2,3,5,ORDE,3   
+FITEM,2,8   
+FITEM,2,10  
+FITEM,2,12  
+ACLEAR,P51X 
+FLST,2,3,5,ORDE,3   
+FITEM,2,8   
+FITEM,2,10  
+FITEM,2,12  
+ADELE,P51X, , ,1
+*SET,l,bpl  
+*do,j,1,nld1
+*do,i,1,3   
+*dim,n_,array,16
+*get,K,node,,count  
+n,K+1,w1,-(0/9)*th-(i-1)*(1/3)*th,(l/nld1)*(j-1)
+n,K+2,w1,-(1/9)*th-(i-1)*(1/3)*th,(l/nld1)*(j-1)
+n,K+3,w1,-(2/9)*th-(i-1)*(1/3)*th,(l/nld1)*(j-1)
+n,K+4,w1,-(3/9)*th-(i-1)*(1/3)*th,(l/nld1)*(j-1)
+n,K+5,w1+0.7*x,-(1/9)*th-(i-1)*(1/3)*th,(l/nld1)*(j-1)  
+n,K+6,w1+0.7*x,-(2/9)*th-(i-1)*(1/3)*th,(l/nld1)*(j-1)  
+n,K+7,w1+1.75*x,-(i-1)*(1/3)*th,(l/nld1)*(j-1)  
+n,K+8,w1+1.75*x,-(3/9)*th-(i-1)*(1/3)*th,(l/nld1)*(j-1) 
+n,K+9,w1,-(i-1)*(1/3)*th,(l/nld1)*(j)   
+n,K+10,w1,-(1/9)*th-(i-1)*(1/3)*th,(l/nld1)*(j) 
+n,K+11,w1,-(2/9)*th-(i-1)*(1/3)*th,(l/nld1)*(j) 
+n,K+12,w1,-(3/9)*th-(i-1)*(1/3)*th,(l/nld1)*(j) 
+n,K+13,w1+0.7*x,-(1/9)*th-(i-1)*(1/3)*th,(l/nld1)*(j)   
+n,K+14,w1+0.7*x,-(2/9)*th-(i-1)*(1/3)*th,(l/nld1)*(j)   
+n,K+15,w1+1.75*x,-(i-1)*(1/3)*th,(l/nld1)*(j)   
+n,K+16,w1+1.75*x,-(3/9)*th-(i-1)*(1/3)*th,(l/nld1)*(j)  
+*vfill,n_(1),ramp,K+1,1 
+e,n_(12),n_(16),n_(8),n_(4),n_(11),n_(14),n_(6),n_(3)   
+e,n_(11),n_(14),n_(6),n_(3),n_(10),n_(13),n_(5),n_(2)   
+e,n_(10),n_(13),n_(5),n_(2),n_(9),n_(15),n_(7),n_(1)
+e,n_(13),n_(14),n_(6),n_(5),n_(15),n_(16),n_(8),n_(7)   
+*SET,n_,   ! delete array n_
+*enddo  
+*enddo  
+*do,j,1,nld2
+*do,i,1,3   
+*dim,n_,array,16
+*get,K,node,,count  
+n,K+1,w1+1.75*x,-(i-1)*(1/3)*th,(l/nld2)*(j-1)  
+n,K+2,w1+1.75*x,-(i-1)*(1/3)*th,(l/nld2)*(j-1)+((1/3)*(l/nld2)) 
+n,K+3,w1+1.75*x,-(i-1)*(1/3)*th,(l/nld2)*(j-1)+((2/3)*(l/nld2)) 
+n,K+4,w1+1.75*x,-(i-1)*(1/3)*th,(l/nld2)*(j-1)+((3/3)*(l/nld2)) 
+n,K+5,w1+3.25*x,-(i-1)*(1/3)*th,(l/nld2)*(j-1)+((2/3)*(l/nld2)) 
+n,K+6,w1+3.25*x,-(i-1)*(1/3)*th,(l/nld2)*(j-1)+((1/3)*(l/nld2)) 
+n,K+7,w1+4.5*x,-(i-1)*(1/3)*th,(l/nld2)*(j-1)+((3/3)*(l/nld2))  
+n,K+8,w1+4.5*x,-(i-1)*(1/3)*th,(l/nld2)*(j-1)   
+n,K+9,w1+1.75*x,-(i)*(1/3)*th,(l/nld2)*(j-1)
+n,K+10,w1+1.75*x,-(i)*(1/3)*th,(l/nld2)*(j-1)+((1/3)*(l/nld2))  
+n,K+11,w1+1.75*x,-(i)*(1/3)*th,(l/nld2)*(j-1)+((2/3)*(l/nld2))  
+n,K+12,w1+1.75*x,-(i)*(1/3)*th,(l/nld2)*(j-1)+((3/3)*(l/nld2))  
+n,K+13,w1+3.25*x,-(i)*(1/3)*th,(l/nld2)*(j-1)+((2/3)*(l/nld2))  
+n,K+14,w1+3.25*x,-(i)*(1/3)*th,(l/nld2)*(j-1)+((1/3)*(l/nld2))  
+n,K+15,w1+4.5*x,-(i)*(1/3)*th,(l/nld2)*(j-1)+((3/3)*(l/nld2))   
+n,K+16,w1+4.5*x,-(i)*(1/3)*th,(l/nld2)*(j-1)
+*vfill,n_(1),ramp,K+1,1 
+e,n_(12),n_(15),n_(13),n_(11),n_(4),n_(7),n_(5),n_(3)   
+e,n_(11),n_(13),n_(14),n_(10),n_(3),n_(5),n_(6),n_(2)   
+e,n_(10),n_(14),n_(16),n_(9),n_(2),n_(6),n_(8),n_(1)
+e,n_(13),n_(15),n_(16),n_(14),n_(5),n_(7),n_(8),n_(6)   
+*SET,n_,   ! delete array n_
+*enddo  
+*enddo  
+*do,j,1,nld2
+*dim,n_,array,16
+*get,K,node,,count  
+n,K+1,w1+w2+w3,-(0/3)*th,(l/nld2)*(j-1) 
+n,K+2,w1+w2+w3,-(1/3)*th,(l/nld2)*(j-1) 
+n,K+3,w1+w2+w3,-(2/3)*th,(l/nld2)*(j-1) 
+n,K+4,w1+w2+w3,-(3/3)*th,(l/nld2)*(j-1) 
+n,K+5,w1+w2+w3+0.25*th,-(1/3)*th,(l/nld2)*(j-1) 
+n,K+6,w1+w2+w3+0.25*th,-(2/3)*th,(l/nld2)*(j-1) 
+n,K+7,w1+w2+w3+0.5*th,-(0/3)*th,(l/nld2)*(j-1)  
+n,K+8,w1+w2+w3+0.5*th,-(3/3)*th,(l/nld2)*(j-1)  
+n,K+9,w1+w2+w3, -(0/3)*th,(l/nld2)*(j)  
+n,K+10,w1+w2+w3,-(1/3)*th,(l/nld2)*(j)  
+n,K+11,w1+w2+w3,-(2/3)*th,(l/nld2)*(j)  
+n,K+12,w1+w2+w3,-(3/3)*th,(l/nld2)*(j)  
+n,K+13,w1+w2+w3+0.25*th,-(1/3)*th,(l/nld2)*(j)  
+n,K+14,w1+w2+w3+0.25*th,-(2/3)*th,(l/nld2)*(j)  
+n,K+15,w1+w2+w3+0.5*th,-(0/3)*th,(l/nld2)*(j)   
+n,K+16,w1+w2+w3+0.5*th,-(3/3)*th,(l/nld2)*(j)   
+*vfill,n_(1),ramp,K+1,1 
+e,n_(12),n_(16),n_(8),n_(4),n_(11),n_(14),n_(6),n_(3)   
+e,n_(11),n_(14),n_(6),n_(3),n_(10),n_(13),n_(5),n_(2)   
+e,n_(10),n_(13),n_(5),n_(2),n_(9),n_(15),n_(7),n_(1)
+e,n_(13),n_(14),n_(6),n_(5),n_(15),n_(16),n_(8),n_(7)   
+*SET,n_,   ! delete array n_
+*enddo  
+*do,j,1,nld3
+*dim,n_,array,16
+*get,K,node,,count  
+n,K+1,w1+w2+w3+0.5*th,0*th,(l/nld3)*(j-1)   
+n,K+2,w1+w2+w3+0.5*th,0*th,(l/nld3)*(j-1)+((1/3)*(l/nld3))  
+n,K+3,w1+w2+w3+0.5*th,0*th,(l/nld3)*(j-1)+((2/3)*(l/nld3))  
+n,K+4,w1+w2+w3+0.5*th,0*th,(l/nld3)*(j-1)+((3/3)*(l/nld3))  
+n,K+5,w1+w2+w3+0.65*th,0*th,(l/nld3)*(j-1)+((2/3)*(l/nld3)) 
+n,K+6,w1+w2+w3+0.65*th,0*th,(l/nld3)*(j-1)+((1/3)*(l/nld3)) 
+n,K+7,w1+w2+w3+1.0*th,0*th,(l/nld3)*(j-1)+((3/3)*(l/nld3))  
+n,K+8,w1+w2+w3+1.0*th,0*th,(l/nld3)*(j-1)   
+n,K+9,w1+w2+w3+0.5*th,-th,(l/nld3)*(j-1)
+n,K+10,w1+w2+w3+0.5*th,-th,(l/nld3)*(j-1)+((1/3)*(l/nld3))  
+n,K+11,w1+w2+w3+0.5*th,-th,(l/nld3)*(j-1)+((2/3)*(l/nld3))  
+n,K+12,w1+w2+w3+0.5*th,-th,(l/nld3)*(j-1)+((3/3)*(l/nld3))  
+n,K+13,w1+w2+w3+0.65*th,-th,(l/nld3)*(j-1)+((2/3)*(l/nld3)) 
+n,K+14,w1+w2+w3+0.65*th,-th,(l/nld3)*(j-1)+((1/3)*(l/nld3)) 
+n,K+15,w1+w2+w3+1.0*th,-th,(l/nld3)*(j-1)+((3/3)*(l/nld3))  
+n,K+16,w1+w2+w3+1.0*th,-th,(l/nld3)*(j-1)   
+*vfill,n_(1),ramp,K+1,1 
+e,n_(12),n_(15),n_(13),n_(11),n_(4),n_(7),n_(5),n_(3)   
+e,n_(11),n_(13),n_(14),n_(10),n_(3),n_(5),n_(6),n_(2)   
+e,n_(10),n_(14),n_(16),n_(9),n_(2),n_(6),n_(8),n_(1)
+e,n_(13),n_(15),n_(16),n_(14),n_(5),n_(7),n_(8),n_(6)   
+*SET,n_,   ! delete array n_
+*enddo  
+*do,j,1,nld4
+*dim,n_,array,16
+*get,K,node,,count  
+n,K+1,w1+w2+w3+w4+w5,0*th,(l/nld4)*(j-1)
+n,K+2,w1+w2+w3+w4+w5,0*th,(l/nld4)*(j-1)+((1/3)*(l/nld4))   
+n,K+3,w1+w2+w3+w4+w5,0*th,(l/nld4)*(j-1)+((2/3)*(l/nld4))   
+n,K+4,w1+w2+w3+w4+w5,0*th,(l/nld4)*(j-1)+((3/3)*(l/nld4))   
+n,K+5,w1+w2+w3+w4+w5+0.25*w6,0*th,(l/nld4)*(j-1)+((2/3)*(l/nld4))   
+n,K+6,w1+w2+w3+w4+w5+0.25*w6,0*th,(l/nld4)*(j-1)+((1/3)*(l/nld4))   
+n,K+7,w1+w2+w3+w4+w5+w6,0*th,(l/nld4)*(j-1)+((3/3)*(l/nld4))
+n,K+8,w1+w2+w3+w4+w5+w6,0*th,(l/nld4)*(j-1) 
+n,K+9,w1+w2+w3+w4+w5,-th,(l/nld4)*(j-1) 
+n,K+10,w1+w2+w3+w4+w5,-th,(l/nld4)*(j-1)+((1/3)*(l/nld4))   
+n,K+11,w1+w2+w3+w4+w5,-th,(l/nld4)*(j-1)+((2/3)*(l/nld4))   
+n,K+12,w1+w2+w3+w4+w5,-th,(l/nld4)*(j-1)+((3/3)*(l/nld4))   
+n,K+13,w1+w2+w3+w4+w5+0.25*w6,-th,(l/nld4)*(j-1)+((2/3)*(l/nld4))   
+n,K+14,w1+w2+w3+w4+w5+0.25*w6,-th,(l/nld4)*(j-1)+((1/3)*(l/nld4))   
+n,K+15,w1+w2+w3+w4+w5+w6,-th,(l/nld4)*(j-1)+((3/3)*(l/nld4))
+n,K+16,w1+w2+w3+w4+w5+w6,-th,(l/nld4)*(j-1) 
+*vfill,n_(1),ramp,K+1,1 
+e,n_(12),n_(15),n_(13),n_(11),n_(4),n_(7),n_(5),n_(3)   
+e,n_(11),n_(13),n_(14),n_(10),n_(3),n_(5),n_(6),n_(2)   
+e,n_(10),n_(14),n_(16),n_(9),n_(2),n_(6),n_(8),n_(1)
+e,n_(13),n_(15),n_(16),n_(14),n_(5),n_(7),n_(8),n_(6)   
+*SET,n_,   ! delete array n_
+*enddo  
+RECTNG,0,0.007,0,0.05,  
+FLST,5,2,4,ORDE,2   
+FITEM,5,30  
+FITEM,5,34  
+CM,_Y,LINE  
+LSEL, , , ,P51X 
+CM,_Y1,LINE 
+CMSEL,,_Y   
+LESIZE,_Y1, , ,25, , , , ,0 
+FLST,5,2,4,ORDE,2   
+FITEM,5,29  
+FITEM,5,33  
+CM,_Y,LINE  
+LSEL, , , ,P51X 
+CM,_Y1,LINE 
+CMSEL,,_Y   
+LESIZE,_Y1, , ,7, , , , ,0  
+TYPE,   2   
+MAT,       2
+REAL,   
+ESYS,       0   
+SECNUM, 
+TYPE,   1   
+MAT,       2
+REAL,   
+ESYS,       0   
+SECNUM, 
+MSHAPE,1,3D 
+MSHKEY,0
+MSHKEY,1
+CM,_Y,AREA  
+ASEL, , , ,       8 
+CM,_Y1,AREA 
+CHKMSH,'AREA'   
+CMSEL,S,_Y  
+AMESH,_Y1   
+CMDELE,_Y   
+CMDELE,_Y1  
+CMDELE,_Y2  
+TYPE,   2   
+EXTOPT,ESIZE,81,0,  
+EXTOPT,ACLEAR,1 
+EXTOPT,ATTR,0,0,0   
+MAT,2   
+REAL,_Z4
+ESYS,0  
+FLST,2,1,5,ORDE,1   
+FITEM,2,8   
+FLST,2,1,5,ORDE,1   
+FITEM,2,8   
+VEXT,P51X, , ,0,0,bpl,,,,   
+NUMMRG,NODE, 1e-6, , ,LOW   
+FINISH  
+/SOL
+outres,all,all  
+ANTYPE,4
+TRNOPT,FULL 
+nropt,full  
+LUMPM,0 
+tintp,,,,1  
+nsubst,1
+tunif,25
+esel,s,mat,, 2  
+EKILL,ALL   
+allsel,all  
+esel,s,live 
+nsle,s  
+nsel,inve   
+d,all,all,0 
+ALLSEL,ALL  
+!CONVECTION 
+NSEL,S,LOC,Z,0  
+NSEL,R,LOC,Y,-th,0  
+SF,ALL,CONV,15,25   
+allsel,all  
+NSEL,S,LOC,Z,l  
+NSEL,R,LOC,Y,-th,0  
+SF,ALL,CONV,15,25   
+allsel,all  
+NSEL,S,LOC,x,0.1
+SF,ALL,CONV,15,25   
+allsel,all  
+NSEL,s,LOC,Y,-th
+SF,ALL,CONV,600,25  
+allsel,all  
+NSEL,s,LOC,Y,0  
+NSEL,R,LOC,x,0.007,0.1  
+SF,ALL,CONV,15,25   
+allsel,all  
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+*SET,v,1.2e-3  ! speed = 1.2 mm/s   
+*SET,bpw,0.10  ! base plate width= 100 mm   
+*SET,bpt,0.01  ! base plate thickness= 10  mm   
+*set,bpl,0.15  ! base pale length= 150 mm   
+*SET,pt,7E-3  !  half of print width = 7 mm 
+*SET,ph,5E-2  !  print height = 50 mm   
+*set,pl,0.15  !  print length = 150 mm  
+*SET,nstx,7 
+*SET,nsty,25
+*SET,nstz,164   
+*SET,tr,pl/v   ! time of 1 run  
+*SET,t,tr/162  ! time of each row of a run  
+*SET,x,(bpl*1000)/NLD1  
+*do,j,1,nsty
+*do,k,1,nstz
+*do,i,1,nstx
+*SET,nauxF1,node(0.001*i,0.002*j,0.001*x*k) 
+*SET,e,enearn(nauxF1)   
+ESEL,S,ELEM,,e,e
+EALIVE,all  
+NSLE,S  
+ddele,all,all,0 
+D,all, ,1500, , , ,TEMP, , , , ,
+ALLSEL,ALL  
+esel,s,live 
+nsle,s  
+nsel,inve   
+d,all,all,0 
+allsel,all  
+*enddo  
+*set,tw,(k*t)+((j-1)*nstz*t*2)  
+time,tw 
+ALLSEL,ALL  
+nsubst,1
+solve   
+*do,i,1,nstx
+*SET,nauxF1,node(0.001*i,0.002*j,0.001*x*k) 
+*SET,e,enearn(nauxF1)   
+ESEL,S,ELEM,,e,e
+NSLE,S  
+DDELE,ALL,TEMP  
+ALLSEL,ALL  
+*enddo  
+*enddo  
+*SET,tcooling,2*j*nstz*t
+time,tcooling   
+nsubst,1
+solve   
+*enddo  
+*SET,TDIS,1 
+time,tcooling+TDIS  
+nsubst,1
+solve   
+FINISH  
+! /REPLOT,RESIZE  
+/SOLU   
+FINISH  
+/POST1  
+! EPLOT   
+! SAVE, AS,db,C:\USERS\ORBIT\   
+! SAVE, file,db,
+FINISH  
+/PREP7  
+ET,2,SOLID185   
+FINISH  
+/SOL
+ANTYPE,4
+TRNOPT,FULL 
+NROPT,FULL  
+LNSRCH,ON   
+EQSLV,PCG   
+NEQIT,30
+TREF,25!REFERENCE TEMP. 
+OUTRES,all,all  
+cnvtol,u,,0.80,,1e-6
+AUTOTS,OFF  
+KBC,0   
+NSUBST,1
+seltol,1e-10
+nlgeom,on   
+timint,off,struc
+!********************************************** kill mat 2  
+ESEL,S,MAT,,2   
+ekill,all   
+ALLSEL,ALL  
+!!************************************* b.c 
+nsel,s,loc,x,0  
+d,all,ux,0  
+nsel,all
+nsel,s,loc,x,w  
+nsel,r,loc,y,-th
+nsel,r,loc,z,0  
+d,all,uX,0  
+d,all,uy,0  
+d,all,uZ,0  
+nsel,all
+nsel,s,loc,x,w  
+nsel,r,loc,y,-th
+nsel,r,loc,z,bpl
+d,all,uX,0  
+d,all,uy,0  
+d,all,uZ,0  
+nsel,all
+!@@@@ do loop   
+*SET,nstx,7    ! nstx_total = 7 
+*SET,nsty,22    ! nsty_total = 25   
+*SET,nstz,158    ! nstz_total = 162 
+*SET,tr,pl/v   ! time of 1 run  
+*SET,t,tr/nld1  ! time of each row of a run 
+*SET,x,(1000*bpl)/nld1  
+*do,j,1,nsty
+*do,k,1,nstz
+*do,i,1,nstx
+*SET,nauxF1,node(0.001*i,0.002*j,0.001*x*k) 
+*SET,e,enearn(nauxF1)   
+ESEL,S,ELEM,,e,e
+EALIVE,all  
+NSLE,S  
+ddele,all,all   
+ALLSEL,ALL  
+esel,s,live 
+nsle,s  
+nsel,inve   
+d,all,all,0 
+allsel,all  
+*enddo  
+*set,tw,(k*t)+((j-1)*nstz*t*2)  
+time,tw 
+LDREAD,TEMP,,,tw,,file,RTH  
+ALLSEL,ALL  
+nsubst,1
+solve   
+*do,i,1,nstx
+*SET,nauxF1,node(0.001*i,0.002*j,0.001*x*k) 
+*SET,e,enearn(nauxF1)   
+ESEL,S,ELEM,,e,e
+NSLE,S  
+DDELE,ALL,TEMP  
+ALLSEL,ALL  
+*enddo  
+*enddo  
+*SET,tcooling,2*j*nstz*t
+time,tcooling   
+LDREAD,TEMP,,,tw,,file,RTH  
+nsubst,1
+solve   
+*enddo  
+! cooling with platform after welding   
+ddele,all   
+! B.C   
+nsel,s,loc,x,0  
+d,all,ux,0  
+nsel,s,loc,Y,-TH
+nsel,s,loc,Z,0  
+D,ALL,ALL,0 
+nsel,all
+*SET,TDIS,1 
+time,tcooling+TDIS  
+nsubst,1
+ldread,temp,,,time,,,rth
+solve   
+FINISH  
+! SAVE, file,db,
+! SAVE, final,db,C:\USERS\ORBIT\Desktop\NEEC23~1\   
+! EPLOT   
+/POST1  
+!*  
+! /EFACET,1   
+! PLNSOL, U,X, 0,1.0  
+ESEL,S,LIVE 
+! /REPLOT 
+!*  
+! /EFACET,1   
+! PLNSOL, U,Y, 0,1.0  
+!*  
+! /EFACET,1   
+! PLNSOL, U,X, 0,1.0  
+!*  
+! /EFACET,1   
+! PLNSOL, TEMP,, 0,1.0
+!*  
+! /EFACET,1   
+! PLNSOL, S,EQV, 0,1.0
+!*  
+SET,PREVIOUS
+!*  
+! /EFACET,1   
+! PLNSOL, S,EQV, 0,1.0
+! /VIEW,1,1,2,3   
+! /ANG,1  
+! /REP,FAST   
+! SAVE, file,db,
+! /COM,ANSYS RELEASE 2020 R2           BUILD 20.2      UP20200601       03:24:48  
+! /GRA,POWER  
+! /GST,ON 
+! /PLO,INFO,3 
+! /GRO,CURL,ON
+! /CPLANE,1   
+! /REPLOT,RESIZE  
+WPSTYLE,,,,,,,,0
+! EPLOT   
+! /REPLOT,RESIZE  
+/POST1  
+!*  
+! /EFACET,1   
+! PLNSOL, U,X, 0,1.0  
+!*  
+! /EFACET,1   
+! PLNSOL, U,Y, 0,1.0  
+!*  
+! /EFACET,1   
+! PLNSOL, U,Z, 0,1.0  
+!*  
+! /EFACET,1   
+! PLNSOL, U,SUM, 0,1.0
+!*  
+! /EFACET,1   
+! PLNSOL, S,X, 0,1.0  
+!*  
+! /EFACET,1   
+! PLNSOL, BFE,TEMP, 0,1.0 
+SET,LAST
+! /REPLOT 
+FINISH  
+! /EXIT,ALL 
+! /COM,ANSYS RELEASE 2020 R2           BUILD 20.2      UP20200601       14:49:42  
+! /GRA,POWER  
+! /GST,ON 
+! /PLO,INFO,3 
+! /GRO,CURL,ON
+! /CPLANE,1   
+! /REPLOT,RESIZE  
+WPSTYLE,,,,,,,,0
+! EPLOT   
+/POST1  
+!*  
+! /EFACET,1   
+! PLNSOL, U,X, 0,1.0  
+! /REPLOT,RESIZE  
+! /DIST,1,1.37174211248,1 
+! /REP,FAST   
+! /FOC,1,,-0.3,,1 
+! /REP,FAST   
+! /REPLOT,RESIZE  
+!*  
+! /EFACET,1   
+! PLNSOL, U,Y, 0,1.0  
+!*  
+! /EFACET,1   
+! PLNSOL, U,Z, 0,1.0  
+!*  
+! /EFACET,1   
+! PLNSOL, U,SUM, 0,1.0
+!*  
+! /EFACET,1   
+! PLNSOL, S,X, 0,1.0  
+!*  
+! /EFACET,1   
+! PLNSOL, S,Y, 0,1.0  
+!*  
+! /EFACET,1   
+! PLNSOL, S,Z, 0,1.0  
+!*  
+! /EFACET,1   
+! PLNSOL, S,EQV, 0,1.0
+FINISH  
+! /EXIT,MODEL   
+! /COM,ANSYS RELEASE 2020 R2           BUILD 20.2      UP20200601       09:12:12  
+! /GRA,POWER  
+! /GST,ON 
+! /PLO,INFO,3 
+! /GRO,CURL,ON
+! /CPLANE,1   
+! /REPLOT,RESIZE  
+WPSTYLE,,,,,,,,0
+! EPLOT   
+/POST1  
+SET,LAST
+! /REPLOT,RESIZE  
+! LGWRITE,'25layers','lgw','C:\Users\orbit\Desktop\NEDD21~1\',COMMENT   

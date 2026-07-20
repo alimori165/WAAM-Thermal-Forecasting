@@ -1,0 +1,67 @@
+{
+  "coordinate_system": {
+    "origin": "substrate top surface at the longitudinal start and weld centerline",
+    "x_axis": "longitudinal deposition direction",
+    "y_axis": "transverse direction; D side negative and U side positive by modeling convention",
+    "z_axis": "vertical direction; substrate is -10 to 0 mm and wall is 0 to +50 mm",
+    "units": "mm"
+  },
+  "geometry_mm": {
+    "substrate": {
+      "x_min": 0.0,
+      "x_max": 150.0,
+      "y_min": -50.0,
+      "y_max": 50.0,
+      "z_min": -10.0,
+      "z_max": 0.0
+    },
+    "wall_envelope": {
+      "x_min": 0.0,
+      "x_max": 150.0,
+      "y_min": -10.0,
+      "y_max": 10.0,
+      "z_min": 0.0,
+      "z_max": 50.0
+    }
+  },
+  "wall": {
+    "deposition_length_mm": 150.0,
+    "nominal_height_mm": 50.0,
+    "nominal_width_mm": 20.0,
+    "nominal_layer_height_mm": 2.0,
+    "weld_centerline_y_mm": 0.0,
+    "photo_30mm_annotation_policy": "ignored; user-confirmed geometry controls the model"
+  },
+  "substrate": {
+    "material": "St37 steel",
+    "length_mm": 150.0,
+    "width_mm": 100.0,
+    "thickness_mm": 10.0
+  },
+  "sensors_mm": {
+    "D1": [
+      75.0,
+      -20.0,
+      -5.0
+    ],
+    "D2": [
+      75.0,
+      -40.0,
+      -5.0
+    ],
+    "U1": [
+      75.0,
+      20.0,
+      -5.0
+    ],
+    "U2": [
+      75.0,
+      40.0,
+      -5.0
+    ]
+  },
+  "sensor_mapping_status": "justified working assumption supported by experimenter recollection and relative thermal response; D/U left-right naming is arbitrary",
+  "geometry_status": "valid",
+  "errors": [],
+  "warnings": []
+}

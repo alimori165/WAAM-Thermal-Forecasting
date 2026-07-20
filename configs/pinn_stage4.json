@@ -1,0 +1,76 @@
+{
+  "stage": "4.0",
+  "coordinate_system": {
+    "origin": "substrate top surface at the longitudinal start and weld centerline",
+    "x_axis": "longitudinal deposition direction",
+    "y_axis": "transverse direction; D side negative and U side positive by modeling convention",
+    "z_axis": "vertical direction; substrate is -10 to 0 mm and wall is 0 to +50 mm",
+    "units": "mm"
+  },
+  "geometry_mm": {
+    "substrate": {
+      "x_min": 0.0,
+      "x_max": 150.0,
+      "y_min": -50.0,
+      "y_max": 50.0,
+      "z_min": -10.0,
+      "z_max": 0.0
+    },
+    "wall_envelope": {
+      "x_min": 0.0,
+      "x_max": 150.0,
+      "y_min": -10.0,
+      "y_max": 10.0,
+      "z_min": 0.0,
+      "z_max": 50.0
+    }
+  },
+  "sensors_mm": {
+    "D1": [
+      75.0,
+      -20.0,
+      -5.0
+    ],
+    "D2": [
+      75.0,
+      -40.0,
+      -5.0
+    ],
+    "U1": [
+      75.0,
+      20.0,
+      -5.0
+    ],
+    "U2": [
+      75.0,
+      40.0,
+      -5.0
+    ]
+  },
+  "source_schedule": {
+    "anchor": "audited thermal-event trigger time",
+    "anchor_limit": "trigger time is a thermal-response proxy, not an independently logged arc-on timestamp",
+    "single_pass": "x=0 to 150 mm; arc off during return",
+    "double_pass_W1": "pass 1 x=0 to 150 mm, pass 2 x=150 to 0 mm",
+    "pass_duration": "wall_length_mm / travel_speed_mm_s"
+  },
+  "collocation_design": {
+    "seed": 20260718,
+    "substrate_interior_points": 12000,
+    "wall_envelope_points": 6000,
+    "initial_condition_points": 3000,
+    "surface_boundary_points": 6000,
+    "sensor_probe_rows_per_event": 4,
+    "note": "These are a deterministic design scaffold, not a trained PINN dataset."
+  },
+  "fem_export": {
+    "expected_relative_path": "data/fem/FEM_Nodal_Temperature.csv",
+    "units": {
+      "coordinates": "m in raw ANSYS export",
+      "time": "s",
+      "temperature": "degC"
+    },
+    "minimum_unique_times": 10,
+    "minimum_unique_nodes": 100
+  }
+}

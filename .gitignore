@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Type checking and linting
+.mypy_cache/
+.ruff_cache/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+~$*
+
+# Local logs
+*.log
+
+# Optional regenerated heavy outputs
+results/**/checkpoints/
+results/**/tensorboard/
+
+# ANSYS binary result databases are not tracked by default
+*.rst
+*.rth
+*.db
+*.full
+*.emat
+*.esav
+*.mntr
+*.lock
+
+# Keep APDL text provenance
+!*.lgw
+!*.mac
+
+# Large reproducible row-level output; compact audit results are tracked
+results/stage4_5_hybrid_gate/Hybrid_Future_Test_Predictions.csv
+results/stage4_5_hybrid_gate/Hybrid_Future_Test_Predictions.csv.gz

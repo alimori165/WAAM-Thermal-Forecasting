@@ -1,0 +1,11 @@
+{
+  "stage": "4.0",
+  "geometry_status": "valid",
+  "thermocouple_count": 4,
+  "accepted_layer_events": 76,
+  "provisional_pass_rows": 104,
+  "collocation_scaffold_rows": 18004,
+  "legacy_apdl_status": "requires_revision_before_pinn_fem_generation",
+  "fem_export_status": "missing",
+  "pinn_training_status": "blocked_pending_validated_spatial_fem_field"
+}

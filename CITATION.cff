@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, dataset, or methodology, please cite it using the metadata below."
+title: "WAAM Thermal Forecasting: Leakage-Aware Causal Modelling, Sensor-Constrained PINNs, and Safety-Gated Adaptation"
+type: software
+version: 1.5.0
+date-released: 2026-07-20
+authors:
+  - family-names: Mori
+    given-names: Ali
+keywords:
+  - WAAM
+  - wire arc additive manufacturing
+  - welding
+  - thermal forecasting
+  - thermocouple
+  - scientific machine learning
+  - physics-informed neural network
+  - PINN
+  - process monitoring
+license: MIT
+abstract: >-
+  An audited research pipeline for thermal-event forecasting in multi-layer
+  Wire Arc Additive Manufacturing using real thermocouple data, leakage-aware
+  leave-one-build-out validation, physics-guided thermal-memory models,
+  sensor-constrained inverse PINNs, chronological few-shot adaptation, and a
+  safety-gated causal/PINN hybrid.

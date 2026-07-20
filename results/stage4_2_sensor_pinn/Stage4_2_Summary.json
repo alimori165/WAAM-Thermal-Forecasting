@@ -1,0 +1,43 @@
+{
+  "stage": "4.2",
+  "status": "completed_first_real_sensor_constrained_PINN_baseline",
+  "baseline_build": "W2_180A",
+  "training_rows": 15408,
+  "heldout_rows": 3056,
+  "heldout_event_ids": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "validation": "whole thermal events withheld from sensor supervision",
+  "data_only_holdout_metrics": {
+    "n": 3056,
+    "mae_C": 16.525478692397755,
+    "rmse_C": 27.693720252601064,
+    "bias_C": 6.232269872280131,
+    "r2": 0.6312489153492749
+  },
+  "sensor_constrained_PINN_holdout_metrics": {
+    "n": 3056,
+    "mae_C": 16.12420485104355,
+    "rmse_C": 27.298943261037753,
+    "bias_C": -1.2403084610303003,
+    "r2": 0.6416871556981951
+  },
+  "PINN_MAE_improvement_vs_data_only_percent": 2.4282131175952113,
+  "fitted_inverse_parameters": {
+    "effective_diffusivity_m2_s": 1.455707479181001e-05,
+    "APDL_prior_diffusivity_at_200C_m2_s": 1.4707083589952719e-05,
+    "convection_W_m2K": 16.755939483642578,
+    "effective_arc_efficiency": 0.6060160398483276
+  },
+  "physics_residual_diagnostics": {
+    "pde_residual_rms_scaled": 0.9179754257202148,
+    "top_boundary_residual_rms_scaled": 0.045568522065877914,
+    "bottom_boundary_residual_rms_scaled": 0.512977659702301
+  },
+  "spatial_validation_status": "unvalidated away from the four thermocouple coordinates",
+  "full_3D_PINN_status": "not claimed",
+  "next_stage": "Stage 4.3 multi-build conditional PINN and leave-one-build-out validation"
+}

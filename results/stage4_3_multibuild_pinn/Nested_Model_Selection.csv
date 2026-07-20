@@ -1,0 +1,4 @@
+heldout_build,selected_component,baseline_inner_validation_event_balanced_mae_C,data_only_inner_validation_event_balanced_mae_C,PINN_inner_validation_event_balanced_mae_C,data_only_selected_epoch,PINN_selected_epoch
+W1,ConditionalPINN,28.43300570777164,12.71701211252627,12.671557351231536,550,25
+W2,ConditionalDataOnly,24.742141455025592,11.917164489440843,11.917164489440843,575,0
+W3,ConditionalDataOnly,33.14038085792209,13.841940827905159,13.841940827905159,550,0

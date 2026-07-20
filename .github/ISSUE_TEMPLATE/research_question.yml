@@ -1,0 +1,29 @@
+name: Research question
+about: Discuss a WAAM modelling assumption, result or limitation
+title: "[Research]: "
+labels: [research-question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - Thermocouple data and event detection
+        - Causal forecasting
+        - Physics-guided thermal memory
+        - PINN formulation
+        - FEM/APDL integration
+        - Validation and statistics
+        - Uncertainty and deployment safety
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Relevant evidence, file or result

@@ -1,0 +1,25 @@
+name: Feature request
+about: Propose a focused improvement to the WAAM pipeline
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: WAAM problem or research need
+      description: Explain the process-monitoring or modelling need before proposing an implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation plan
+      description: State the baseline, held-out unit, leakage controls and expected outputs.
+    validations:
+      required: true
